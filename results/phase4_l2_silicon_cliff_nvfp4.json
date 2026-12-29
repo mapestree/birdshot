@@ -1,0 +1,382 @@
+{
+  "gpu_target": "RTX 5090 sm_120a (96 MiB L2)",
+  "elapsed_s": 123.49,
+  "results": [
+    {
+      "name": "4.4M_e256",
+      "dim": 256,
+      "ffn": 768,
+      "heads": 8,
+      "kv_heads": 2,
+      "blks": 6,
+      "eff_layers": 10,
+      "engram_mb": 256,
+      "hot_l2_core_mb": 2.7,
+      "total_core_plus_engram_mb": 258.7,
+      "solo_smem_bytes": 16592,
+      "tc_smem_bytes": 80288,
+      "solo_b1_on": {
+        "median_ms": 22.706,
+        "tok_per_s": 3523.3
+      },
+      "solo_b1_off": {
+        "median_ms": 22.112,
+        "tok_per_s": 3618.0
+      },
+      "solo_b170_on": {
+        "median_ms": 25.116,
+        "tok_per_s": 541492.3
+      },
+      "tc_b1024_on": {
+        "median_ms": 202.755,
+        "tok_per_s": 404034.7
+      },
+      "tc_peak_batch": 4096,
+      "tc_peak_on": {
+        "median_ms": 280.821,
+        "tok_per_s": 1166864.2
+      },
+      "tc_peak_off": {
+        "median_ms": 275.726,
+        "tok_per_s": 1188428.0
+      },
+      "swap_dma_median_ms": 18.91,
+      "swap_dma_trials_ms": [
+        18.912,
+        18.908,
+        18.91,
+        19.029,
+        18.906
+      ]
+    },
+    {
+      "name": "18.4M_e64",
+      "dim": 512,
+      "ffn": 2048,
+      "heads": 16,
+      "kv_heads": 4,
+      "blks": 6,
+      "eff_layers": 10,
+      "engram_mb": 64,
+      "hot_l2_core_mb": 10.53,
+      "total_core_plus_engram_mb": 74.53,
+      "solo_smem_bytes": 31008,
+      "tc_smem_bytes": 84432,
+      "solo_b1_on": {
+        "median_ms": 48.933,
+        "tok_per_s": 1634.9
+      },
+      "solo_b1_off": {
+        "median_ms": 48.141,
+        "tok_per_s": 1661.8
+      },
+      "solo_b170_on": {
+        "median_ms": 70.136,
+        "tok_per_s": 193907.9
+      },
+      "tc_b1024_on": {
+        "median_ms": 271.359,
+        "tok_per_s": 301887.7
+      },
+      "tc_peak_batch": 4096,
+      "tc_peak_on": {
+        "median_ms": 643.529,
+        "tok_per_s": 509192.2
+      },
+      "tc_peak_off": {
+        "median_ms": 634.135,
+        "tok_per_s": 516735.6
+      },
+      "swap_dma_median_ms": 4.732,
+      "swap_dma_trials_ms": [
+        4.731,
+        4.731,
+        4.732,
+        4.732,
+        4.732
+      ]
+    },
+    {
+      "name": "18.4M_e256",
+      "dim": 512,
+      "ffn": 2048,
+      "heads": 16,
+      "kv_heads": 4,
+      "blks": 6,
+      "eff_layers": 10,
+      "engram_mb": 256,
+      "hot_l2_core_mb": 10.53,
+      "total_core_plus_engram_mb": 266.53,
+      "solo_smem_bytes": 31008,
+      "tc_smem_bytes": 84432,
+      "solo_b1_on": {
+        "median_ms": 48.945,
+        "tok_per_s": 1634.5
+      },
+      "solo_b1_off": {
+        "median_ms": 48.148,
+        "tok_per_s": 1661.5
+      },
+      "solo_b170_on": {
+        "median_ms": 70.044,
+        "tok_per_s": 194163.2
+      },
+      "tc_b1024_on": {
+        "median_ms": 271.593,
+        "tok_per_s": 301628.1
+      },
+      "tc_peak_batch": 4096,
+      "tc_peak_on": {
+        "median_ms": 659.574,
+        "tok_per_s": 496805.4
+      },
+      "tc_peak_off": {
+        "median_ms": 634.842,
+        "tok_per_s": 516159.5
+      },
+      "swap_dma_median_ms": 18.911,
+      "swap_dma_trials_ms": [
+        18.91,
+        18.911,
+        18.909,
+        19.032,
+        18.911
+      ]
+    },
+    {
+      "name": "18.4M_e1024",
+      "dim": 512,
+      "ffn": 2048,
+      "heads": 16,
+      "kv_heads": 4,
+      "blks": 6,
+      "eff_layers": 10,
+      "engram_mb": 1024,
+      "hot_l2_core_mb": 10.53,
+      "total_core_plus_engram_mb": 1034.53,
+      "solo_smem_bytes": 31008,
+      "tc_smem_bytes": 84432,
+      "solo_b1_on": {
+        "median_ms": 48.93,
+        "tok_per_s": 1635.0
+      },
+      "solo_b1_off": {
+        "median_ms": 48.14,
+        "tok_per_s": 1661.8
+      },
+      "solo_b170_on": {
+        "median_ms": 70.138,
+        "tok_per_s": 193902.8
+      },
+      "tc_b1024_on": {
+        "median_ms": 271.518,
+        "tok_per_s": 301711.5
+      },
+      "tc_peak_batch": 4096,
+      "tc_peak_on": {
+        "median_ms": 643.529,
+        "tok_per_s": 509192.2
+      },
+      "tc_peak_off": {
+        "median_ms": 635.371,
+        "tok_per_s": 515730.3
+      },
+      "swap_dma_median_ms": 75.611,
+      "swap_dma_trials_ms": [
+        75.613,
+        75.61,
+        75.611,
+        75.617,
+        75.611
+      ]
+    },
+    {
+      "name": "30.0M_e256",
+      "dim": 768,
+      "ffn": 2048,
+      "heads": 24,
+      "kv_heads": 4,
+      "blks": 6,
+      "eff_layers": 10,
+      "engram_mb": 256,
+      "hot_l2_core_mb": 16.96,
+      "total_core_plus_engram_mb": 272.96,
+      "solo_smem_bytes": 37168,
+      "tc_smem_bytes": 68048,
+      "solo_b1_on": {
+        "median_ms": 90.152,
+        "tok_per_s": 887.4
+      },
+      "solo_b1_off": {
+        "median_ms": 88.93,
+        "tok_per_s": 899.6
+      },
+      "solo_b170_on": {
+        "median_ms": 114.004,
+        "tok_per_s": 119293.9
+      },
+      "tc_b1024_on": {
+        "median_ms": 432.888,
+        "tok_per_s": 189240.6
+      },
+      "tc_peak_batch": 4096,
+      "tc_peak_on": {
+        "median_ms": 995.119,
+        "tok_per_s": 329287.1
+      },
+      "tc_peak_off": {
+        "median_ms": 981.775,
+        "tok_per_s": 333762.9
+      },
+      "swap_dma_median_ms": 18.914,
+      "swap_dma_trials_ms": [
+        18.908,
+        18.914,
+        18.914,
+        19.03,
+        18.906
+      ]
+    },
+    {
+      "name": "52.5M_e256",
+      "dim": 1024,
+      "ffn": 2816,
+      "heads": 32,
+      "kv_heads": 4,
+      "blks": 6,
+      "eff_layers": 10,
+      "engram_mb": 256,
+      "hot_l2_core_mb": 29.31,
+      "total_core_plus_engram_mb": 285.31,
+      "solo_smem_bytes": 48128,
+      "tc_smem_bytes": 91344,
+      "solo_b1_on": {
+        "median_ms": 132.038,
+        "tok_per_s": 605.9
+      },
+      "solo_b1_off": {
+        "median_ms": 130.646,
+        "tok_per_s": 612.3
+      },
+      "solo_b170_on": {
+        "median_ms": 195.567,
+        "tok_per_s": 69541.3
+      },
+      "tc_b1024_on": {
+        "median_ms": 616.227,
+        "tok_per_s": 132937.9
+      },
+      "tc_peak_batch": 4096,
+      "tc_peak_on": {
+        "median_ms": 1388.195,
+        "tok_per_s": 236047.5
+      },
+      "tc_peak_off": {
+        "median_ms": 1374.377,
+        "tok_per_s": 238420.7
+      },
+      "swap_dma_median_ms": 18.907,
+      "swap_dma_trials_ms": [
+        18.908,
+        18.907,
+        18.906,
+        19.027,
+        18.905
+      ]
+    },
+    {
+      "name": "85.5M_e256",
+      "dim": 1024,
+      "ffn": 2816,
+      "heads": 32,
+      "kv_heads": 4,
+      "blks": 10,
+      "eff_layers": 18,
+      "engram_mb": 256,
+      "hot_l2_core_mb": 47.06,
+      "total_core_plus_engram_mb": 303.06,
+      "solo_smem_bytes": 48128,
+      "tc_smem_bytes": 91344,
+      "solo_b1_on": {
+        "median_ms": 231.8,
+        "tok_per_s": 345.1
+      },
+      "solo_b1_off": {
+        "median_ms": 230.382,
+        "tok_per_s": 347.2
+      },
+      "solo_b170_on": {
+        "median_ms": 363.507,
+        "tok_per_s": 37413.3
+      },
+      "tc_b1024_on": {
+        "median_ms": 1079.293,
+        "tok_per_s": 75901.5
+      },
+      "tc_peak_batch": 4096,
+      "tc_peak_on": {
+        "median_ms": 2393.109,
+        "tok_per_s": 136926.5
+      },
+      "tc_peak_off": {
+        "median_ms": 2386.133,
+        "tok_per_s": 137326.8
+      },
+      "swap_dma_median_ms": 18.908,
+      "swap_dma_trials_ms": [
+        18.908,
+        18.906,
+        18.906,
+        19.029,
+        18.913
+      ]
+    },
+    {
+      "name": "118.5M_e256",
+      "dim": 1024,
+      "ffn": 2816,
+      "heads": 32,
+      "kv_heads": 4,
+      "blks": 14,
+      "eff_layers": 26,
+      "engram_mb": 256,
+      "hot_l2_core_mb": 64.81,
+      "total_core_plus_engram_mb": 320.81,
+      "solo_smem_bytes": 48128,
+      "tc_smem_bytes": 91344,
+      "solo_b1_on": {
+        "median_ms": 331.541,
+        "tok_per_s": 241.3
+      },
+      "solo_b1_off": {
+        "median_ms": 330.17,
+        "tok_per_s": 242.3
+      },
+      "solo_b170_on": {
+        "median_ms": 524.686,
+        "tok_per_s": 25920.3
+      },
+      "tc_b1024_on": {
+        "median_ms": 1540.891,
+        "tok_per_s": 53164.1
+      },
+      "tc_peak_batch": 4096,
+      "tc_peak_on": {
+        "median_ms": 3392.329,
+        "tok_per_s": 96594.4
+      },
+      "tc_peak_off": {
+        "median_ms": 3390.846,
+        "tok_per_s": 96636.6
+      },
+      "swap_dma_median_ms": 18.913,
+      "swap_dma_trials_ms": [
+        18.913,
+        18.909,
+        18.913,
+        19.032,
+        18.909
+      ]
+    }
+  ]
+}

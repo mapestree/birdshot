@@ -1,0 +1,2443 @@
+{
+  "base_ckpt": "checkpoints/stage1b_nvfp4/best.pt",
+  "elapsed_s": 1456.55,
+  "selected_method": "full_lin_ep6_lr3000",
+  "selected_config": {
+    "epochs": 6,
+    "lr": 3000.0,
+    "shrink": 0.08,
+    "row_rms_power": 0.0,
+    "volume_matched": false
+  },
+  "final_sculpt_diagnostics": {
+    "hamilton": {
+      "train_nll_start": 3.26943,
+      "train_nll_end": 3.01247,
+      "grad_norm_0": 0.00903,
+      "delta_w_norm": 43.2527,
+      "active_rows": 1254788
+    },
+    "madison": {
+      "train_nll_start": 3.2034,
+      "train_nll_end": 2.6921,
+      "grad_norm_0": 0.01234,
+      "delta_w_norm": 60.6648,
+      "active_rows": 536776
+    },
+    "jay": {
+      "train_nll_start": 3.4081,
+      "train_nll_end": 1.5815,
+      "grad_norm_0": 0.02245,
+      "delta_w_norm": 104.5848,
+      "active_rows": 136915
+    }
+  },
+  "cv_5fold_sweep_known_65": [
+    {
+      "name": "full_lin_ep4_lr200",
+      "elapsed_s": 56.38,
+      "config": {
+        "epochs": 4,
+        "lr": 200.0,
+        "shrink": 0.05,
+        "row_rms_power": 0.0,
+        "volume_matched": false
+      },
+      "auroc_all": 0.9195,
+      "auroc_fw": 0.7549,
+      "acc_zero_all": 0.8769,
+      "acc_nested_cal_all": 0.8154,
+      "acc_zero_fw": 0.7077,
+      "acc_nested_cal_fw": 0.6615,
+      "cal_thresh_all": -0.00193,
+      "cal_thresh_fw": -0.00193,
+      "madison_oof_mean_all": 0.00283,
+      "hamilton_oof_mean_all": -0.0067,
+      "madison_oof_mean_fw": 0.00055,
+      "hamilton_oof_mean_fw": -0.00441,
+      "mean_heldout_nll_gain_h": 0.01822,
+      "mean_heldout_nll_gain_m": 0.01547
+    },
+    {
+      "name": "full_lin_ep4_lr500",
+      "elapsed_s": 56.9,
+      "config": {
+        "epochs": 4,
+        "lr": 500.0,
+        "shrink": 0.05,
+        "row_rms_power": 0.0,
+        "volume_matched": false
+      },
+      "auroc_all": 0.916,
+      "auroc_fw": 0.8151,
+      "acc_zero_all": 0.8923,
+      "acc_nested_cal_all": 0.8462,
+      "acc_zero_fw": 0.7846,
+      "acc_nested_cal_fw": 0.7231,
+      "cal_thresh_all": -0.00247,
+      "cal_thresh_fw": -0.00227,
+      "madison_oof_mean_all": 0.00465,
+      "hamilton_oof_mean_all": -0.00959,
+      "madison_oof_mean_fw": 0.00216,
+      "hamilton_oof_mean_fw": -0.00671,
+      "mean_heldout_nll_gain_h": 0.02931,
+      "mean_heldout_nll_gain_m": 0.02673
+    },
+    {
+      "name": "full_lin_ep4_lr1000",
+      "elapsed_s": 53.32,
+      "config": {
+        "epochs": 4,
+        "lr": 1000.0,
+        "shrink": 0.05,
+        "row_rms_power": 0.0,
+        "volume_matched": false
+      },
+      "auroc_all": 0.9916,
+      "auroc_fw": 0.8936,
+      "acc_zero_all": 0.9077,
+      "acc_nested_cal_all": 0.9385,
+      "acc_zero_fw": 0.8,
+      "acc_nested_cal_fw": 0.8462,
+      "cal_thresh_all": -0.0073,
+      "cal_thresh_fw": -0.00627,
+      "madison_oof_mean_all": 0.00337,
+      "hamilton_oof_mean_all": -0.01798,
+      "madison_oof_mean_fw": 0.00062,
+      "hamilton_oof_mean_fw": -0.01315,
+      "mean_heldout_nll_gain_h": 0.04391,
+      "mean_heldout_nll_gain_m": 0.03504
+    },
+    {
+      "name": "full_lin_ep6_lr1500",
+      "elapsed_s": 75.62,
+      "config": {
+        "epochs": 6,
+        "lr": 1500.0,
+        "shrink": 0.05,
+        "row_rms_power": 0.0,
+        "volume_matched": false
+      },
+      "auroc_all": 0.9972,
+      "auroc_fw": 0.9538,
+      "acc_zero_all": 0.8462,
+      "acc_nested_cal_all": 0.9846,
+      "acc_zero_fw": 0.8615,
+      "acc_nested_cal_fw": 0.8769,
+      "cal_thresh_all": -0.01727,
+      "cal_thresh_fw": -0.01413,
+      "madison_oof_mean_all": -0.00123,
+      "hamilton_oof_mean_all": -0.03331,
+      "madison_oof_mean_fw": -0.00355,
+      "hamilton_oof_mean_fw": -0.0247,
+      "mean_heldout_nll_gain_h": 0.06545,
+      "mean_heldout_nll_gain_m": 0.04551
+    },
+    {
+      "name": "full_lin_ep6_lr3000",
+      "elapsed_s": 75.72,
+      "config": {
+        "epochs": 6,
+        "lr": 3000.0,
+        "shrink": 0.08,
+        "row_rms_power": 0.0,
+        "volume_matched": false
+      },
+      "auroc_all": 1.0,
+      "auroc_fw": 0.979,
+      "acc_zero_all": 0.7846,
+      "acc_nested_cal_all": 0.9385,
+      "acc_zero_fw": 0.8,
+      "acc_nested_cal_fw": 0.8923,
+      "cal_thresh_all": -0.03815,
+      "cal_thresh_fw": -0.02976,
+      "madison_oof_mean_all": -0.01785,
+      "hamilton_oof_mean_all": -0.05845,
+      "madison_oof_mean_fw": -0.01359,
+      "hamilton_oof_mean_fw": -0.04593,
+      "mean_heldout_nll_gain_h": 0.08522,
+      "mean_heldout_nll_gain_m": 0.03886
+    },
+    {
+      "name": "full_lin_ep6_lr6000",
+      "elapsed_s": 79.68,
+      "config": {
+        "epochs": 6,
+        "lr": 6000.0,
+        "shrink": 0.1,
+        "row_rms_power": 0.0,
+        "volume_matched": false
+      },
+      "auroc_all": 0.9328,
+      "auroc_fw": 0.8768,
+      "acc_zero_all": 0.7846,
+      "acc_nested_cal_all": 0.9231,
+      "acc_zero_fw": 0.7846,
+      "acc_nested_cal_fw": 0.7846,
+      "cal_thresh_all": -0.07613,
+      "cal_thresh_fw": -0.06372,
+      "madison_oof_mean_all": -0.05195,
+      "hamilton_oof_mean_all": -0.10032,
+      "madison_oof_mean_fw": -0.04523,
+      "hamilton_oof_mean_fw": -0.08222,
+      "mean_heldout_nll_gain_h": 0.09683,
+      "mean_heldout_nll_gain_m": 0.01025
+    },
+    {
+      "name": "full_sqrt_ep4_lr500",
+      "elapsed_s": 53.39,
+      "config": {
+        "epochs": 4,
+        "lr": 500.0,
+        "shrink": 0.05,
+        "row_rms_power": 0.5,
+        "volume_matched": false
+      },
+      "auroc_all": 0.7857,
+      "auroc_fw": 0.5875,
+      "acc_zero_all": 0.6615,
+      "acc_nested_cal_all": 0.7077,
+      "acc_zero_fw": 0.5077,
+      "acc_nested_cal_fw": 0.6462,
+      "cal_thresh_all": 0.00204,
+      "cal_thresh_fw": 0.00144,
+      "madison_oof_mean_all": 0.00481,
+      "hamilton_oof_mean_all": -0.00073,
+      "madison_oof_mean_fw": 0.00232,
+      "hamilton_oof_mean_fw": 0.00057,
+      "mean_heldout_nll_gain_h": 0.00598,
+      "mean_heldout_nll_gain_m": 0.00764
+    },
+    {
+      "name": "full_sqrt_ep6_lr1500",
+      "elapsed_s": 76.13,
+      "config": {
+        "epochs": 6,
+        "lr": 1500.0,
+        "shrink": 0.08,
+        "row_rms_power": 0.5,
+        "volume_matched": false
+      },
+      "auroc_all": 0.8221,
+      "auroc_fw": 0.6569,
+      "acc_zero_all": 0.6769,
+      "acc_nested_cal_all": 0.7692,
+      "acc_zero_fw": 0.5692,
+      "acc_nested_cal_fw": 0.6,
+      "cal_thresh_all": 0.00266,
+      "cal_thresh_fw": 0.00129,
+      "madison_oof_mean_all": 0.00647,
+      "hamilton_oof_mean_all": -0.00115,
+      "madison_oof_mean_fw": 0.00334,
+      "hamilton_oof_mean_fw": -0.00076,
+      "mean_heldout_nll_gain_h": 0.01749,
+      "mean_heldout_nll_gain_m": 0.01873
+    },
+    {
+      "name": "volmatch_lin_ep4_lr500",
+      "elapsed_s": 29.87,
+      "config": {
+        "epochs": 4,
+        "lr": 500.0,
+        "shrink": 0.05,
+        "row_rms_power": 0.0,
+        "volume_matched": true
+      },
+      "auroc_all": 0.909,
+      "auroc_fw": 0.6828,
+      "acc_zero_all": 0.8462,
+      "acc_nested_cal_all": 0.8308,
+      "acc_zero_fw": 0.7538,
+      "acc_nested_cal_fw": 0.6462,
+      "cal_thresh_all": -0.00303,
+      "cal_thresh_fw": -0.00411,
+      "madison_oof_mean_all": 0.00273,
+      "hamilton_oof_mean_all": -0.00878,
+      "madison_oof_mean_fw": -0.00133,
+      "hamilton_oof_mean_fw": -0.00688,
+      "mean_heldout_nll_gain_h": 0.0288,
+      "mean_heldout_nll_gain_m": 0.02584
+    },
+    {
+      "name": "volmatch_lin_ep6_lr1500",
+      "elapsed_s": 45.71,
+      "config": {
+        "epochs": 6,
+        "lr": 1500.0,
+        "shrink": 0.05,
+        "row_rms_power": 0.0,
+        "volume_matched": true
+      },
+      "auroc_all": 0.9825,
+      "auroc_fw": 0.9468,
+      "acc_zero_all": 0.9538,
+      "acc_nested_cal_all": 0.9538,
+      "acc_zero_fw": 0.8769,
+      "acc_nested_cal_fw": 0.8308,
+      "cal_thresh_all": -0.00572,
+      "cal_thresh_fw": -0.0052,
+      "madison_oof_mean_all": 0.00876,
+      "hamilton_oof_mean_all": -0.02021,
+      "madison_oof_mean_fw": 0.00575,
+      "hamilton_oof_mean_fw": -0.01615,
+      "mean_heldout_nll_gain_h": 0.05303,
+      "mean_heldout_nll_gain_m": 0.04482
+    },
+    {
+      "name": "volmatch_lin_ep6_lr3000",
+      "elapsed_s": 42.42,
+      "config": {
+        "epochs": 6,
+        "lr": 3000.0,
+        "shrink": 0.08,
+        "row_rms_power": 0.0,
+        "volume_matched": true
+      },
+      "auroc_all": 0.9902,
+      "auroc_fw": 0.9496,
+      "acc_zero_all": 0.9385,
+      "acc_nested_cal_all": 0.9385,
+      "acc_zero_fw": 0.9077,
+      "acc_nested_cal_fw": 0.8462,
+      "cal_thresh_all": -0.01081,
+      "cal_thresh_fw": -0.00765,
+      "madison_oof_mean_all": 0.0089,
+      "hamilton_oof_mean_all": -0.03053,
+      "madison_oof_mean_fw": 0.00946,
+      "hamilton_oof_mean_fw": -0.02477,
+      "mean_heldout_nll_gain_h": 0.05676,
+      "mean_heldout_nll_gain_m": 0.03902
+    }
+  ],
+  "cv_5fold_winner": {
+    "config": {
+      "epochs": 6,
+      "lr": 3000.0,
+      "shrink": 0.08,
+      "row_rms_power": 0.0,
+      "volume_matched": false
+    },
+    "auroc_all": 1.0,
+    "auroc_fw": 0.979,
+    "acc_zero_all": 0.7846,
+    "acc_nested_cal_all": 0.9385,
+    "acc_zero_fw": 0.8,
+    "acc_nested_cal_fw": 0.8923,
+    "cal_thresh_all": -0.03815,
+    "cal_thresh_fw": -0.02976,
+    "madison_oof_mean_all": -0.01785,
+    "hamilton_oof_mean_all": -0.05845,
+    "madison_oof_mean_fw": -0.01359,
+    "hamilton_oof_mean_fw": -0.04593,
+    "mean_heldout_nll_gain_h": 0.08522,
+    "mean_heldout_nll_gain_m": 0.03886,
+    "per_paper": [
+      {
+        "paper": 1,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.1572,
+        "nll_hamilton": 3.09658,
+        "nll_madison": 3.13025,
+        "delta_all": -0.03367,
+        "delta_fw": -0.0355,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 6,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.37388,
+        "nll_hamilton": 3.3096,
+        "nll_madison": 3.37822,
+        "delta_all": -0.06861,
+        "delta_fw": -0.04528,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 7,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.29711,
+        "nll_hamilton": 3.24199,
+        "nll_madison": 3.27359,
+        "delta_all": -0.0316,
+        "delta_fw": -0.02197,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 8,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.40606,
+        "nll_hamilton": 3.34204,
+        "nll_madison": 3.38034,
+        "delta_all": -0.0383,
+        "delta_fw": -0.01757,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 9,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.2421,
+        "nll_hamilton": 3.19654,
+        "nll_madison": 3.22854,
+        "delta_all": -0.03201,
+        "delta_fw": -0.01755,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 10,
+        "fold": 0,
+        "true_author": "Madison",
+        "nll_neutral": 3.30993,
+        "nll_hamilton": 3.25805,
+        "nll_madison": 3.27248,
+        "delta_all": -0.01443,
+        "delta_fw": -0.01074,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 11,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.43411,
+        "nll_hamilton": 3.36974,
+        "nll_madison": 3.41957,
+        "delta_all": -0.04983,
+        "delta_fw": -0.04586,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 12,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.46767,
+        "nll_hamilton": 3.39329,
+        "nll_madison": 3.44511,
+        "delta_all": -0.05182,
+        "delta_fw": -0.03745,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 13,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.29242,
+        "nll_hamilton": 3.22604,
+        "nll_madison": 3.27163,
+        "delta_all": -0.04558,
+        "delta_fw": -0.06988,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 14,
+        "fold": 1,
+        "true_author": "Madison",
+        "nll_neutral": 3.36981,
+        "nll_hamilton": 3.32901,
+        "nll_madison": 3.34731,
+        "delta_all": -0.0183,
+        "delta_fw": -0.02437,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 15,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.4009,
+        "nll_hamilton": 3.32273,
+        "nll_madison": 3.38567,
+        "delta_all": -0.06294,
+        "delta_fw": -0.04952,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 16,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.38646,
+        "nll_hamilton": 3.30752,
+        "nll_madison": 3.37369,
+        "delta_all": -0.06618,
+        "delta_fw": -0.05759,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 17,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.35451,
+        "nll_hamilton": 3.28313,
+        "nll_madison": 3.32823,
+        "delta_all": -0.0451,
+        "delta_fw": -0.03931,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 21,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.32445,
+        "nll_hamilton": 3.25224,
+        "nll_madison": 3.30404,
+        "delta_all": -0.05179,
+        "delta_fw": -0.035,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 22,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.36256,
+        "nll_hamilton": 3.28022,
+        "nll_madison": 3.33204,
+        "delta_all": -0.05182,
+        "delta_fw": -0.04621,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 23,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.21155,
+        "nll_hamilton": 3.11821,
+        "nll_madison": 3.16405,
+        "delta_all": -0.04584,
+        "delta_fw": -0.04366,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 24,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.31156,
+        "nll_hamilton": 3.22083,
+        "nll_madison": 3.29814,
+        "delta_all": -0.07731,
+        "delta_fw": -0.06525,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 25,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.4325,
+        "nll_hamilton": 3.35274,
+        "nll_madison": 3.41567,
+        "delta_all": -0.06293,
+        "delta_fw": -0.06704,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 26,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.32764,
+        "nll_hamilton": 3.22598,
+        "nll_madison": 3.30625,
+        "delta_all": -0.08027,
+        "delta_fw": -0.07231,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 27,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.3247,
+        "nll_hamilton": 3.21397,
+        "nll_madison": 3.28032,
+        "delta_all": -0.06635,
+        "delta_fw": -0.04028,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 28,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.34372,
+        "nll_hamilton": 3.25659,
+        "nll_madison": 3.32229,
+        "delta_all": -0.0657,
+        "delta_fw": -0.03042,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 29,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.22039,
+        "nll_hamilton": 3.12763,
+        "nll_madison": 3.20592,
+        "delta_all": -0.07829,
+        "delta_fw": -0.06033,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 30,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.41349,
+        "nll_hamilton": 3.32497,
+        "nll_madison": 3.38582,
+        "delta_all": -0.06084,
+        "delta_fw": -0.04838,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 31,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.3353,
+        "nll_hamilton": 3.24136,
+        "nll_madison": 3.29535,
+        "delta_all": -0.05399,
+        "delta_fw": -0.045,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 32,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.08428,
+        "nll_hamilton": 2.99944,
+        "nll_madison": 3.06606,
+        "delta_all": -0.06662,
+        "delta_fw": -0.06107,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 33,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.1809,
+        "nll_hamilton": 3.07346,
+        "nll_madison": 3.12449,
+        "delta_all": -0.05103,
+        "delta_fw": -0.03709,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 34,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.39176,
+        "nll_hamilton": 3.31741,
+        "nll_madison": 3.36732,
+        "delta_all": -0.04991,
+        "delta_fw": -0.04092,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 35,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.34913,
+        "nll_hamilton": 3.27711,
+        "nll_madison": 3.32317,
+        "delta_all": -0.04606,
+        "delta_fw": -0.04511,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 36,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.39663,
+        "nll_hamilton": 3.31362,
+        "nll_madison": 3.36211,
+        "delta_all": -0.04849,
+        "delta_fw": -0.02272,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 37,
+        "fold": 4,
+        "true_author": "Madison",
+        "nll_neutral": 3.32962,
+        "nll_hamilton": 3.27315,
+        "nll_madison": 3.29592,
+        "delta_all": -0.02277,
+        "delta_fw": -0.00537,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 38,
+        "fold": 1,
+        "true_author": "Madison",
+        "nll_neutral": 3.32651,
+        "nll_hamilton": 3.27653,
+        "nll_madison": 3.30067,
+        "delta_all": -0.02414,
+        "delta_fw": -0.01774,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 39,
+        "fold": 3,
+        "true_author": "Madison",
+        "nll_neutral": 2.99166,
+        "nll_hamilton": 2.94144,
+        "nll_madison": 2.97181,
+        "delta_all": -0.03037,
+        "delta_fw": -0.02136,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 40,
+        "fold": 3,
+        "true_author": "Madison",
+        "nll_neutral": 3.05286,
+        "nll_hamilton": 2.99093,
+        "nll_madison": 3.01997,
+        "delta_all": -0.02904,
+        "delta_fw": -0.01907,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 41,
+        "fold": 1,
+        "true_author": "Madison",
+        "nll_neutral": 3.36884,
+        "nll_hamilton": 3.31187,
+        "nll_madison": 3.32522,
+        "delta_all": -0.01335,
+        "delta_fw": 0.0055,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Madison"
+      },
+      {
+        "paper": 42,
+        "fold": 0,
+        "true_author": "Madison",
+        "nll_neutral": 3.21086,
+        "nll_hamilton": 3.14549,
+        "nll_madison": 3.16373,
+        "delta_all": -0.01824,
+        "delta_fw": -0.02628,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 43,
+        "fold": 2,
+        "true_author": "Madison",
+        "nll_neutral": 3.3068,
+        "nll_hamilton": 3.25253,
+        "nll_madison": 3.2731,
+        "delta_all": -0.02057,
+        "delta_fw": -0.01697,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 44,
+        "fold": 4,
+        "true_author": "Madison",
+        "nll_neutral": 3.16175,
+        "nll_hamilton": 3.10374,
+        "nll_madison": 3.1089,
+        "delta_all": -0.00516,
+        "delta_fw": -0.00191,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 45,
+        "fold": 2,
+        "true_author": "Madison",
+        "nll_neutral": 3.22874,
+        "nll_hamilton": 3.16028,
+        "nll_madison": 3.16513,
+        "delta_all": -0.00484,
+        "delta_fw": -0.01745,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 46,
+        "fold": 0,
+        "true_author": "Madison",
+        "nll_neutral": 3.29196,
+        "nll_hamilton": 3.23745,
+        "nll_madison": 3.25505,
+        "delta_all": -0.0176,
+        "delta_fw": -0.00756,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 47,
+        "fold": 2,
+        "true_author": "Madison",
+        "nll_neutral": 2.79219,
+        "nll_hamilton": 2.71824,
+        "nll_madison": 2.73737,
+        "delta_all": -0.01913,
+        "delta_fw": -0.01011,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 48,
+        "fold": 3,
+        "true_author": "Madison",
+        "nll_neutral": 3.07524,
+        "nll_hamilton": 3.02413,
+        "nll_madison": 3.03614,
+        "delta_all": -0.01202,
+        "delta_fw": -0.01687,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 59,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.23081,
+        "nll_hamilton": 3.11557,
+        "nll_madison": 3.18354,
+        "delta_all": -0.06797,
+        "delta_fw": -0.05816,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 60,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.263,
+        "nll_hamilton": 3.15134,
+        "nll_madison": 3.20858,
+        "delta_all": -0.05724,
+        "delta_fw": -0.03812,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 61,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.25678,
+        "nll_hamilton": 3.13782,
+        "nll_madison": 3.20953,
+        "delta_all": -0.07171,
+        "delta_fw": -0.0546,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 65,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.21855,
+        "nll_hamilton": 3.13031,
+        "nll_madison": 3.19031,
+        "delta_all": -0.06,
+        "delta_fw": -0.0549,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 66,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.23223,
+        "nll_hamilton": 3.10258,
+        "nll_madison": 3.16249,
+        "delta_all": -0.05991,
+        "delta_fw": -0.04323,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 67,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.01957,
+        "nll_hamilton": 2.95091,
+        "nll_madison": 3.01874,
+        "delta_all": -0.06783,
+        "delta_fw": -0.08746,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 68,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.328,
+        "nll_hamilton": 3.21547,
+        "nll_madison": 3.29175,
+        "delta_all": -0.07628,
+        "delta_fw": -0.06496,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 69,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.05331,
+        "nll_hamilton": 2.96066,
+        "nll_madison": 3.03493,
+        "delta_all": -0.07427,
+        "delta_fw": -0.0418,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 70,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.30631,
+        "nll_hamilton": 3.23392,
+        "nll_madison": 3.28419,
+        "delta_all": -0.05027,
+        "delta_fw": -0.034,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 71,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.20932,
+        "nll_hamilton": 3.14092,
+        "nll_madison": 3.19331,
+        "delta_all": -0.05239,
+        "delta_fw": -0.03843,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 72,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.30685,
+        "nll_hamilton": 3.24131,
+        "nll_madison": 3.2948,
+        "delta_all": -0.05349,
+        "delta_fw": -0.03599,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 73,
+        "fold": 3,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.32581,
+        "nll_hamilton": 3.23979,
+        "nll_madison": 3.3057,
+        "delta_all": -0.06591,
+        "delta_fw": -0.0557,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 74,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.31275,
+        "nll_hamilton": 3.21255,
+        "nll_madison": 3.27462,
+        "delta_all": -0.06207,
+        "delta_fw": -0.04339,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 75,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.24596,
+        "nll_hamilton": 3.12423,
+        "nll_madison": 3.2005,
+        "delta_all": -0.07627,
+        "delta_fw": -0.05774,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 76,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.22086,
+        "nll_hamilton": 3.13871,
+        "nll_madison": 3.20052,
+        "delta_all": -0.06181,
+        "delta_fw": -0.04214,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 77,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.29938,
+        "nll_hamilton": 3.18632,
+        "nll_madison": 3.24698,
+        "delta_all": -0.06066,
+        "delta_fw": -0.04979,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 78,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.13216,
+        "nll_hamilton": 3.0503,
+        "nll_madison": 3.1054,
+        "delta_all": -0.0551,
+        "delta_fw": -0.04281,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 79,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.39372,
+        "nll_hamilton": 3.32302,
+        "nll_madison": 3.38569,
+        "delta_all": -0.06267,
+        "delta_fw": -0.06097,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 80,
+        "fold": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.11183,
+        "nll_hamilton": 3.01871,
+        "nll_madison": 3.07987,
+        "delta_all": -0.06116,
+        "delta_fw": -0.02558,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 81,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.1045,
+        "nll_hamilton": 3.01451,
+        "nll_madison": 3.07837,
+        "delta_all": -0.06386,
+        "delta_fw": -0.02958,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 82,
+        "fold": 0,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.05251,
+        "nll_hamilton": 2.94202,
+        "nll_madison": 3.03246,
+        "delta_all": -0.09044,
+        "delta_fw": -0.06838,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 83,
+        "fold": 2,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.18109,
+        "nll_hamilton": 3.10621,
+        "nll_madison": 3.15846,
+        "delta_all": -0.05225,
+        "delta_fw": -0.04488,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 84,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.15605,
+        "nll_hamilton": 3.0841,
+        "nll_madison": 3.13654,
+        "delta_all": -0.05244,
+        "delta_fw": -0.04255,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      },
+      {
+        "paper": 85,
+        "fold": 4,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.33657,
+        "nll_hamilton": 3.26842,
+        "nll_madison": 3.31035,
+        "delta_all": -0.04193,
+        "delta_fw": -0.02883,
+        "pred_zero_all": "Hamilton",
+        "pred_zero_fw": "Hamilton"
+      }
+    ]
+  },
+  "loo_cv_known_65": {
+    "n_hamilton": 51,
+    "n_madison": 14,
+    "auroc_all": 0.979,
+    "auroc_fw": 0.9622,
+    "acc_zero_all": 0.8,
+    "acc_nested_cal_all": 0.9077,
+    "acc_zero_fw": 0.8154,
+    "acc_nested_cal_fw": 0.8769,
+    "cal_thresh_all": -0.03381,
+    "cal_thresh_fw": -0.02567,
+    "madison_loo_mean_all": -0.01569,
+    "hamilton_loo_mean_all": -0.05192,
+    "madison_loo_mean_fw": -0.01217,
+    "hamilton_loo_mean_fw": -0.03917,
+    "per_paper": [
+      {
+        "paper": 1,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.1572,
+        "nll_hamilton": 3.0853,
+        "nll_madison": 3.12227,
+        "delta_all": -0.03698,
+        "delta_fw": -0.03285
+      },
+      {
+        "paper": 6,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.37388,
+        "nll_hamilton": 3.31538,
+        "nll_madison": 3.35555,
+        "delta_all": -0.04017,
+        "delta_fw": -0.02404
+      },
+      {
+        "paper": 7,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.29711,
+        "nll_hamilton": 3.24445,
+        "nll_madison": 3.27295,
+        "delta_all": -0.0285,
+        "delta_fw": -0.02697
+      },
+      {
+        "paper": 8,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.40606,
+        "nll_hamilton": 3.34266,
+        "nll_madison": 3.37029,
+        "delta_all": -0.02763,
+        "delta_fw": -0.01097
+      },
+      {
+        "paper": 9,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.2421,
+        "nll_hamilton": 3.19086,
+        "nll_madison": 3.21691,
+        "delta_all": -0.02605,
+        "delta_fw": -0.01757
+      },
+      {
+        "paper": 10,
+        "true_author": "Madison",
+        "nll_neutral": 3.30993,
+        "nll_hamilton": 3.24295,
+        "nll_madison": 3.27645,
+        "delta_all": -0.0335,
+        "delta_fw": -0.02115
+      },
+      {
+        "paper": 11,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.43411,
+        "nll_hamilton": 3.36258,
+        "nll_madison": 3.4132,
+        "delta_all": -0.05062,
+        "delta_fw": -0.03695
+      },
+      {
+        "paper": 12,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.46767,
+        "nll_hamilton": 3.3938,
+        "nll_madison": 3.43764,
+        "delta_all": -0.04384,
+        "delta_fw": -0.02495
+      },
+      {
+        "paper": 13,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.29242,
+        "nll_hamilton": 3.23434,
+        "nll_madison": 3.25578,
+        "delta_all": -0.02143,
+        "delta_fw": -0.02984
+      },
+      {
+        "paper": 14,
+        "true_author": "Madison",
+        "nll_neutral": 3.36981,
+        "nll_hamilton": 3.32078,
+        "nll_madison": 3.34013,
+        "delta_all": -0.01935,
+        "delta_fw": -0.02633
+      },
+      {
+        "paper": 15,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.4009,
+        "nll_hamilton": 3.3234,
+        "nll_madison": 3.37105,
+        "delta_all": -0.04765,
+        "delta_fw": -0.03418
+      },
+      {
+        "paper": 16,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.38646,
+        "nll_hamilton": 3.29699,
+        "nll_madison": 3.35353,
+        "delta_all": -0.05654,
+        "delta_fw": -0.04416
+      },
+      {
+        "paper": 17,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.35451,
+        "nll_hamilton": 3.28361,
+        "nll_madison": 3.31313,
+        "delta_all": -0.02952,
+        "delta_fw": -0.01788
+      },
+      {
+        "paper": 21,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.32445,
+        "nll_hamilton": 3.23838,
+        "nll_madison": 3.2906,
+        "delta_all": -0.05222,
+        "delta_fw": -0.03749
+      },
+      {
+        "paper": 22,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.36256,
+        "nll_hamilton": 3.27732,
+        "nll_madison": 3.32329,
+        "delta_all": -0.04597,
+        "delta_fw": -0.05566
+      },
+      {
+        "paper": 23,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.21155,
+        "nll_hamilton": 3.1134,
+        "nll_madison": 3.15072,
+        "delta_all": -0.03732,
+        "delta_fw": -0.02958
+      },
+      {
+        "paper": 24,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.31156,
+        "nll_hamilton": 3.21049,
+        "nll_madison": 3.2798,
+        "delta_all": -0.06931,
+        "delta_fw": -0.05756
+      },
+      {
+        "paper": 25,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.4325,
+        "nll_hamilton": 3.33928,
+        "nll_madison": 3.40761,
+        "delta_all": -0.06833,
+        "delta_fw": -0.04895
+      },
+      {
+        "paper": 26,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.32764,
+        "nll_hamilton": 3.22964,
+        "nll_madison": 3.2931,
+        "delta_all": -0.06346,
+        "delta_fw": -0.05317
+      },
+      {
+        "paper": 27,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.3247,
+        "nll_hamilton": 3.20581,
+        "nll_madison": 3.27168,
+        "delta_all": -0.06587,
+        "delta_fw": -0.03461
+      },
+      {
+        "paper": 28,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.34372,
+        "nll_hamilton": 3.2549,
+        "nll_madison": 3.31061,
+        "delta_all": -0.05571,
+        "delta_fw": -0.03039
+      },
+      {
+        "paper": 29,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.22039,
+        "nll_hamilton": 3.12472,
+        "nll_madison": 3.18769,
+        "delta_all": -0.06296,
+        "delta_fw": -0.03505
+      },
+      {
+        "paper": 30,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.41349,
+        "nll_hamilton": 3.32381,
+        "nll_madison": 3.3749,
+        "delta_all": -0.05109,
+        "delta_fw": -0.03626
+      },
+      {
+        "paper": 31,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.3353,
+        "nll_hamilton": 3.23443,
+        "nll_madison": 3.28782,
+        "delta_all": -0.05338,
+        "delta_fw": -0.05068
+      },
+      {
+        "paper": 32,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.08428,
+        "nll_hamilton": 3.00611,
+        "nll_madison": 3.06566,
+        "delta_all": -0.05955,
+        "delta_fw": -0.04171
+      },
+      {
+        "paper": 33,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.1809,
+        "nll_hamilton": 3.06554,
+        "nll_madison": 3.12885,
+        "delta_all": -0.06331,
+        "delta_fw": -0.03246
+      },
+      {
+        "paper": 34,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.39176,
+        "nll_hamilton": 3.30822,
+        "nll_madison": 3.35749,
+        "delta_all": -0.04927,
+        "delta_fw": -0.03842
+      },
+      {
+        "paper": 35,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.34913,
+        "nll_hamilton": 3.26846,
+        "nll_madison": 3.31921,
+        "delta_all": -0.05075,
+        "delta_fw": -0.04617
+      },
+      {
+        "paper": 36,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.39663,
+        "nll_hamilton": 3.30658,
+        "nll_madison": 3.35925,
+        "delta_all": -0.05267,
+        "delta_fw": -0.02924
+      },
+      {
+        "paper": 37,
+        "true_author": "Madison",
+        "nll_neutral": 3.32962,
+        "nll_hamilton": 3.26951,
+        "nll_madison": 3.29012,
+        "delta_all": -0.02061,
+        "delta_fw": -0.0077
+      },
+      {
+        "paper": 38,
+        "true_author": "Madison",
+        "nll_neutral": 3.32651,
+        "nll_hamilton": 3.26781,
+        "nll_madison": 3.28758,
+        "delta_all": -0.01976,
+        "delta_fw": -0.02516
+      },
+      {
+        "paper": 39,
+        "true_author": "Madison",
+        "nll_neutral": 2.99166,
+        "nll_hamilton": 2.94194,
+        "nll_madison": 2.95461,
+        "delta_all": -0.01268,
+        "delta_fw": -0.00813
+      },
+      {
+        "paper": 40,
+        "true_author": "Madison",
+        "nll_neutral": 3.05286,
+        "nll_hamilton": 2.9887,
+        "nll_madison": 3.02175,
+        "delta_all": -0.03306,
+        "delta_fw": -0.01772
+      },
+      {
+        "paper": 41,
+        "true_author": "Madison",
+        "nll_neutral": 3.36884,
+        "nll_hamilton": 3.30726,
+        "nll_madison": 3.31433,
+        "delta_all": -0.00706,
+        "delta_fw": 0.009
+      },
+      {
+        "paper": 42,
+        "true_author": "Madison",
+        "nll_neutral": 3.21086,
+        "nll_hamilton": 3.14556,
+        "nll_madison": 3.15441,
+        "delta_all": -0.00885,
+        "delta_fw": -0.00358
+      },
+      {
+        "paper": 43,
+        "true_author": "Madison",
+        "nll_neutral": 3.3068,
+        "nll_hamilton": 3.25009,
+        "nll_madison": 3.26607,
+        "delta_all": -0.01598,
+        "delta_fw": -0.02627
+      },
+      {
+        "paper": 44,
+        "true_author": "Madison",
+        "nll_neutral": 3.16175,
+        "nll_hamilton": 3.08887,
+        "nll_madison": 3.1054,
+        "delta_all": -0.01653,
+        "delta_fw": 0.00117
+      },
+      {
+        "paper": 45,
+        "true_author": "Madison",
+        "nll_neutral": 3.22874,
+        "nll_hamilton": 3.15206,
+        "nll_madison": 3.14994,
+        "delta_all": 0.00212,
+        "delta_fw": -0.00414
+      },
+      {
+        "paper": 46,
+        "true_author": "Madison",
+        "nll_neutral": 3.29196,
+        "nll_hamilton": 3.22634,
+        "nll_madison": 3.2565,
+        "delta_all": -0.03016,
+        "delta_fw": -0.01691
+      },
+      {
+        "paper": 47,
+        "true_author": "Madison",
+        "nll_neutral": 2.79219,
+        "nll_hamilton": 2.72652,
+        "nll_madison": 2.72832,
+        "delta_all": -0.00179,
+        "delta_fw": -0.01385
+      },
+      {
+        "paper": 48,
+        "true_author": "Madison",
+        "nll_neutral": 3.07524,
+        "nll_hamilton": 3.02085,
+        "nll_madison": 3.02325,
+        "delta_all": -0.00241,
+        "delta_fw": -0.00966
+      },
+      {
+        "paper": 59,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.23081,
+        "nll_hamilton": 3.10354,
+        "nll_madison": 3.1698,
+        "delta_all": -0.06626,
+        "delta_fw": -0.05176
+      },
+      {
+        "paper": 60,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.263,
+        "nll_hamilton": 3.15168,
+        "nll_madison": 3.19304,
+        "delta_all": -0.04137,
+        "delta_fw": -0.04449
+      },
+      {
+        "paper": 61,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.25678,
+        "nll_hamilton": 3.14851,
+        "nll_madison": 3.19424,
+        "delta_all": -0.04573,
+        "delta_fw": -0.02994
+      },
+      {
+        "paper": 65,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.21855,
+        "nll_hamilton": 3.12961,
+        "nll_madison": 3.17382,
+        "delta_all": -0.04422,
+        "delta_fw": -0.05027
+      },
+      {
+        "paper": 66,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.23223,
+        "nll_hamilton": 3.10802,
+        "nll_madison": 3.15503,
+        "delta_all": -0.04701,
+        "delta_fw": -0.02189
+      },
+      {
+        "paper": 67,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.01957,
+        "nll_hamilton": 2.9444,
+        "nll_madison": 3.01654,
+        "delta_all": -0.07214,
+        "delta_fw": -0.06979
+      },
+      {
+        "paper": 68,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.328,
+        "nll_hamilton": 3.21623,
+        "nll_madison": 3.28686,
+        "delta_all": -0.07063,
+        "delta_fw": -0.04872
+      },
+      {
+        "paper": 69,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.05331,
+        "nll_hamilton": 2.96061,
+        "nll_madison": 3.02178,
+        "delta_all": -0.06118,
+        "delta_fw": -0.03536
+      },
+      {
+        "paper": 70,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.30631,
+        "nll_hamilton": 3.22993,
+        "nll_madison": 3.28835,
+        "delta_all": -0.05842,
+        "delta_fw": -0.05279
+      },
+      {
+        "paper": 71,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.20932,
+        "nll_hamilton": 3.13326,
+        "nll_madison": 3.19025,
+        "delta_all": -0.05699,
+        "delta_fw": -0.04367
+      },
+      {
+        "paper": 72,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.30685,
+        "nll_hamilton": 3.23168,
+        "nll_madison": 3.29589,
+        "delta_all": -0.0642,
+        "delta_fw": -0.04242
+      },
+      {
+        "paper": 73,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.32581,
+        "nll_hamilton": 3.23263,
+        "nll_madison": 3.28404,
+        "delta_all": -0.05141,
+        "delta_fw": -0.04957
+      },
+      {
+        "paper": 74,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.31275,
+        "nll_hamilton": 3.21334,
+        "nll_madison": 3.25728,
+        "delta_all": -0.04393,
+        "delta_fw": -0.03096
+      },
+      {
+        "paper": 75,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.24596,
+        "nll_hamilton": 3.12784,
+        "nll_madison": 3.19451,
+        "delta_all": -0.06667,
+        "delta_fw": -0.05422
+      },
+      {
+        "paper": 76,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.22086,
+        "nll_hamilton": 3.12884,
+        "nll_madison": 3.18594,
+        "delta_all": -0.0571,
+        "delta_fw": -0.0517
+      },
+      {
+        "paper": 77,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.29938,
+        "nll_hamilton": 3.18396,
+        "nll_madison": 3.25029,
+        "delta_all": -0.06633,
+        "delta_fw": -0.05096
+      },
+      {
+        "paper": 78,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.13216,
+        "nll_hamilton": 3.04206,
+        "nll_madison": 3.09527,
+        "delta_all": -0.05321,
+        "delta_fw": -0.04623
+      },
+      {
+        "paper": 79,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.39372,
+        "nll_hamilton": 3.32972,
+        "nll_madison": 3.37202,
+        "delta_all": -0.04231,
+        "delta_fw": -0.03796
+      },
+      {
+        "paper": 80,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.11183,
+        "nll_hamilton": 3.01691,
+        "nll_madison": 3.06868,
+        "delta_all": -0.05177,
+        "delta_fw": -0.03032
+      },
+      {
+        "paper": 81,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.1045,
+        "nll_hamilton": 3.0099,
+        "nll_madison": 3.06933,
+        "delta_all": -0.05943,
+        "delta_fw": -0.03235
+      },
+      {
+        "paper": 82,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.05251,
+        "nll_hamilton": 2.94444,
+        "nll_madison": 3.02635,
+        "delta_all": -0.08191,
+        "delta_fw": -0.07318
+      },
+      {
+        "paper": 83,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.18109,
+        "nll_hamilton": 3.10781,
+        "nll_madison": 3.14946,
+        "delta_all": -0.04165,
+        "delta_fw": -0.02623
+      },
+      {
+        "paper": 84,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.15605,
+        "nll_hamilton": 3.07745,
+        "nll_madison": 3.12348,
+        "delta_all": -0.04603,
+        "delta_fw": -0.03408
+      },
+      {
+        "paper": 85,
+        "true_author": "Hamilton",
+        "nll_neutral": 3.33657,
+        "nll_hamilton": 3.26058,
+        "nll_madison": 3.30872,
+        "delta_all": -0.04815,
+        "delta_fw": -0.0311
+      }
+    ]
+  },
+  "jay_oof_3way": [
+    {
+      "paper": 2,
+      "tokens": 2572,
+      "nll_neutral": 3.36096,
+      "nll_hamilton": 3.31403,
+      "nll_madison": 3.33836,
+      "nll_jay_oof": 3.41987,
+      "pred_3way_oof": "Hamilton"
+    },
+    {
+      "paper": 3,
+      "tokens": 2217,
+      "nll_neutral": 3.42475,
+      "nll_hamilton": 3.36984,
+      "nll_madison": 3.39805,
+      "nll_jay_oof": 3.49246,
+      "pred_3way_oof": "Hamilton"
+    },
+    {
+      "paper": 4,
+      "tokens": 2483,
+      "nll_neutral": 3.52172,
+      "nll_hamilton": 3.47714,
+      "nll_madison": 3.50998,
+      "nll_jay_oof": 3.55632,
+      "pred_3way_oof": "Hamilton"
+    },
+    {
+      "paper": 5,
+      "tokens": 2149,
+      "nll_neutral": 3.43726,
+      "nll_hamilton": 3.39161,
+      "nll_madison": 3.42601,
+      "nll_jay_oof": 3.56437,
+      "pred_3way_oof": "Hamilton"
+    },
+    {
+      "paper": 64,
+      "tokens": 3486,
+      "nll_neutral": 3.33143,
+      "nll_hamilton": 3.26634,
+      "nll_madison": 3.3061,
+      "nll_jay_oof": 3.40287,
+      "pred_3way_oof": "Hamilton"
+    }
+  ],
+  "disputed_summary": {
+    "total": 12,
+    "all_token_madison_zero": 3,
+    "all_token_madison_cal": 11,
+    "fw_only_madison_zero": 6,
+    "fw_only_madison_cal": 12,
+    "net_log_odds_all_nats": -220.8,
+    "net_log_odds_fw_nats": -15.0,
+    "mosteller_wallace_consensus": "12/12 Madison"
+  },
+  "disputed": [
+    {
+      "paper": 49,
+      "tokens": 2523,
+      "fw_tokens": 1042,
+      "nll_neutral": 3.24936,
+      "nll_hamilton": 3.18318,
+      "nll_madison": 3.17966,
+      "nll_jay": 3.33785,
+      "delta_all": 0.00352,
+      "total_log_odds_all": 8.9,
+      "delta_fw": 0.01256,
+      "total_log_odds_fw": 13.1,
+      "pred_all_zero": "Madison",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Madison",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 50,
+      "tokens": 1802,
+      "fw_tokens": 696,
+      "nll_neutral": 3.15695,
+      "nll_hamilton": 3.09024,
+      "nll_madison": 3.11014,
+      "nll_jay": 3.30846,
+      "delta_all": -0.01989,
+      "total_log_odds_all": -35.9,
+      "delta_fw": -0.00525,
+      "total_log_odds_fw": -3.7,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 51,
+      "tokens": 2827,
+      "fw_tokens": 1190,
+      "nll_neutral": 3.28911,
+      "nll_hamilton": 3.23549,
+      "nll_madison": 3.22118,
+      "nll_jay": 3.36869,
+      "delta_all": 0.0143,
+      "total_log_odds_all": 40.4,
+      "delta_fw": 0.00727,
+      "total_log_odds_fw": 8.7,
+      "pred_all_zero": "Madison",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Madison",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 52,
+      "tokens": 2762,
+      "fw_tokens": 1160,
+      "nll_neutral": 3.23398,
+      "nll_hamilton": 3.17438,
+      "nll_madison": 3.20901,
+      "nll_jay": 3.36528,
+      "delta_all": -0.03464,
+      "total_log_odds_all": -95.7,
+      "delta_fw": -0.02052,
+      "total_log_odds_fw": -23.8,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Hamilton",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 53,
+      "tokens": 3194,
+      "fw_tokens": 1344,
+      "nll_neutral": 3.30184,
+      "nll_hamilton": 3.26051,
+      "nll_madison": 3.27611,
+      "nll_jay": 3.43298,
+      "delta_all": -0.01561,
+      "total_log_odds_all": -49.9,
+      "delta_fw": -0.00753,
+      "total_log_odds_fw": -10.1,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 54,
+      "tokens": 2917,
+      "fw_tokens": 1306,
+      "nll_neutral": 3.2369,
+      "nll_hamilton": 3.18456,
+      "nll_madison": 3.19776,
+      "nll_jay": 3.41847,
+      "delta_all": -0.01319,
+      "total_log_odds_all": -38.5,
+      "delta_fw": -0.00385,
+      "total_log_odds_fw": -5.0,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 55,
+      "tokens": 3049,
+      "fw_tokens": 1269,
+      "nll_neutral": 3.2298,
+      "nll_hamilton": 3.17282,
+      "nll_madison": 3.18741,
+      "nll_jay": 3.34559,
+      "delta_all": -0.01459,
+      "total_log_odds_all": -44.5,
+      "delta_fw": 0.00252,
+      "total_log_odds_fw": 3.2,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Madison",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 56,
+      "tokens": 2415,
+      "fw_tokens": 1015,
+      "nll_neutral": 3.27606,
+      "nll_hamilton": 3.21483,
+      "nll_madison": 3.22304,
+      "nll_jay": 3.38043,
+      "delta_all": -0.00821,
+      "total_log_odds_all": -19.8,
+      "delta_fw": 0.00147,
+      "total_log_odds_fw": 1.5,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Madison",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 57,
+      "tokens": 3320,
+      "fw_tokens": 1383,
+      "nll_neutral": 3.21479,
+      "nll_hamilton": 3.15635,
+      "nll_madison": 3.16074,
+      "nll_jay": 3.28855,
+      "delta_all": -0.00439,
+      "total_log_odds_all": -14.6,
+      "delta_fw": -0.00977,
+      "total_log_odds_fw": -13.5,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 58,
+      "tokens": 3164,
+      "fw_tokens": 1309,
+      "nll_neutral": 3.29765,
+      "nll_hamilton": 3.2451,
+      "nll_madison": 3.2461,
+      "nll_jay": 3.45726,
+      "delta_all": -0.001,
+      "total_log_odds_all": -3.2,
+      "delta_fw": -0.0019,
+      "total_log_odds_fw": -2.5,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 62,
+      "tokens": 3675,
+      "fw_tokens": 1485,
+      "nll_neutral": 3.29663,
+      "nll_hamilton": 3.22943,
+      "nll_madison": 3.232,
+      "nll_jay": 3.38232,
+      "delta_all": -0.00257,
+      "total_log_odds_all": -9.4,
+      "delta_fw": 0.0004,
+      "total_log_odds_fw": 0.6,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Madison",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 63,
+      "tokens": 4804,
+      "fw_tokens": 1883,
+      "nll_neutral": 3.24275,
+      "nll_hamilton": 3.18898,
+      "nll_madison": 3.18035,
+      "nll_jay": 3.3644,
+      "delta_all": 0.00863,
+      "total_log_odds_all": 41.4,
+      "delta_fw": 0.00876,
+      "total_log_odds_fw": 16.5,
+      "pred_all_zero": "Madison",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Madison",
+      "pred_fw_cal": "Madison"
+    }
+  ],
+  "joint_hm": [
+    {
+      "paper": 18,
+      "tokens": 3664,
+      "fw_tokens": 1200,
+      "nll_neutral": 3.23071,
+      "nll_hamilton": 3.18261,
+      "nll_madison": 3.20405,
+      "nll_jay": 3.28249,
+      "delta_all": -0.02144,
+      "total_log_odds_all": -78.6,
+      "delta_fw": -0.01128,
+      "total_log_odds_fw": -13.5,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 19,
+      "tokens": 3471,
+      "fw_tokens": 1124,
+      "nll_neutral": 3.24918,
+      "nll_hamilton": 3.19645,
+      "nll_madison": 3.22106,
+      "nll_jay": 3.31857,
+      "delta_all": -0.02461,
+      "total_log_odds_all": -85.4,
+      "delta_fw": -0.0133,
+      "total_log_odds_fw": -15.0,
+      "pred_all_zero": "Hamilton",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    },
+    {
+      "paper": 20,
+      "tokens": 2653,
+      "fw_tokens": 840,
+      "nll_neutral": 3.34057,
+      "nll_hamilton": 3.30456,
+      "nll_madison": 3.29615,
+      "nll_jay": 3.4103,
+      "delta_all": 0.00841,
+      "total_log_odds_all": 22.3,
+      "delta_fw": -0.00797,
+      "total_log_odds_fw": -6.7,
+      "pred_all_zero": "Madison",
+      "pred_all_cal": "Madison",
+      "pred_fw_zero": "Hamilton",
+      "pred_fw_cal": "Madison"
+    }
+  ],
+  "lexical_markers_disputed": {
+    "madison_markers": [
+      {
+        "word": "legislative",
+        "count": 39,
+        "mean_delta_nats": 0.8517,
+        "total_delta_nats": 33.22
+      },
+      {
+        "word": "the",
+        "count": 2270,
+        "mean_delta_nats": 0.0102,
+        "total_delta_nats": 23.21
+      },
+      {
+        "word": "place",
+        "count": 29,
+        "mean_delta_nats": 0.6577,
+        "total_delta_nats": 19.07
+      },
+      {
+        "word": "by",
+        "count": 278,
+        "mean_delta_nats": 0.0593,
+        "total_delta_nats": 16.5
+      },
+      {
+        "word": "senate",
+        "count": 42,
+        "mean_delta_nats": 0.3892,
+        "total_delta_nats": 16.34
+      },
+      {
+        "word": "representation",
+        "count": 28,
+        "mean_delta_nats": 0.4784,
+        "total_delta_nats": 13.4
+      },
+      {
+        "word": "be",
+        "count": 584,
+        "mean_delta_nats": 0.0212,
+        "total_delta_nats": 12.39
+      },
+      {
+        "word": "other",
+        "count": 108,
+        "mean_delta_nats": 0.1147,
+        "total_delta_nats": 12.39
+      },
+      {
+        "word": "are",
+        "count": 156,
+        "mean_delta_nats": 0.0744,
+        "total_delta_nats": 11.6
+      },
+      {
+        "word": "subject",
+        "count": 26,
+        "mean_delta_nats": 0.4421,
+        "total_delta_nats": 11.49
+      },
+      {
+        "word": "departments",
+        "count": 18,
+        "mean_delta_nats": 0.6099,
+        "total_delta_nats": 10.98
+      },
+      {
+        "word": "whole",
+        "count": 26,
+        "mean_delta_nats": 0.4069,
+        "total_delta_nats": 10.58
+      },
+      {
+        "word": "body",
+        "count": 22,
+        "mean_delta_nats": 0.4636,
+        "total_delta_nats": 10.2
+      },
+      {
+        "word": "republican",
+        "count": 17,
+        "mean_delta_nats": 0.5851,
+        "total_delta_nats": 9.95
+      },
+      {
+        "word": "same",
+        "count": 53,
+        "mean_delta_nats": 0.179,
+        "total_delta_nats": 9.49
+      }
+    ],
+    "hamilton_markers": [
+      {
+        "word": "legislature",
+        "count": 33,
+        "mean_delta_nats": -0.8704,
+        "total_delta_nats": -28.72
+      },
+      {
+        "word": "not",
+        "count": 177,
+        "mean_delta_nats": -0.1524,
+        "total_delta_nats": -26.97
+      },
+      {
+        "word": "liberties",
+        "count": 6,
+        "mean_delta_nats": -3.8353,
+        "total_delta_nats": -23.01
+      },
+      {
+        "word": "of",
+        "count": 1426,
+        "mean_delta_nats": -0.0121,
+        "total_delta_nats": -17.26
+      },
+      {
+        "word": "number",
+        "count": 68,
+        "mean_delta_nats": -0.2042,
+        "total_delta_nats": -13.89
+      },
+      {
+        "word": "state",
+        "count": 94,
+        "mean_delta_nats": -0.1369,
+        "total_delta_nats": -12.87
+      },
+      {
+        "word": "with",
+        "count": 128,
+        "mean_delta_nats": -0.0985,
+        "total_delta_nats": -12.61
+      },
+      {
+        "word": "part",
+        "count": 31,
+        "mean_delta_nats": -0.4027,
+        "total_delta_nats": -12.48
+      },
+      {
+        "word": "assemblies",
+        "count": 9,
+        "mean_delta_nats": -1.2663,
+        "total_delta_nats": -11.4
+      },
+      {
+        "word": "influence",
+        "count": 17,
+        "mean_delta_nats": -0.6098,
+        "total_delta_nats": -10.37
+      },
+      {
+        "word": "their",
+        "count": 149,
+        "mean_delta_nats": -0.0688,
+        "total_delta_nats": -10.25
+      },
+      {
+        "word": "government",
+        "count": 123,
+        "mean_delta_nats": -0.0814,
+        "total_delta_nats": -10.01
+      },
+      {
+        "word": "states",
+        "count": 113,
+        "mean_delta_nats": -0.0835,
+        "total_delta_nats": -9.43
+      },
+      {
+        "word": "is",
+        "count": 286,
+        "mean_delta_nats": -0.0314,
+        "total_delta_nats": -8.98
+      },
+      {
+        "word": "at",
+        "count": 75,
+        "mean_delta_nats": -0.1022,
+        "total_delta_nats": -7.67
+      }
+    ]
+  },
+  "mw_classic_marker_audit_disputed": [
+    {
+      "word": "by",
+      "count": 278,
+      "mean_delta_nats": 0.0593,
+      "total_delta_nats": 16.5,
+      "favors": "Madison"
+    },
+    {
+      "word": "are",
+      "count": 156,
+      "mean_delta_nats": 0.0744,
+      "total_delta_nats": 11.6,
+      "favors": "Madison"
+    },
+    {
+      "word": "in",
+      "count": 534,
+      "mean_delta_nats": 0.0143,
+      "total_delta_nats": 7.63,
+      "favors": "Madison"
+    },
+    {
+      "word": "however",
+      "count": 17,
+      "mean_delta_nats": 0.3405,
+      "total_delta_nats": 5.79,
+      "favors": "Madison"
+    },
+    {
+      "word": "from",
+      "count": 134,
+      "mean_delta_nats": 0.0369,
+      "total_delta_nats": 4.94,
+      "favors": "Madison"
+    },
+    {
+      "word": "to",
+      "count": 752,
+      "mean_delta_nats": 0.0065,
+      "total_delta_nats": 4.87,
+      "favors": "Madison"
+    },
+    {
+      "word": "and",
+      "count": 592,
+      "mean_delta_nats": 0.008,
+      "total_delta_nats": 4.72,
+      "favors": "Madison"
+    },
+    {
+      "word": "whilst",
+      "count": 9,
+      "mean_delta_nats": 0.4085,
+      "total_delta_nats": 3.68,
+      "favors": "Madison"
+    },
+    {
+      "word": "on",
+      "count": 189,
+      "mean_delta_nats": 0.0187,
+      "total_delta_nats": 3.53,
+      "favors": "Madison"
+    },
+    {
+      "word": "its",
+      "count": 60,
+      "mean_delta_nats": 0.0344,
+      "total_delta_nats": 2.06,
+      "favors": "Madison"
+    },
+    {
+      "word": "within",
+      "count": 34,
+      "mean_delta_nats": 0.0479,
+      "total_delta_nats": 1.63,
+      "favors": "Madison"
+    },
+    {
+      "word": "without",
+      "count": 30,
+      "mean_delta_nats": 0.0249,
+      "total_delta_nats": 0.75,
+      "favors": "Madison"
+    },
+    {
+      "word": "particularly",
+      "count": 10,
+      "mean_delta_nats": 0.039,
+      "total_delta_nats": 0.39,
+      "favors": "Madison"
+    },
+    {
+      "word": "kind",
+      "count": 1,
+      "mean_delta_nats": 0.1594,
+      "total_delta_nats": 0.16,
+      "favors": "Madison"
+    },
+    {
+      "word": "though",
+      "count": 6,
+      "mean_delta_nats": 0.0227,
+      "total_delta_nats": 0.14,
+      "favors": "Madison"
+    },
+    {
+      "word": "as",
+      "count": 240,
+      "mean_delta_nats": -0.0003,
+      "total_delta_nats": -0.08,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "work",
+      "count": 1,
+      "mean_delta_nats": -0.1109,
+      "total_delta_nats": -0.11,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "although",
+      "count": 4,
+      "mean_delta_nats": -0.0478,
+      "total_delta_nats": -0.19,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "consequently",
+      "count": 9,
+      "mean_delta_nats": -0.0524,
+      "total_delta_nats": -0.47,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "this",
+      "count": 164,
+      "mean_delta_nats": -0.003,
+      "total_delta_nats": -0.49,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "also",
+      "count": 18,
+      "mean_delta_nats": -0.037,
+      "total_delta_nats": -0.67,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "matter",
+      "count": 2,
+      "mean_delta_nats": -0.4771,
+      "total_delta_nats": -0.95,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "upon",
+      "count": 3,
+      "mean_delta_nats": -0.3367,
+      "total_delta_nats": -1.01,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "more",
+      "count": 88,
+      "mean_delta_nats": -0.0163,
+      "total_delta_nats": -1.44,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "there",
+      "count": 32,
+      "mean_delta_nats": -0.0646,
+      "total_delta_nats": -2.07,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "always",
+      "count": 5,
+      "mean_delta_nats": -0.5189,
+      "total_delta_nats": -2.59,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "which",
+      "count": 287,
+      "mean_delta_nats": -0.019,
+      "total_delta_nats": -5.46,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "is",
+      "count": 286,
+      "mean_delta_nats": -0.0314,
+      "total_delta_nats": -8.98,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "with",
+      "count": 128,
+      "mean_delta_nats": -0.0985,
+      "total_delta_nats": -12.61,
+      "favors": "Hamilton"
+    },
+    {
+      "word": "of",
+      "count": 1426,
+      "mean_delta_nats": -0.0121,
+      "total_delta_nats": -17.26,
+      "favors": "Hamilton"
+    }
+  ],
+  "hotswap_ms": {
+    "trials": [
+      18.952,
+      18.953,
+      18.948,
+      19.071
+    ],
+    "median_ms": 18.953
+  }
+}

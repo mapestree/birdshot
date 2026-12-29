@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420">
+
+  <style>
+    .bg { fill: #0d1117; }
+    .card { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .grid { stroke: #21262d; stroke-width: 1; stroke-dasharray: 3,3; }
+    .axis { stroke: #484f58; stroke-width: 1.5; }
+    .title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; }
+    .subtitle { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; }
+    .panel-title { fill: #e6edf3; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 600; }
+    .tick { fill: #8b949e; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
+    .label { fill: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 500; }
+    .val { fill: #f0f6fc; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; }
+    .note { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; }
+  </style>
+
+  <rect class="bg" width="1040" height="420" rx="10"/>
+  <text class="title" x="28" y="36">RTX 5090 Silicon Profile: Core L2 Footprint vs. 64× Engram Flatness</text>
+  <text class="subtitle" x="28" y="56">Left: Batched throughput as core weights grow inside 96 MiB L2  |  Right: 64 MiB → 4.0 GiB Engram under unique random prompts</text>
+  <rect class="card" x="24" y="72" width="494" height="324" rx="8"/>
+  <rect class="card" x="534" y="72" width="482" height="324" rx="8"/>
+  <text class="panel-title" x="40" y="96">Core Size Scaling inside 96 MiB L2 (256 MiB Engram)</text>
+  <text class="panel-title" x="550" y="96">64× Engram Scaling on 18.4M Core (Unique Random Prompts)</text>
+  <line class="axis" x1="84" y1="348" x2="492" y2="348"/>
+  <line class="axis" x1="84" y1="120" x2="84" y2="348"/>
+  <line class="grid" x1="84.0" y1="120" x2="84.0" y2="348"/>
+  <text class="tick" x="84.0" y="365" text-anchor="middle">0 MiB</text>
+  <line class="grid" x1="169.0" y1="120" x2="169.0" y2="348"/>
+  <text class="tick" x="169.0" y="365" text-anchor="middle">15 MiB</text>
+  <line class="grid" x1="254.0" y1="120" x2="254.0" y2="348"/>
+  <text class="tick" x="254.0" y="365" text-anchor="middle">30 MiB</text>
+  <line class="grid" x1="339.0" y1="120" x2="339.0" y2="348"/>
+  <text class="tick" x="339.0" y="365" text-anchor="middle">45 MiB</text>
+  <line class="grid" x1="424.0" y1="120" x2="424.0" y2="348"/>
+  <text class="tick" x="424.0" y="365" text-anchor="middle">60 MiB</text>
+  <line class="grid" x1="84" y1="348.0" x2="492" y2="348.0"/>
+  <text class="tick" x="76" y="352.0" text-anchor="end">0K</text>
+  <line class="grid" x1="84" y1="296.2" x2="492" y2="296.2"/>
+  <text class="tick" x="76" y="300.2" text-anchor="end">300K</text>
+  <line class="grid" x1="84" y1="244.4" x2="492" y2="244.4"/>
+  <text class="tick" x="76" y="248.4" text-anchor="end">600K</text>
+  <line class="grid" x1="84" y1="192.5" x2="492" y2="192.5"/>
+  <text class="tick" x="76" y="196.5" text-anchor="end">900K</text>
+  <line class="grid" x1="84" y1="140.7" x2="492" y2="140.7"/>
+  <text class="tick" x="76" y="144.7" text-anchor="end">1200K</text>
+  <polyline fill="none" stroke="#f59e0b" stroke-width="2.5" points="99.3,146.5 143.7,262.2 180.1,291.1 250.1,307.2 350.7,324.3 451.3,331.3"/>
+  <circle cx="99.3" cy="146.5" r="4.5" fill="#f59e0b" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="109.3" y="150.5" text-anchor="start" fill="#f59e0b">4.4M (1167K)</text>
+  <circle cx="143.7" cy="262.2" r="6.0" fill="#10b981" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="153.7" y="254.2" text-anchor="start" fill="#10b981">18.4M (497K)</text>
+  <circle cx="180.1" cy="291.1" r="4.5" fill="#f59e0b" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="190.1" y="283.1" text-anchor="start" fill="#f59e0b">30.0M (329K)</text>
+  <circle cx="250.1" cy="307.2" r="4.5" fill="#f59e0b" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="260.1" y="299.2" text-anchor="start" fill="#f59e0b">52.5M (236K)</text>
+  <circle cx="350.7" cy="324.3" r="4.5" fill="#f59e0b" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="358.7" y="310.3" text-anchor="start" fill="#f59e0b">85.5M (137K)</text>
+  <circle cx="451.3" cy="331.3" r="4.5" fill="#f59e0b" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="447.3" y="349.3" text-anchor="end" fill="#f59e0b">118.5M (97K)</text>
+  <text class="note" x="288" y="384" text-anchor="middle">Hot L2 Core Footprint (MiB out of 96 MiB RTX 5090 L2)</text>
+  <line class="axis" x1="598" y1="348" x2="988" y2="348"/>
+  <line class="axis" x1="598" y1="120" x2="598" y2="348"/>
+  <line class="grid" x1="598" y1="348.0" x2="988" y2="348.0"/>
+  <text class="tick" x="590" y="352.0" text-anchor="end">0K</text>
+  <line class="grid" x1="598" y1="278.9" x2="988" y2="278.9"/>
+  <text class="tick" x="590" y="282.9" text-anchor="end">200K</text>
+  <line class="grid" x1="598" y1="209.8" x2="988" y2="209.8"/>
+  <text class="tick" x="590" y="213.8" text-anchor="end">400K</text>
+  <line class="grid" x1="598" y1="140.7" x2="988" y2="140.7"/>
+  <text class="tick" x="590" y="144.7" text-anchor="end">600K</text>
+  <rect x="618.0" y="346.5" width="32" height="1.5" rx="3" fill="#38bdf8" fill-opacity="0.45"/>
+  <text class="tick" x="634.0" y="340.5" text-anchor="middle" fill="#38bdf8">5ms</text>
+  <text class="tick" x="634.0" y="365" text-anchor="middle">64M</text>
+  <rect x="697.5" y="342.0" width="32" height="6.0" rx="3" fill="#38bdf8" fill-opacity="0.45"/>
+  <text class="tick" x="713.5" y="336.0" text-anchor="middle" fill="#38bdf8">19ms</text>
+  <text class="tick" x="713.5" y="365" text-anchor="middle">256M</text>
+  <rect x="777.0" y="323.8" width="32" height="24.2" rx="3" fill="#38bdf8" fill-opacity="0.45"/>
+  <text class="tick" x="793.0" y="317.8" text-anchor="middle" fill="#38bdf8">76ms</text>
+  <text class="tick" x="793.0" y="365" text-anchor="middle">1G</text>
+  <rect x="856.5" y="299.7" width="32" height="48.3" rx="3" fill="#38bdf8" fill-opacity="0.45"/>
+  <text class="tick" x="872.5" y="293.7" text-anchor="middle" fill="#38bdf8">151ms</text>
+  <text class="tick" x="872.5" y="365" text-anchor="middle">2G</text>
+  <rect x="936.0" y="251.3" width="32" height="96.7" rx="3" fill="#38bdf8" fill-opacity="0.45"/>
+  <text class="tick" x="952.0" y="245.3" text-anchor="middle" fill="#38bdf8">303ms</text>
+  <text class="tick" x="952.0" y="365" text-anchor="middle">4G</text>
+  <polyline fill="none" stroke="#10b981" stroke-width="2.8" points="634.0,172.6 713.5,172.5 793.0,172.3 872.5,172.5 952.0,172.3"/>
+  <circle cx="634.0" cy="172.6" r="5" fill="#10b981" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="634.0" y="161.6" text-anchor="middle">507.8K</text>
+  <circle cx="713.5" cy="172.5" r="5" fill="#10b981" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="713.5" y="161.5" text-anchor="middle">508.1K</text>
+  <circle cx="793.0" cy="172.3" r="5" fill="#10b981" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="793.0" y="161.3" text-anchor="middle">508.5K</text>
+  <circle cx="872.5" cy="172.5" r="5" fill="#10b981" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="872.5" y="161.5" text-anchor="middle">508.0K</text>
+  <circle cx="952.0" cy="172.3" r="5" fill="#10b981" stroke="#0d1117" stroke-width="1.5"/>
+  <text class="val" x="952.0" y="161.3" text-anchor="middle">508.7K</text>
+  <text class="note" x="793" y="138" text-anchor="middle" fill="#10b981">0.0% slowdown across 64× memory (67M → 4.30B params)</text>
+  <text class="note" x="793" y="384" text-anchor="middle">Engram Size (Green line = Batched tok/s · Blue bars = Swap ms)</text>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "base_ckpt": "checkpoints/stage1b_nvfp4/best.pt",
+  "core_meta": {
+    "ckpt": "checkpoints/stage1b_nvfp4/best.pt",
+    "step": 11200,
+    "tokens_seen": 5872025600,
+    "best_val_nll": 2.85373,
+    "label": "birdshot_4m_nvfp4_engram",
+    "quant_mode": "nvfp4",
+    "use_engram": true,
+    "params": {
+      "core_params": 4290697,
+      "engram_proj_params": 132110,
+      "active_total": 4422807,
+      "engram_table_params": 268435456
+    }
+  },
+  "sculpting": {
+    "kiwix": {
+      "cartridge": "var/cartridges/engram_kiwix.bin",
+      "sculpt_tokens": 150000000,
+      "reused_from_disk": true
+    },
+    "sft_code": {
+      "cartridge": "var/cartridges/engram_sft_code.bin",
+      "sculpt_tokens": 150000000,
+      "reused_from_disk": true
+    }
+  },
+  "domain_matrix": {
+    "engram_off": {
+      "fineweb_ppl": 33.14,
+      "fineweb_nll": 3.50074,
+      "kiwix_ppl": 16.591,
+      "kiwix_nll": 2.80886,
+      "sft_code_ppl": 26.282,
+      "sft_code_nll": 3.26889,
+      "paraphrase_bpb": 2.3097
+    },
+    "general": {
+      "fineweb_ppl": 17.615,
+      "fineweb_nll": 2.86873,
+      "kiwix_ppl": 8.771,
+      "kiwix_nll": 2.17141,
+      "sft_code_ppl": 17.726,
+      "sft_code_nll": 2.87502,
+      "paraphrase_bpb": 1.8545
+    },
+    "kiwix_only": {
+      "fineweb_ppl": 22.399,
+      "fineweb_nll": 3.10901,
+      "kiwix_ppl": 8.951,
+      "kiwix_nll": 2.19176,
+      "sft_code_ppl": 21.183,
+      "sft_code_nll": 3.05321,
+      "paraphrase_bpb": 2.0621
+    },
+    "sft_code_only": {
+      "fineweb_ppl": 29.72,
+      "fineweb_nll": 3.39184,
+      "kiwix_ppl": 17.624,
+      "kiwix_nll": 2.86925,
+      "sft_code_ppl": 6.472,
+      "sft_code_nll": 1.86746,
+      "paraphrase_bpb": 3.6848
+    }
+  },
+  "hotswap_benchmark": {
+    "trials_ms": [
+      18.943,
+      18.948,
+      18.956,
+      19.078,
+      18.942
+    ],
+    "median_ms": 18.948,
+    "min_ms": 18.942,
+    "max_ms": 19.078,
+    "meets_h6_50ms": true
+  },
+  "live_swap_probe": {
+    "prompt": "The theory of general relativity was published by",
+    "outputs": {
+      "general": " the University of Chicago.\nThe study was conducted by the University of Chicago.\nThe study was conducted by the University of Ch",
+      "kiwix_only": " the University of Maryland in 1998.\nThe theory of the theory of general relativity was based on the theory of theories",
+      "sft_code_only": " the University of Boulder.\n\nThe theory of relativity was published in the Journal of Planetary Science next month. It would be great"
+    }
+  }
+}

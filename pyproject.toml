@@ -1,0 +1,23 @@
+[project]
+name = "birdshot"
+version = "0.1.0"
+description = "Ultra-fast persistent-CUDA micro-LMs (BitNet b1.58 ternary vs Blackwell NVFP4 + O(1) Engram memory) and high-throughput verifiable applications."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.10",
+    "safetensors>=0.4",
+    "tokenizers>=0.20,<1.0",
+    "huggingface-hub>=0.25",
+    "datasets>=2.20",
+    "numpy>=2.0",
+    "tqdm>=4.66",
+    "tensorboard>=2.18",
+    "libzim>=4.1.0",
+    "httpx>=0.29.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]

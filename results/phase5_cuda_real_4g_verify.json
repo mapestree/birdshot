@@ -1,0 +1,174 @@
+{
+  "core_bin": "var/l2_libs/stage1e_18.4m_nvfp4.core.bin",
+  "core_mib": 18.12,
+  "sizes": {
+    "64m": {
+      "engram_mb": 64,
+      "cartridge_mib": 64.0,
+      "file_to_gpu_swap_ms": 4.75,
+      "solo_b1_tok_s": 1860.4,
+      "tc_b4096_diverse_tok_s": 508387.3,
+      "generations": [
+        {
+          "prompt": "The capital of France is",
+          "completion": " the capital of the French Empire. The capital of the Empire is the capital of the Empire. The capital of the Empire"
+        },
+        {
+          "prompt": "Albert Einstein was born in",
+          "completion": " 1956 in the United States. He was a member of the American Association for the Advancement of Science (AAAS) in"
+        },
+        {
+          "prompt": "Photosynthesis is the process by which plants",
+          "completion": " produce energy.\nThe process of photosynthesis is the process of photosynthesis. The photosynthesis process is the process"
+        },
+        {
+          "prompt": "In computer science, a hash table is a data structure that",
+          "completion": " is used to calculate the data structure.\nThe data structure is a data structure that is used to calculate the data structure. The data structure is a"
+        },
+        {
+          "prompt": "The Battle of Gettysburg was fought in",
+          "completion": " the Battle of Gettysburg. The battle was fought in the Battle of Gettysburg, but the bat"
+        }
+      ]
+    },
+    "256m": {
+      "engram_mb": 256,
+      "cartridge_mib": 256.0,
+      "file_to_gpu_swap_ms": 18.94,
+      "solo_b1_tok_s": 1860.1,
+      "tc_b4096_diverse_tok_s": 508602.7,
+      "generations": [
+        {
+          "prompt": "The capital of France is",
+          "completion": " the French capital of the French Empire. The French Empire was the capital of the French Empire. The French Empire was the"
+        },
+        {
+          "prompt": "Albert Einstein was born in",
+          "completion": " 1935 in Brooklyn, New York. He was the son of a New York City lawyer and a former lawy"
+        },
+        {
+          "prompt": "Photosynthesis is the process by which plants",
+          "completion": " use the energy of sunlight to produce energy.\nThe process of photosynthesis is called photosynthesis. The photosynt"
+        },
+        {
+          "prompt": "In computer science, a hash table is a data structure that",
+          "completion": " is used to store data in a computer.\nThe data structure is a data structure that is used to store data in a computer. The data structure"
+        },
+        {
+          "prompt": "The Battle of Gettysburg was fought in",
+          "completion": " the 1830s and 1840s.\nThe Battle of Gettysburg was a major battle that"
+        }
+      ]
+    },
+    "1024m": {
+      "engram_mb": 1024,
+      "cartridge_mib": 1024.0,
+      "file_to_gpu_swap_ms": 75.78,
+      "solo_b1_tok_s": 1861.5,
+      "tc_b4096_diverse_tok_s": 507797.6,
+      "generations": [
+        {
+          "prompt": "The capital of France is",
+          "completion": " the French capital.\nThe capital of France is the French capital of the French Republic. It is the capital of the French Republic. It is the capital of"
+        },
+        {
+          "prompt": "Albert Einstein was born in",
+          "completion": " 1925 in Brussels, Belgium. He was the son of a German-born American physicist and"
+        },
+        {
+          "prompt": "Photosynthesis is the process by which plants",
+          "completion": " produce energy.\nThe process of photosynthesis is the process by which plants produce energy. The process of photosynthesis is the process"
+        },
+        {
+          "prompt": "In computer science, a hash table is a data structure that",
+          "completion": " is used to store data in a computer.\nThe computer is a computer that is used to store data in a computer. The computer is used to"
+        },
+        {
+          "prompt": "The Battle of Gettysburg was fought in",
+          "completion": " the Battle of Gettysburg. The battle was fought in the Battle of Gettysburg.\nThe bat"
+        }
+      ]
+    },
+    "2048m": {
+      "engram_mb": 2048,
+      "cartridge_mib": 2048.0,
+      "file_to_gpu_swap_ms": 151.4,
+      "solo_b1_tok_s": 1861.4,
+      "tc_b4096_diverse_tok_s": 508609.5,
+      "generations": [
+        {
+          "prompt": "The capital of France is",
+          "completion": " the French capital.\nThe French capital is the capital of the French Empire.\nThe capital of France is the capital of the French Empire"
+        },
+        {
+          "prompt": "Albert Einstein was born in",
+          "completion": " 1925 in Brussels, Belgium. He was the son of a German-born American chemist, and"
+        },
+        {
+          "prompt": "Photosynthesis is the process by which plants",
+          "completion": " produce energy.\nThe process of photosynthesis is the process of photosynthesis that is the process of photosynthesis."
+        },
+        {
+          "prompt": "In computer science, a hash table is a data structure that",
+          "completion": " is used to represent a number of data types.\nThe following table shows the data structure of a computer system:\n- 100000"
+        },
+        {
+          "prompt": "The Battle of Gettysburg was fought in",
+          "completion": " the area. The battle was fought in the area, but the battle was fought in the area.\nThe battle was fought in"
+        }
+      ]
+    },
+    "4096m": {
+      "engram_mb": 4096,
+      "cartridge_mib": 4096.0,
+      "file_to_gpu_swap_ms": 302.68,
+      "solo_b1_tok_s": 1860.9,
+      "tc_b4096_diverse_tok_s": 502044.4,
+      "generations": [
+        {
+          "prompt": "The capital of France is",
+          "completion": " the French capital.\nThe capital of the French capital is the French capital of France.\nThe capital of France is the French capital of France.\nThe"
+        },
+        {
+          "prompt": "Albert Einstein was born in",
+          "completion": " 1936 in Brussels, Belgium. He was the son of a German-American family. He was"
+        },
+        {
+          "prompt": "Photosynthesis is the process by which plants",
+          "completion": " and other organisms use energy.\nThe process of photosynthesis is the process of photosynthesis. The photosynthesis"
+        },
+        {
+          "prompt": "In computer science, a hash table is a data structure that",
+          "completion": " is used to store data in a computer.\nThe computer is a computer that is used to store data in a computer. The computer is used to"
+        },
+        {
+          "prompt": "The Battle of Gettysburg was fought in",
+          "completion": " the area.\nThe battle was fought in the Battle of Gettysburg, which was the first battle of the Civil"
+        }
+      ]
+    }
+  },
+  "engram_off_generations": [
+    {
+      "prompt": "The capital of France is",
+      "completion": " the French capital of the French capital of France.\nThe French capital of France is the capital of France. The capital of France is the capital of France."
+    },
+    {
+      "prompt": "Albert Einstein was born in",
+      "completion": " 1966 in the Dutchburgskauskauskauskauskauskausk"
+    },
+    {
+      "prompt": "Photosynthesis is the process by which plants",
+      "completion": " are inhabited.\nThe process of the plant is to be used to produce the plant. The process of the plant is to be used to produce"
+    },
+    {
+      "prompt": "In computer science, a hash table is a data structure that",
+      "completion": " is used to calculate the data.\nThe data structure is a data structure that is used to calculate the data structure.\nThe data structure is a"
+    },
+    {
+      "prompt": "The Battle of Gettysburg was fought in",
+      "completion": " 1964.\nThe Battle of Gettysburg was a large and well-powered bridge, which was built"
+    }
+  ],
+  "elapsed_s": 25.69
+}

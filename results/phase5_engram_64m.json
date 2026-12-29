@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "engram_mb": 64,
+    "engram_rows": 1048576,
+    "engram_params": 67108864,
+    "core_ckpt": "checkpoints/stage1e_nvfp4_l2_20m_256m/best.pt",
+    "core_active_params": 18416535,
+    "memory_to_core_param_ratio": 3.6,
+    "tokens_seen": 1200095232,
+    "kiwix_mix": 0.3,
+    "train_elapsed_s": 1808.64,
+    "total_elapsed_s": 1998.35,
+    "sharded_2gpu": false
+  },
+  "cartridge_stats": {
+    "cartridge_path": "checkpoints/phase5_engram_64m/engram_64m.bin",
+    "file_mib": 64.0,
+    "total_rows": 1048576,
+    "touched_rows": 1048576,
+    "touched_pct": 100.0,
+    "int8_entropy_bits_per_elem": 6.5072,
+    "row_l2_norm_mean": 1.3615,
+    "row_l2_norm_p50": 1.3045,
+    "row_l2_norm_p99": 2.4187,
+    "table_scales": [
+      6.4496,
+      5.1203,
+      3.6743,
+      3.676,
+      2.0955,
+      2.098,
+      3.8269,
+      3.2159,
+      2.8521,
+      2.1664,
+      3.6402,
+      2.1589
+    ]
+  },
+  "fineweb_val": {
+    "val_path": "data/shards/fineweb_edu/val.bin",
+    "ctx_len": 1024,
+    "tokens_evaluated": 1999872,
+    "runs": {
+      "engram_on_R1": {
+        "nll": 2.70513,
+        "ppl": 14.956,
+        "elapsed_s": 9.29
+      },
+      "engram_on_R2": {
+        "nll": 2.66514,
+        "ppl": 14.37,
+        "elapsed_s": 14.38
+      },
+      "engram_on_R3": {
+        "nll": 2.664,
+        "ppl": 14.354,
+        "elapsed_s": 18.01
+      },
+      "engram_off_R1": {
+        "nll": 3.10987,
+        "ppl": 22.418,
+        "elapsed_s": 8.48
+      },
+      "engram_off_R2": {
+        "nll": 3.08167,
+        "ppl": 21.795,
+        "elapsed_s": 12.89
+      },
+      "engram_off_R3": {
+        "nll": 3.08461,
+        "ppl": 21.859,
+        "elapsed_s": 16.88
+      }
+    }
+  },
+  "kiwix_val": {
+    "val_path": "data/shards/kiwix_wiki/val.bin",
+    "ctx_len": 1024,
+    "tokens_evaluated": 999424,
+    "runs": {
+      "engram_on_R2": {
+        "nll": 2.00586,
+        "ppl": 7.433,
+        "elapsed_s": 6.73
+      },
+      "engram_off_R2": {
+        "nll": 2.45817,
+        "ppl": 11.683,
+        "elapsed_s": 6.43
+      }
+    }
+  },
+  "mc_engram_on": {
+    "sciq": {
+      "n": 1000,
+      "acc": 0.372,
+      "acc_norm": 0.39,
+      "elapsed_s": 12.59
+    },
+    "arc_easy": {
+      "n": 2376,
+      "acc": 0.3801,
+      "acc_norm": 0.3586,
+      "elapsed_s": 28.43
+    },
+    "arc_challenge": {
+      "n": 1172,
+      "acc": 0.1681,
+      "acc_norm": 0.2287,
+      "elapsed_s": 14.16
+    },
+    "piqa": {
+      "n": 1838,
+      "acc": 0.5696,
+      "acc_norm": 0.568,
+      "elapsed_s": 11.53
+    }
+  },
+  "paraphrase_nll_on": {
+    "mode": "nll",
+    "engram_on": true,
+    "loops": 2,
+    "mean_bpb_by_phrasing": [
+      1.7982,
+      1.7732,
+      1.7523,
+      1.7616
+    ],
+    "mean_bpb_overall": 1.7713,
+    "paraphrase_gap_p123_minus_p0": -0.0358
+  }
+}

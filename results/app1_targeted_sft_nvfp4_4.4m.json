@@ -1,0 +1,277 @@
+{
+  "arm": "nvfp4",
+  "core": "var/targeted_sft/core.bin",
+  "cartridge": "var/targeted_sft/engram_default.bin",
+  "n_gpus": 1,
+  "loops": 2,
+  "max_new_tokens": 128,
+  "temperature": 0.8,
+  "teacher_30b_baseline": {
+    "model": "30b-dense-baseline",
+    "passed": 159,
+    "total": 160,
+    "acc": 0.9938,
+    "mean_ms": 935.5,
+    "median_ms": 758.1,
+    "by_family": {
+      "arith": {
+        "n": 40,
+        "passed": 40,
+        "pass_at_1": 1.0,
+        "truncated_count": 0,
+        "latency_ms_mean": 509.4,
+        "latency_ms_median": 467.9,
+        "latency_ms_p90": 722.6,
+        "completion_tokens_mean": 67.4,
+        "effective_tok_s_mean": 141.5
+      },
+      "python": {
+        "n": 40,
+        "passed": 40,
+        "pass_at_1": 1.0,
+        "truncated_count": 0,
+        "latency_ms_mean": 1142.7,
+        "latency_ms_median": 883.8,
+        "latency_ms_p90": 1691.0,
+        "completion_tokens_mean": 160.3,
+        "effective_tok_s_mean": 149.2
+      },
+      "regex": {
+        "n": 40,
+        "passed": 39,
+        "pass_at_1": 0.975,
+        "truncated_count": 0,
+        "latency_ms_mean": 1288.5,
+        "latency_ms_median": 835.1,
+        "latency_ms_p90": 2181.4,
+        "completion_tokens_mean": 167.9,
+        "effective_tok_s_mean": 144.4
+      },
+      "sql": {
+        "n": 40,
+        "passed": 40,
+        "pass_at_1": 1.0,
+        "truncated_count": 0,
+        "latency_ms_mean": 801.2,
+        "latency_ms_median": 757.4,
+        "latency_ms_p90": 1093.5,
+        "completion_tokens_mean": 108.2,
+        "effective_tok_s_mean": 138.9
+      }
+    }
+  },
+  "pareto": [
+    {
+      "K": 1,
+      "temperature": 0.0,
+      "passed": 7,
+      "total": 160,
+      "pass_at_k": 0.0437,
+      "by_family": {
+        "arith": {
+          "passed": 7,
+          "total": 40,
+          "acc": 0.175
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 48.75,
+      "mean_verify_ms": 0.09,
+      "mean_total_ms": 48.84,
+      "mean_unique_responses": 1.0,
+      "gen_tok_per_s": 1308.2,
+      "sweep_wall_s": 7.84
+    },
+    {
+      "K": 8,
+      "temperature": 0.8,
+      "passed": 10,
+      "total": 160,
+      "pass_at_k": 0.0625,
+      "by_family": {
+        "arith": {
+          "passed": 10,
+          "total": 40,
+          "acc": 0.25
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 62.41,
+      "mean_verify_ms": 0.92,
+      "mean_total_ms": 63.33,
+      "mean_unique_responses": 7.4,
+      "gen_tok_per_s": 8045.8,
+      "sweep_wall_s": 10.19
+    },
+    {
+      "K": 32,
+      "temperature": 0.8,
+      "passed": 14,
+      "total": 160,
+      "pass_at_k": 0.0875,
+      "by_family": {
+        "arith": {
+          "passed": 12,
+          "total": 40,
+          "acc": 0.3
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 2,
+          "total": 40,
+          "acc": 0.05
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 66.61,
+      "mean_verify_ms": 2.19,
+      "mean_total_ms": 68.79,
+      "mean_unique_responses": 27.4,
+      "gen_tok_per_s": 30332.1,
+      "sweep_wall_s": 11.15
+    },
+    {
+      "K": 128,
+      "temperature": 0.8,
+      "passed": 18,
+      "total": 160,
+      "pass_at_k": 0.1125,
+      "by_family": {
+        "arith": {
+          "passed": 15,
+          "total": 40,
+          "acc": 0.375
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 3,
+          "total": 40,
+          "acc": 0.075
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 68.47,
+      "mean_verify_ms": 7.39,
+      "mean_total_ms": 75.87,
+      "mean_unique_responses": 102.0,
+      "gen_tok_per_s": 116724.7,
+      "sweep_wall_s": 12.48
+    },
+    {
+      "K": 512,
+      "temperature": 0.8,
+      "passed": 21,
+      "total": 160,
+      "pass_at_k": 0.1313,
+      "by_family": {
+        "arith": {
+          "passed": 18,
+          "total": 40,
+          "acc": 0.45
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 2,
+          "total": 40,
+          "acc": 0.05
+        },
+        "sql": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        }
+      },
+      "mean_gpu_ms": 1074.44,
+      "mean_verify_ms": 31.25,
+      "mean_total_ms": 1105.69,
+      "mean_unique_responses": 376.4,
+      "gen_tok_per_s": 29563.4,
+      "sweep_wall_s": 178.49
+    },
+    {
+      "K": 2048,
+      "temperature": 0.8,
+      "passed": 25,
+      "total": 160,
+      "pass_at_k": 0.1562,
+      "by_family": {
+        "arith": {
+          "passed": 22,
+          "total": 40,
+          "acc": 0.55
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 3,
+          "total": 40,
+          "acc": 0.075
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 1374.43,
+      "mean_verify_ms": 115.3,
+      "mean_total_ms": 1489.73,
+      "mean_unique_responses": 1372.0,
+      "gen_tok_per_s": 92495.3,
+      "sweep_wall_s": 244.4
+    }
+  ],
+  "targeted_sft_train_s": 87.59,
+  "targeted_sft_examples": 7500
+}

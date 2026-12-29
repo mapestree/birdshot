@@ -1,0 +1,265 @@
+{
+  "meta": {
+    "ckpt": "checkpoints/stage2b_sft_nvfp4/best.pt",
+    "step": 1617,
+    "tokens_seen": 211943424,
+    "best_val_nll": 1.5009036588064228,
+    "label": "birdshot_4m_nvfp4_engram",
+    "quant_mode": "nvfp4",
+    "use_engram": true,
+    "params": {
+      "core_params": 4290697,
+      "engram_proj_params": 132110,
+      "active_total": 4422807,
+      "engram_table_params": 268435456
+    }
+  },
+  "fineweb_val": {
+    "val_path": "data/shards/fineweb_edu/val.bin",
+    "ctx_len": 1024,
+    "tokens_evaluated": 1999872,
+    "runs": {
+      "engram_on_R1": {
+        "nll": 3.18285,
+        "ppl": 24.115,
+        "elapsed_s": 7.78
+      },
+      "engram_on_R2": {
+        "nll": 3.1692,
+        "ppl": 23.788,
+        "elapsed_s": 9.95
+      },
+      "engram_on_R3": {
+        "nll": 3.16955,
+        "ppl": 23.797,
+        "elapsed_s": 12.86
+      },
+      "engram_off_R1": {
+        "nll": 3.76499,
+        "ppl": 43.163,
+        "elapsed_s": 6.45
+      },
+      "engram_off_R2": {
+        "nll": 3.74312,
+        "ppl": 42.23,
+        "elapsed_s": 9.51
+      },
+      "engram_off_R3": {
+        "nll": 3.74322,
+        "ppl": 42.234,
+        "elapsed_s": 12.17
+      }
+    }
+  },
+  "kiwix_val": {
+    "val_path": "data/shards/kiwix_wiki/val.bin",
+    "ctx_len": 1024,
+    "tokens_evaluated": 999424,
+    "runs": {
+      "engram_on_R2": {
+        "nll": 2.5478,
+        "ppl": 12.779,
+        "elapsed_s": 4.94
+      },
+      "engram_off_R2": {
+        "nll": 3.2376,
+        "ppl": 25.473,
+        "elapsed_s": 4.64
+      }
+    }
+  },
+  "mc_engram_on": {
+    "sciq": {
+      "n": 1000,
+      "acc": 0.325,
+      "acc_norm": 0.363,
+      "elapsed_s": 12.31
+    },
+    "arc_easy": {
+      "n": 2376,
+      "acc": 0.3464,
+      "acc_norm": 0.3443,
+      "elapsed_s": 25.66
+    },
+    "arc_challenge": {
+      "n": 1172,
+      "acc": 0.1809,
+      "acc_norm": 0.227,
+      "elapsed_s": 12.81
+    },
+    "piqa": {
+      "n": 1838,
+      "acc": 0.5675,
+      "acc_norm": 0.5598,
+      "elapsed_s": 10.65
+    }
+  },
+  "mc_engram_off": {
+    "sciq": {
+      "n": 1000,
+      "acc": 0.27,
+      "acc_norm": 0.285,
+      "elapsed_s": 10.5
+    },
+    "arc_easy": {
+      "n": 2376,
+      "acc": 0.3022,
+      "acc_norm": 0.3123,
+      "elapsed_s": 23.86
+    },
+    "arc_challenge": {
+      "n": 1172,
+      "acc": 0.1911,
+      "acc_norm": 0.2278,
+      "elapsed_s": 12.31
+    },
+    "piqa": {
+      "n": 1838,
+      "acc": 0.5332,
+      "acc_norm": 0.5163,
+      "elapsed_s": 10.02
+    }
+  },
+  "paraphrase_nll_on": {
+    "mode": "nll",
+    "engram_on": true,
+    "loops": 2,
+    "mean_bpb_by_phrasing": [
+      1.9246,
+      2.0248,
+      2.0674,
+      1.8995
+    ],
+    "mean_bpb_overall": 1.9791,
+    "paraphrase_gap_p123_minus_p0": 0.0726
+  },
+  "paraphrase_nll_off": {
+    "mode": "nll",
+    "engram_on": false,
+    "loops": 2,
+    "mean_bpb_by_phrasing": [
+      2.6345,
+      2.5724,
+      2.5606,
+      2.5017
+    ],
+    "mean_bpb_overall": 2.5673,
+    "paraphrase_gap_p123_minus_p0": -0.0896
+  },
+  "paraphrase_gen_on": {
+    "mode": "generate_v4_cuda",
+    "engram_on": true,
+    "loops": 2,
+    "fact_acc_overall": 0.04,
+    "fact_acc_by_phrasing": [
+      0.06,
+      0.06,
+      0.04,
+      0.0
+    ],
+    "fact_all4_consistent": 0.0,
+    "trap_abstention_rate": 0.0,
+    "gpu_ms": 249.27,
+    "samples": [
+      {
+        "q": "What is the capital of France?",
+        "expected": "Paris",
+        "resp": "The capital of France is Paris."
+      },
+      {
+        "q": "What is the capital of Germany?",
+        "expected": "Berlin",
+        "resp": "The capital of Germany is the capital of Germany."
+      },
+      {
+        "q": "What is the capital of Italy?",
+        "expected": "Rome",
+        "resp": "The capital of Italy is the capital of Italy, and it is located in the northern part of Italy."
+      },
+      {
+        "q": "What is the capital of Brazil?",
+        "expected": "Brasilia",
+        "resp": "The capital of Brazil is the capital of Brazil."
+      },
+      {
+        "q": "What is the capital of Japan?",
+        "expected": "Tokyo",
+        "resp": "The capital of Japan is the capital of Japan."
+      }
+    ]
+  },
+  "paraphrase_gen_off": {
+    "mode": "generate_v4_cuda",
+    "engram_on": false,
+    "loops": 2,
+    "fact_acc_overall": 0.005,
+    "fact_acc_by_phrasing": [
+      0.02,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fact_all4_consistent": 0.0,
+    "trap_abstention_rate": 0.0,
+    "gpu_ms": 230.24,
+    "samples": [
+      {
+        "q": "What is the capital of France?",
+        "expected": "Paris",
+        "resp": "The capital of France is Paris, a city of France, and the capital of France, which is the capital of France."
+      },
+      {
+        "q": "What is the capital of Germany?",
+        "expected": "Berlin",
+        "resp": "The capital of Germany is the capital of Germany, and it is a city of great city."
+      },
+      {
+        "q": "What is the capital of Italy?",
+        "expected": "Rome",
+        "resp": "The capital of Italy is the capital of a timeline, which is the capital of a timeline."
+      },
+      {
+        "q": "What is the capital of Brazil?",
+        "expected": "Brasilia",
+        "resp": "The capital of Brazil is the capital of Brazil, which is the capital of Brazil."
+      },
+      {
+        "q": "What is the capital of Japan?",
+        "expected": "Tokyo",
+        "resp": "The capital of Japan is the capital of Japan, and the capital of Japan is the capital of Japan."
+      }
+    ]
+  },
+  "verifiable_bo1": {
+    "k": 1,
+    "loops": 2,
+    "engram_on": true,
+    "total": 160,
+    "passed": 1,
+    "pass_at_k": 0.0063,
+    "by_family": {
+      "arith": {
+        "n": 40,
+        "passed": 1,
+        "pass_at_k": 0.025
+      },
+      "python": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_k": 0.0
+      },
+      "regex": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_k": 0.0
+      },
+      "sql": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_k": 0.0
+      }
+    },
+    "gpu_ms": 1835.73,
+    "elapsed_s": 1.91
+  }
+}

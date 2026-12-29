@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="450" viewBox="0 0 1080 450">
+
+  <style>
+    .bg { fill: #0d1117; }
+    .card { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .grid { stroke: #21262d; stroke-width: 1; stroke-dasharray: 3,3; }
+    .axis { stroke: #484f58; stroke-width: 1.5; }
+    .title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; }
+    .subtitle { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; }
+    .panel-title { fill: #e6edf3; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 600; }
+    .tick { fill: #8b949e; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
+    .label { fill: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 500; }
+    .val { fill: #f0f6fc; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; }
+    .note { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; }
+  </style>
+
+  <rect class="bg" width="1080" height="450" rx="10"/>
+  <text class="title" x="28" y="36">Blackwell NVFP4 vs. BitNet b1.58 Ternary &amp; Cache-Targeted Scaling</text>
+  <text class="subtitle" x="28" y="56">FineWeb-Edu Validation Perplexity (lower is better) and SciQ Science QA Accuracy (higher is better)</text>
+  <rect class="card" x="24" y="72" width="548" height="352" rx="8"/>
+  <rect class="card" x="588" y="72" width="468" height="352" rx="8"/>
+  <text class="panel-title" x="40" y="96">FineWeb-Edu Validation Perplexity (lower is better)</text>
+  <text class="panel-title" x="604" y="96">SciQ Zero-Shot Accuracy (higher is better)</text>
+  <line class="grid" x1="248.0" y1="108" x2="248.0" y2="392"/>
+  <text class="tick" x="248.0" y="410" text-anchor="middle">0</text>
+  <line class="grid" x1="307.1" y1="108" x2="307.1" y2="392"/>
+  <text class="tick" x="307.1" y="410" text-anchor="middle">10</text>
+  <line class="grid" x1="366.2" y1="108" x2="366.2" y2="392"/>
+  <text class="tick" x="366.2" y="410" text-anchor="middle">20</text>
+  <line class="grid" x1="425.3" y1="108" x2="425.3" y2="392"/>
+  <text class="tick" x="425.3" y="410" text-anchor="middle">30</text>
+  <line class="grid" x1="484.4" y1="108" x2="484.4" y2="392"/>
+  <text class="tick" x="484.4" y="410" text-anchor="middle">40</text>
+  <line class="grid" x1="656.4" y1="108" x2="656.4" y2="392"/>
+  <text class="tick" x="656.4" y="410" text-anchor="middle">25%</text>
+  <line class="grid" x1="706.8" y1="108" x2="706.8" y2="392"/>
+  <text class="tick" x="706.8" y="410" text-anchor="middle">30%</text>
+  <line class="grid" x1="757.2" y1="108" x2="757.2" y2="392"/>
+  <text class="tick" x="757.2" y="410" text-anchor="middle">35%</text>
+  <line class="grid" x1="807.5" y1="108" x2="807.5" y2="392"/>
+  <text class="tick" x="807.5" y="410" text-anchor="middle">40%</text>
+  <line class="grid" x1="857.9" y1="108" x2="857.9" y2="392"/>
+  <text class="tick" x="857.9" y="410" text-anchor="middle">45%</text>
+  <text class="label" x="238" y="130" text-anchor="end">4.3M Ternary (No Engram)</text>
+  <rect x="248" y="116" width="243.5" height="20" rx="3" fill="#6e7681" fill-opacity="0.90"/>
+  <text class="val" x="499.5" y="130">41.20</text>
+  <rect x="606" y="116" width="64.5" height="20" rx="3" fill="#6e7681" fill-opacity="0.90"/>
+  <text class="val" x="678.5" y="130">26.4%</text>
+  <text class="note" x="1042" y="130" text-anchor="end">Control</text>
+  <text class="label" x="238" y="161" text-anchor="end">58M BF16 Core (Engram OFF)</text>
+  <rect x="248" y="147" width="178.1" height="20" rx="3" fill="#8b949e" fill-opacity="0.90"/>
+  <text class="val" x="434.1" y="161">30.13</text>
+  <rect x="606" y="147" width="100.8" height="20" rx="3" fill="#8b949e" fill-opacity="0.90"/>
+  <text class="val" x="714.8" y="161">30.0%</text>
+  <text class="note" x="1042" y="161" text-anchor="end">Dense ref</text>
+  <text class="label" x="238" y="192" text-anchor="end">4.4M Ternary + 256M</text>
+  <rect x="248" y="178" width="155.2" height="20" rx="3" fill="#38bdf8" fill-opacity="0.90"/>
+  <text class="val" x="411.2" y="192">26.26</text>
+  <rect x="606" y="178" width="126.0" height="20" rx="3" fill="#38bdf8" fill-opacity="0.90"/>
+  <text class="val" x="740.0" y="192">32.5%</text>
+  <text class="note" x="1042" y="192" text-anchor="end">6.85 Mb core</text>
+  <text class="label" x="238" y="223" text-anchor="end">11.9M Ternary (Bit-Matched)</text>
+  <rect x="248" y="209" width="117.9" height="20" rx="3" fill="#60a5fa" fill-opacity="0.90"/>
+  <text class="val" x="373.9" y="223">19.94</text>
+  <rect x="606" y="209" width="156.2" height="20" rx="3" fill="#60a5fa" fill-opacity="0.90"/>
+  <text class="val" x="770.2" y="223">35.5%</text>
+  <text class="note" x="1042" y="223" text-anchor="end">2.68x params</text>
+  <text class="label" x="238" y="254" text-anchor="end">4.4M NVFP4 + 256M</text>
+  <rect x="248" y="240" width="103.3" height="20" rx="3" fill="#f59e0b" fill-opacity="0.90"/>
+  <text class="val" x="359.3" y="254">17.47</text>
+  <rect x="606" y="240" width="166.3" height="20" rx="3" fill="#f59e0b" fill-opacity="0.90"/>
+  <text class="val" x="780.3" y="254">36.5%</text>
+  <text class="note" x="1042" y="254" text-anchor="end">18.34 Mb core</text>
+  <text class="label" x="238" y="285" text-anchor="end">18.4M NVFP4 + 64M (100% L2)</text>
+  <rect x="248" y="271" width="91.8" height="20" rx="3" fill="#ec4899" fill-opacity="0.90"/>
+  <text class="val" x="347.8" y="285">15.53</text>
+  <rect x="606" y="271" width="172.3" height="20" rx="3" fill="#ec4899" fill-opacity="0.90"/>
+  <text class="val" x="786.3" y="285">37.1%</text>
+  <text class="note" x="1042" y="285" text-anchor="end">4.73 ms swap</text>
+  <text class="label" x="238" y="316" text-anchor="end">18.4M NVFP4 + 256M (6B tok)</text>
+  <rect x="248" y="302" width="80.3" height="20" rx="3" fill="#fb923c" fill-opacity="0.90"/>
+  <text class="val" x="336.3" y="316">13.59</text>
+  <rect x="606" y="302" width="198.5" height="20" rx="3" fill="#fb923c" fill-opacity="0.90"/>
+  <text class="val" x="812.5" y="316">39.7%</text>
+  <text class="note" x="1042" y="316" text-anchor="end">10.5 MiB L2</text>
+  <text class="label" x="238" y="347" text-anchor="end">18.4M NVFP4 + 4.0 GiB (Frozen)</text>
+  <rect x="248" y="333" width="78.7" height="20" rx="3" fill="#10b981" fill-opacity="0.90"/>
+  <text class="val" x="334.7" y="347">13.31</text>
+  <rect x="606" y="333" width="193.5" height="20" rx="3" fill="#10b981" fill-opacity="0.90"/>
+  <text class="val" x="807.5" y="347">39.2%</text>
+  <text class="note" x="1042" y="347" text-anchor="end">4.30B mem</text>
+  <text class="label" x="238" y="378" text-anchor="end">58M BF16 Teacher + 256M</text>
+  <rect x="248" y="364" width="64.1" height="20" rx="3" fill="#a78bfa" fill-opacity="0.90"/>
+  <text class="val" x="320.1" y="378">10.84</text>
+  <rect x="606" y="364" width="222.7" height="20" rx="3" fill="#a78bfa" fill-opacity="0.90"/>
+  <text class="val" x="836.7" y="378">42.1%</text>
+  <text class="note" x="1042" y="378" text-anchor="end">116 MiB BF16</text>
+</svg>

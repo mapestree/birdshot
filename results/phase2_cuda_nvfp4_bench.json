@@ -1,0 +1,192 @@
+{
+  "arm": "nvfp4",
+  "gpu_name": "NVIDIA GeForce RTX 5090",
+  "n_gpus": 1,
+  "loops": 2,
+  "gen_tokens": 80,
+  "nvfp4_mma_selftest_pass": true,
+  "parity": {
+    "engram_on_R1": {
+      "solo_vs_tc_exact": false,
+      "solo_vs_tc_rate": 0.1875,
+      "solo_ms": 6.597,
+      "tc_ms": 21.289,
+      "pt_vs_solo_rate": 0.414062,
+      "pt_first_diffs": [
+        -1,
+        1,
+        2,
+        0
+      ]
+    },
+    "engram_on_R2": {
+      "solo_vs_tc_exact": false,
+      "solo_vs_tc_rate": 0.164062,
+      "solo_ms": 10.045,
+      "tc_ms": 33.575,
+      "pt_vs_solo_rate": 0.148438,
+      "pt_first_diffs": [
+        3,
+        1,
+        12,
+        2
+      ]
+    },
+    "engram_on_R3": {
+      "solo_vs_tc_exact": false,
+      "solo_vs_tc_rate": 0.171875,
+      "solo_ms": 13.57,
+      "tc_ms": 46.002,
+      "pt_vs_solo_rate": 0.4375,
+      "pt_first_diffs": [
+        3,
+        -1,
+        14,
+        0
+      ]
+    },
+    "engram_off_R1": {
+      "solo_vs_tc_exact": false,
+      "solo_vs_tc_rate": 0.304688,
+      "solo_ms": 6.162,
+      "tc_ms": 20.555,
+      "pt_vs_solo_rate": 0.476562,
+      "pt_first_diffs": [
+        3,
+        3,
+        -1,
+        7
+      ]
+    },
+    "engram_off_R2": {
+      "solo_vs_tc_exact": false,
+      "solo_vs_tc_rate": 0.625,
+      "solo_ms": 9.724,
+      "tc_ms": 32.988,
+      "pt_vs_solo_rate": 0.609375,
+      "pt_first_diffs": [
+        3,
+        -1,
+        -1,
+        10
+      ]
+    },
+    "engram_off_R3": {
+      "solo_vs_tc_exact": false,
+      "solo_vs_tc_rate": 0.484375,
+      "solo_ms": 13.249,
+      "tc_ms": 45.421,
+      "pt_vs_solo_rate": 0.359375,
+      "pt_first_diffs": [
+        6,
+        1,
+        -1,
+        3
+      ]
+    },
+    "temp_sampling_unique_of_16": 16,
+    "all_solo_tc_exact": false
+  },
+  "hotswap": {
+    "trials_ms": [
+      19.199,
+      18.95,
+      19.071,
+      18.949,
+      18.948
+    ],
+    "min_ms": 18.948,
+    "median_ms": 18.95,
+    "max_ms": 19.199,
+    "meets_h4_50ms": true
+  },
+  "ladder_1gpu": {
+    "solo": {
+      "1": {
+        "batch": 1,
+        "gen_tokens": 80,
+        "median_ms": 15.779,
+        "tok_per_s": 5069.9,
+        "ms_per_tok_per_seq": 0.1972
+      },
+      "32": {
+        "batch": 32,
+        "gen_tokens": 80,
+        "median_ms": 16.161,
+        "tok_per_s": 158410.8,
+        "ms_per_tok_per_seq": 0.202
+      },
+      "128": {
+        "batch": 128,
+        "gen_tokens": 80,
+        "median_ms": 16.618,
+        "tok_per_s": 616188.1,
+        "ms_per_tok_per_seq": 0.2077
+      },
+      "170": {
+        "batch": 170,
+        "gen_tokens": 80,
+        "median_ms": 17.364,
+        "tok_per_s": 783212.4,
+        "ms_per_tok_per_seq": 0.2171
+      }
+    },
+    "tc": {
+      "32": {
+        "batch": 32,
+        "gen_tokens": 80,
+        "median_ms": 141.61,
+        "tok_per_s": 18077.8,
+        "ms_per_tok_per_seq": 1.7701
+      },
+      "128": {
+        "batch": 128,
+        "gen_tokens": 80,
+        "median_ms": 145.1,
+        "tok_per_s": 70572.0,
+        "ms_per_tok_per_seq": 1.8138
+      },
+      "170": {
+        "batch": 170,
+        "gen_tokens": 80,
+        "median_ms": 145.106,
+        "tok_per_s": 93724.3,
+        "ms_per_tok_per_seq": 1.8138
+      },
+      "512": {
+        "batch": 512,
+        "gen_tokens": 80,
+        "median_ms": 145.757,
+        "tok_per_s": 281015.7,
+        "ms_per_tok_per_seq": 1.822
+      },
+      "1024": {
+        "batch": 1024,
+        "gen_tokens": 80,
+        "median_ms": 146.17,
+        "tok_per_s": 560445.1,
+        "ms_per_tok_per_seq": 1.8271
+      },
+      "4096": {
+        "batch": 4096,
+        "gen_tokens": 80,
+        "median_ms": 191.259,
+        "tok_per_s": 1713276.5,
+        "ms_per_tok_per_seq": 2.3907
+      },
+      "8192": {
+        "batch": 8192,
+        "gen_tokens": 80,
+        "median_ms": 374.609,
+        "tok_per_s": 1749451.9,
+        "ms_per_tok_per_seq": 4.6826
+      }
+    },
+    "summary": {
+      "solo_b1_tok_per_s": 5069.9,
+      "peak_tc_1gpu_tok_per_s": 1749451.9,
+      "meets_h4_solo_3k": true,
+      "meets_h4_batched_1m": true
+    }
+  }
+}

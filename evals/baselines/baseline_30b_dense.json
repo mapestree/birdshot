@@ -1,0 +1,63 @@
+{
+  "model": "30b-dense-baseline",
+  "temperature": 0.0,
+  "max_tokens": 4096,
+  "thinking_enabled": true,
+  "overall": {
+    "n": 160,
+    "passed": 159,
+    "pass_at_1": 0.9938,
+    "truncated_count": 0,
+    "latency_ms_mean": 935.5,
+    "latency_ms_median": 758.1,
+    "latency_ms_p90": 1532.6,
+    "completion_tokens_mean": 126.0,
+    "effective_tok_s_mean": 143.5
+  },
+  "by_family": {
+    "arith": {
+      "n": 40,
+      "passed": 40,
+      "pass_at_1": 1.0,
+      "truncated_count": 0,
+      "latency_ms_mean": 509.4,
+      "latency_ms_median": 467.9,
+      "latency_ms_p90": 722.6,
+      "completion_tokens_mean": 67.4,
+      "effective_tok_s_mean": 141.5
+    },
+    "python": {
+      "n": 40,
+      "passed": 40,
+      "pass_at_1": 1.0,
+      "truncated_count": 0,
+      "latency_ms_mean": 1142.7,
+      "latency_ms_median": 883.8,
+      "latency_ms_p90": 1691.0,
+      "completion_tokens_mean": 160.3,
+      "effective_tok_s_mean": 149.2
+    },
+    "regex": {
+      "n": 40,
+      "passed": 39,
+      "pass_at_1": 0.975,
+      "truncated_count": 0,
+      "latency_ms_mean": 1288.5,
+      "latency_ms_median": 835.1,
+      "latency_ms_p90": 2181.4,
+      "completion_tokens_mean": 167.9,
+      "effective_tok_s_mean": 144.4
+    },
+    "sql": {
+      "n": 40,
+      "passed": 40,
+      "pass_at_1": 1.0,
+      "truncated_count": 0,
+      "latency_ms_mean": 801.2,
+      "latency_ms_median": 757.4,
+      "latency_ms_p90": 1093.5,
+      "completion_tokens_mean": 108.2,
+      "effective_tok_s_mean": 138.9
+    }
+  }
+}

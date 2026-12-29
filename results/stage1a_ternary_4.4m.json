@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "ckpt": "checkpoints/stage1a_ternary/best.pt",
+    "step": 11200,
+    "tokens_seen": 5872025600,
+    "best_val_nll": 3.25539,
+    "label": "birdshot_4m_ternary_engram",
+    "quant_mode": "ternary",
+    "use_engram": true,
+    "params": {
+      "core_params": 4290697,
+      "engram_proj_params": 132110,
+      "active_total": 4422807,
+      "engram_table_params": 268435456
+    }
+  },
+  "fineweb_val": {
+    "val_path": "data/shards/fineweb_edu/val.bin",
+    "ctx_len": 1024,
+    "tokens_evaluated": 1999872,
+    "runs": {
+      "engram_on_R1": {
+        "nll": 3.28476,
+        "ppl": 26.702,
+        "elapsed_s": 3.94
+      },
+      "engram_on_R2": {
+        "nll": 3.26793,
+        "ppl": 26.257,
+        "elapsed_s": 4.45
+      },
+      "engram_on_R3": {
+        "nll": 3.26837,
+        "ppl": 26.268,
+        "elapsed_s": 5.39
+      },
+      "engram_off_R1": {
+        "nll": 4.01159,
+        "ppl": 55.235,
+        "elapsed_s": 2.59
+      },
+      "engram_off_R2": {
+        "nll": 3.99996,
+        "ppl": 54.596,
+        "elapsed_s": 3.64
+      },
+      "engram_off_R3": {
+        "nll": 4.00294,
+        "ppl": 54.759,
+        "elapsed_s": 4.69
+      }
+    }
+  },
+  "kiwix_val": {
+    "val_path": "data/shards/kiwix_wiki/val.bin",
+    "ctx_len": 1024,
+    "tokens_evaluated": 999424,
+    "runs": {
+      "engram_on_R2": {
+        "nll": 2.51887,
+        "ppl": 12.415,
+        "elapsed_s": 2.12
+      },
+      "engram_off_R2": {
+        "nll": 3.25855,
+        "ppl": 26.012,
+        "elapsed_s": 1.81
+      }
+    }
+  },
+  "mc_engram_on": {
+    "sciq": {
+      "n": 1000,
+      "acc": 0.319,
+      "acc_norm": 0.325,
+      "elapsed_s": 6.48
+    },
+    "arc_easy": {
+      "n": 2376,
+      "acc": 0.3304,
+      "acc_norm": 0.3287,
+      "elapsed_s": 11.89
+    },
+    "arc_challenge": {
+      "n": 1172,
+      "acc": 0.1698,
+      "acc_norm": 0.2176,
+      "elapsed_s": 6.07
+    },
+    "piqa": {
+      "n": 1838,
+      "acc": 0.5566,
+      "acc_norm": 0.5332,
+      "elapsed_s": 5.29
+    }
+  },
+  "mc_engram_off": {
+    "sciq": {
+      "n": 1000,
+      "acc": 0.275,
+      "acc_norm": 0.286,
+      "elapsed_s": 4.2
+    },
+    "arc_easy": {
+      "n": 2376,
+      "acc": 0.282,
+      "acc_norm": 0.2938,
+      "elapsed_s": 9.82
+    },
+    "arc_challenge": {
+      "n": 1172,
+      "acc": 0.1843,
+      "acc_norm": 0.215,
+      "elapsed_s": 5.59
+    },
+    "piqa": {
+      "n": 1838,
+      "acc": 0.5326,
+      "acc_norm": 0.5141,
+      "elapsed_s": 4.51
+    }
+  },
+  "paraphrase_nll_on": {
+    "mode": "nll",
+    "engram_on": true,
+    "loops": 2,
+    "mean_bpb_by_phrasing": [
+      2.0692,
+      1.9874,
+      1.9892,
+      2.0426
+    ],
+    "mean_bpb_overall": 2.0221,
+    "paraphrase_gap_p123_minus_p0": -0.0628
+  },
+  "paraphrase_nll_off": {
+    "mode": "nll",
+    "engram_on": false,
+    "loops": 2,
+    "mean_bpb_by_phrasing": [
+      2.7097,
+      2.6133,
+      2.5593,
+      2.6266
+    ],
+    "mean_bpb_overall": 2.6272,
+    "paraphrase_gap_p123_minus_p0": -0.11
+  }
+}

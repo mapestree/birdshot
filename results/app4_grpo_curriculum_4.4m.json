@@ -1,0 +1,1473 @@
+{
+  "sft_ckpt": "checkpoints/stage2b_sft_nvfp4/best.pt",
+  "total_wall_s": 201.3,
+  "before": {
+    "easy_2digit": {
+      "pass@1": {
+        "passed": 0,
+        "total": 40,
+        "acc": 0.0
+      },
+      "pass@32": {
+        "passed": 9,
+        "total": 40,
+        "acc": 0.225
+      },
+      "pass@128": {
+        "passed": 14,
+        "total": 40,
+        "acc": 0.35
+      }
+    },
+    "med_3digit": {
+      "pass@1": {
+        "passed": 1,
+        "total": 40,
+        "acc": 0.025
+      },
+      "pass@32": {
+        "passed": 4,
+        "total": 40,
+        "acc": 0.1
+      },
+      "pass@128": {
+        "passed": 9,
+        "total": 40,
+        "acc": 0.225
+      }
+    },
+    "official_4digit": {
+      "pass@1": {
+        "passed": 0,
+        "total": 40,
+        "acc": 0.0
+      },
+      "pass@32": {
+        "passed": 7,
+        "total": 40,
+        "acc": 0.175
+      },
+      "pass@128": {
+        "passed": 10,
+        "total": 40,
+        "acc": 0.25
+      }
+    }
+  },
+  "stage_evals": {
+    "after_stage1": {
+      "easy_2digit": {
+        "pass@1": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "pass@32": {
+          "passed": 13,
+          "total": 40,
+          "acc": 0.325
+        },
+        "pass@128": {
+          "passed": 19,
+          "total": 40,
+          "acc": 0.475
+        }
+      },
+      "med_3digit": {
+        "pass@1": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "pass@32": {
+          "passed": 6,
+          "total": 40,
+          "acc": 0.15
+        },
+        "pass@128": {
+          "passed": 9,
+          "total": 40,
+          "acc": 0.225
+        }
+      },
+      "official_4digit": {
+        "pass@1": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "pass@32": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "pass@128": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        }
+      }
+    },
+    "after_stage2": {
+      "easy_2digit": {
+        "pass@1": {
+          "passed": 2,
+          "total": 40,
+          "acc": 0.05
+        },
+        "pass@32": {
+          "passed": 12,
+          "total": 40,
+          "acc": 0.3
+        },
+        "pass@128": {
+          "passed": 14,
+          "total": 40,
+          "acc": 0.35
+        }
+      },
+      "med_3digit": {
+        "pass@1": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "pass@32": {
+          "passed": 4,
+          "total": 40,
+          "acc": 0.1
+        },
+        "pass@128": {
+          "passed": 8,
+          "total": 40,
+          "acc": 0.2
+        }
+      },
+      "official_4digit": {
+        "pass@1": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "pass@32": {
+          "passed": 3,
+          "total": 40,
+          "acc": 0.075
+        },
+        "pass@128": {
+          "passed": 3,
+          "total": 40,
+          "acc": 0.075
+        }
+      }
+    },
+    "after_stage3": {
+      "easy_2digit": {
+        "pass@1": {
+          "passed": 2,
+          "total": 40,
+          "acc": 0.05
+        },
+        "pass@32": {
+          "passed": 7,
+          "total": 40,
+          "acc": 0.175
+        },
+        "pass@128": {
+          "passed": 11,
+          "total": 40,
+          "acc": 0.275
+        }
+      },
+      "med_3digit": {
+        "pass@1": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "pass@32": {
+          "passed": 3,
+          "total": 40,
+          "acc": 0.075
+        },
+        "pass@128": {
+          "passed": 7,
+          "total": 40,
+          "acc": 0.175
+        }
+      },
+      "official_4digit": {
+        "pass@1": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "pass@32": {
+          "passed": 2,
+          "total": 40,
+          "acc": 0.05
+        },
+        "pass@128": {
+          "passed": 5,
+          "total": 40,
+          "acc": 0.125
+        }
+      }
+    }
+  },
+  "after": {
+    "easy_2digit": {
+      "pass@1": {
+        "passed": 2,
+        "total": 40,
+        "acc": 0.05
+      },
+      "pass@32": {
+        "passed": 7,
+        "total": 40,
+        "acc": 0.175
+      },
+      "pass@128": {
+        "passed": 11,
+        "total": 40,
+        "acc": 0.275
+      }
+    },
+    "med_3digit": {
+      "pass@1": {
+        "passed": 1,
+        "total": 40,
+        "acc": 0.025
+      },
+      "pass@32": {
+        "passed": 3,
+        "total": 40,
+        "acc": 0.075
+      },
+      "pass@128": {
+        "passed": 7,
+        "total": 40,
+        "acc": 0.175
+      }
+    },
+    "official_4digit": {
+      "pass@1": {
+        "passed": 1,
+        "total": 40,
+        "acc": 0.025
+      },
+      "pass@32": {
+        "passed": 2,
+        "total": 40,
+        "acc": 0.05
+      },
+      "pass@128": {
+        "passed": 5,
+        "total": 40,
+        "acc": 0.125
+      }
+    }
+  },
+  "history": [
+    {
+      "step": 1,
+      "stage": 1,
+      "exact_rate": 0.0117,
+      "active_groups": 11,
+      "n_seqs": 67,
+      "kl": 0.0156,
+      "gen_ms": 310.2,
+      "step_s": 2.48
+    },
+    {
+      "step": 2,
+      "stage": 1,
+      "exact_rate": 0.0371,
+      "active_groups": 5,
+      "n_seqs": 34,
+      "kl": 0.1038,
+      "gen_ms": 308.0,
+      "step_s": 1.51
+    },
+    {
+      "step": 3,
+      "stage": 1,
+      "exact_rate": 0.0093,
+      "active_groups": 5,
+      "n_seqs": 33,
+      "kl": 0.0867,
+      "gen_ms": 306.5,
+      "step_s": 1.52
+    },
+    {
+      "step": 4,
+      "stage": 1,
+      "exact_rate": 0.0049,
+      "active_groups": 4,
+      "n_seqs": 26,
+      "kl": 0.1139,
+      "gen_ms": 305.7,
+      "step_s": 1.32
+    },
+    {
+      "step": 5,
+      "stage": 1,
+      "exact_rate": 0.0259,
+      "active_groups": 6,
+      "n_seqs": 39,
+      "kl": 0.1879,
+      "gen_ms": 315.3,
+      "step_s": 1.52
+    },
+    {
+      "step": 6,
+      "stage": 1,
+      "exact_rate": 0.0366,
+      "active_groups": 8,
+      "n_seqs": 49,
+      "kl": 0.1846,
+      "gen_ms": 306.3,
+      "step_s": 1.51
+    },
+    {
+      "step": 7,
+      "stage": 1,
+      "exact_rate": 0.0312,
+      "active_groups": 12,
+      "n_seqs": 79,
+      "kl": 0.1379,
+      "gen_ms": 311.3,
+      "step_s": 1.72
+    },
+    {
+      "step": 8,
+      "stage": 1,
+      "exact_rate": 0.0054,
+      "active_groups": 7,
+      "n_seqs": 39,
+      "kl": 0.2406,
+      "gen_ms": 310.0,
+      "step_s": 1.52
+    },
+    {
+      "step": 9,
+      "stage": 1,
+      "exact_rate": 0.0225,
+      "active_groups": 8,
+      "n_seqs": 53,
+      "kl": 0.1601,
+      "gen_ms": 312.5,
+      "step_s": 1.52
+    },
+    {
+      "step": 10,
+      "stage": 1,
+      "exact_rate": 0.0103,
+      "active_groups": 9,
+      "n_seqs": 54,
+      "kl": 0.2087,
+      "gen_ms": 303.9,
+      "step_s": 2.03
+    },
+    {
+      "step": 11,
+      "stage": 1,
+      "exact_rate": 0.0308,
+      "active_groups": 8,
+      "n_seqs": 52,
+      "kl": 0.2719,
+      "gen_ms": 307.4,
+      "step_s": 1.93
+    },
+    {
+      "step": 12,
+      "stage": 1,
+      "exact_rate": 0.0122,
+      "active_groups": 8,
+      "n_seqs": 52,
+      "kl": 0.2367,
+      "gen_ms": 301.4,
+      "step_s": 1.92
+    },
+    {
+      "step": 13,
+      "stage": 1,
+      "exact_rate": 0.0234,
+      "active_groups": 7,
+      "n_seqs": 45,
+      "kl": 0.2841,
+      "gen_ms": 305.4,
+      "step_s": 1.93
+    },
+    {
+      "step": 14,
+      "stage": 1,
+      "exact_rate": 0.0083,
+      "active_groups": 6,
+      "n_seqs": 38,
+      "kl": 0.2797,
+      "gen_ms": 309.4,
+      "step_s": 1.91
+    },
+    {
+      "step": 15,
+      "stage": 1,
+      "exact_rate": 0.0229,
+      "active_groups": 6,
+      "n_seqs": 42,
+      "kl": 0.3208,
+      "gen_ms": 312.3,
+      "step_s": 1.91
+    },
+    {
+      "step": 16,
+      "stage": 1,
+      "exact_rate": 0.0068,
+      "active_groups": 8,
+      "n_seqs": 46,
+      "kl": 0.3695,
+      "gen_ms": 309.5,
+      "step_s": 1.79
+    },
+    {
+      "step": 17,
+      "stage": 1,
+      "exact_rate": 0.0151,
+      "active_groups": 12,
+      "n_seqs": 76,
+      "kl": 0.6663,
+      "gen_ms": 312.7,
+      "step_s": 1.78
+    },
+    {
+      "step": 18,
+      "stage": 1,
+      "exact_rate": 0.0254,
+      "active_groups": 13,
+      "n_seqs": 89,
+      "kl": 0.5916,
+      "gen_ms": 312.5,
+      "step_s": 1.8
+    },
+    {
+      "step": 19,
+      "stage": 1,
+      "exact_rate": 0.0337,
+      "active_groups": 10,
+      "n_seqs": 70,
+      "kl": 0.6249,
+      "gen_ms": 315.3,
+      "step_s": 1.79
+    },
+    {
+      "step": 20,
+      "stage": 1,
+      "exact_rate": 0.0107,
+      "active_groups": 9,
+      "n_seqs": 56,
+      "kl": 0.3777,
+      "gen_ms": 317.5,
+      "step_s": 1.63
+    },
+    {
+      "step": 21,
+      "stage": 1,
+      "exact_rate": 0.0186,
+      "active_groups": 13,
+      "n_seqs": 85,
+      "kl": 0.3816,
+      "gen_ms": 317.1,
+      "step_s": 1.8
+    },
+    {
+      "step": 22,
+      "stage": 1,
+      "exact_rate": 0.0166,
+      "active_groups": 9,
+      "n_seqs": 66,
+      "kl": 0.2982,
+      "gen_ms": 309.3,
+      "step_s": 1.92
+    },
+    {
+      "step": 23,
+      "stage": 1,
+      "exact_rate": 0.0103,
+      "active_groups": 9,
+      "n_seqs": 55,
+      "kl": 0.2465,
+      "gen_ms": 313.5,
+      "step_s": 1.67
+    },
+    {
+      "step": 24,
+      "stage": 1,
+      "exact_rate": 0.0103,
+      "active_groups": 10,
+      "n_seqs": 59,
+      "kl": 0.4193,
+      "gen_ms": 310.2,
+      "step_s": 1.58
+    },
+    {
+      "step": 25,
+      "stage": 1,
+      "exact_rate": 0.0068,
+      "active_groups": 7,
+      "n_seqs": 42,
+      "kl": 0.4154,
+      "gen_ms": 310.7,
+      "step_s": 1.57
+    },
+    {
+      "step": 26,
+      "stage": 1,
+      "exact_rate": 0.0122,
+      "active_groups": 7,
+      "n_seqs": 47,
+      "kl": 0.5351,
+      "gen_ms": 311.4,
+      "step_s": 1.57
+    },
+    {
+      "step": 27,
+      "stage": 1,
+      "exact_rate": 0.0088,
+      "active_groups": 9,
+      "n_seqs": 52,
+      "kl": 0.5238,
+      "gen_ms": 317.4,
+      "step_s": 1.6
+    },
+    {
+      "step": 28,
+      "stage": 1,
+      "exact_rate": 0.0205,
+      "active_groups": 10,
+      "n_seqs": 63,
+      "kl": 0.5863,
+      "gen_ms": 314.1,
+      "step_s": 1.58
+    },
+    {
+      "step": 29,
+      "stage": 1,
+      "exact_rate": 0.0225,
+      "active_groups": 11,
+      "n_seqs": 73,
+      "kl": 0.6271,
+      "gen_ms": 311.9,
+      "step_s": 1.76
+    },
+    {
+      "step": 30,
+      "stage": 1,
+      "exact_rate": 0.0176,
+      "active_groups": 11,
+      "n_seqs": 70,
+      "kl": 0.6258,
+      "gen_ms": 307.7,
+      "step_s": 1.77
+    },
+    {
+      "step": 31,
+      "stage": 1,
+      "exact_rate": 0.0176,
+      "active_groups": 12,
+      "n_seqs": 75,
+      "kl": 0.6672,
+      "gen_ms": 312.4,
+      "step_s": 1.77
+    },
+    {
+      "step": 32,
+      "stage": 1,
+      "exact_rate": 0.0288,
+      "active_groups": 11,
+      "n_seqs": 69,
+      "kl": 0.6475,
+      "gen_ms": 310.4,
+      "step_s": 1.77
+    },
+    {
+      "step": 33,
+      "stage": 1,
+      "exact_rate": 0.019,
+      "active_groups": 9,
+      "n_seqs": 56,
+      "kl": 0.5565,
+      "gen_ms": 311.2,
+      "step_s": 1.57
+    },
+    {
+      "step": 34,
+      "stage": 1,
+      "exact_rate": 0.0181,
+      "active_groups": 7,
+      "n_seqs": 45,
+      "kl": 0.6255,
+      "gen_ms": 308.1,
+      "step_s": 1.57
+    },
+    {
+      "step": 35,
+      "stage": 1,
+      "exact_rate": 0.0293,
+      "active_groups": 14,
+      "n_seqs": 94,
+      "kl": 0.5308,
+      "gen_ms": 311.5,
+      "step_s": 2.11
+    },
+    {
+      "step": 36,
+      "stage": 1,
+      "exact_rate": 0.019,
+      "active_groups": 6,
+      "n_seqs": 46,
+      "kl": 0.5605,
+      "gen_ms": 307.5,
+      "step_s": 1.81
+    },
+    {
+      "step": 37,
+      "stage": 1,
+      "exact_rate": 0.0215,
+      "active_groups": 11,
+      "n_seqs": 71,
+      "kl": 0.5034,
+      "gen_ms": 314.5,
+      "step_s": 1.78
+    },
+    {
+      "step": 38,
+      "stage": 1,
+      "exact_rate": 0.0107,
+      "active_groups": 9,
+      "n_seqs": 54,
+      "kl": 0.5535,
+      "gen_ms": 308.5,
+      "step_s": 1.59
+    },
+    {
+      "step": 39,
+      "stage": 1,
+      "exact_rate": 0.0151,
+      "active_groups": 10,
+      "n_seqs": 62,
+      "kl": 0.5082,
+      "gen_ms": 313.6,
+      "step_s": 1.58
+    },
+    {
+      "step": 40,
+      "stage": 1,
+      "exact_rate": 0.0254,
+      "active_groups": 8,
+      "n_seqs": 58,
+      "kl": 0.5721,
+      "gen_ms": 311.4,
+      "step_s": 1.58
+    },
+    {
+      "step": 41,
+      "stage": 2,
+      "exact_rate": 0.0039,
+      "active_groups": 6,
+      "n_seqs": 32,
+      "kl": 0.2195,
+      "gen_ms": 358.8,
+      "step_s": 1.46
+    },
+    {
+      "step": 42,
+      "stage": 2,
+      "exact_rate": 0.0073,
+      "active_groups": 4,
+      "n_seqs": 26,
+      "kl": 0.2428,
+      "gen_ms": 356.3,
+      "step_s": 1.43
+    },
+    {
+      "step": 43,
+      "stage": 2,
+      "exact_rate": 0.0083,
+      "active_groups": 5,
+      "n_seqs": 31,
+      "kl": 0.2834,
+      "gen_ms": 361.4,
+      "step_s": 1.43
+    },
+    {
+      "step": 44,
+      "stage": 2,
+      "exact_rate": 0.0054,
+      "active_groups": 6,
+      "n_seqs": 35,
+      "kl": 0.2099,
+      "gen_ms": 358.5,
+      "step_s": 1.62
+    },
+    {
+      "step": 45,
+      "stage": 2,
+      "exact_rate": 0.0039,
+      "active_groups": 4,
+      "n_seqs": 24,
+      "kl": 0.1717,
+      "gen_ms": 353.5,
+      "step_s": 1.43
+    },
+    {
+      "step": 46,
+      "stage": 2,
+      "exact_rate": 0.0024,
+      "active_groups": 4,
+      "n_seqs": 21,
+      "kl": 0.2073,
+      "gen_ms": 349.5,
+      "step_s": 1.44
+    },
+    {
+      "step": 47,
+      "stage": 2,
+      "exact_rate": 0.0029,
+      "active_groups": 3,
+      "n_seqs": 18,
+      "kl": 0.1176,
+      "gen_ms": 350.4,
+      "step_s": 1.4
+    },
+    {
+      "step": 48,
+      "stage": 2,
+      "exact_rate": 0.0073,
+      "active_groups": 3,
+      "n_seqs": 21,
+      "kl": 0.1569,
+      "gen_ms": 349.6,
+      "step_s": 1.39
+    },
+    {
+      "step": 49,
+      "stage": 2,
+      "exact_rate": 0.0225,
+      "active_groups": 11,
+      "n_seqs": 69,
+      "kl": 0.1442,
+      "gen_ms": 353.5,
+      "step_s": 1.79
+    },
+    {
+      "step": 50,
+      "stage": 2,
+      "exact_rate": 0.0156,
+      "active_groups": 7,
+      "n_seqs": 45,
+      "kl": 0.1005,
+      "gen_ms": 348.9,
+      "step_s": 1.6
+    },
+    {
+      "step": 51,
+      "stage": 2,
+      "exact_rate": 0.0054,
+      "active_groups": 6,
+      "n_seqs": 35,
+      "kl": 0.16,
+      "gen_ms": 348.5,
+      "step_s": 1.59
+    },
+    {
+      "step": 52,
+      "stage": 2,
+      "exact_rate": 0.0088,
+      "active_groups": 8,
+      "n_seqs": 45,
+      "kl": 0.1331,
+      "gen_ms": 349.0,
+      "step_s": 1.61
+    },
+    {
+      "step": 53,
+      "stage": 2,
+      "exact_rate": 0.0034,
+      "active_groups": 5,
+      "n_seqs": 27,
+      "kl": 0.1553,
+      "gen_ms": 352.5,
+      "step_s": 1.4
+    },
+    {
+      "step": 54,
+      "stage": 2,
+      "exact_rate": 0.0171,
+      "active_groups": 6,
+      "n_seqs": 37,
+      "kl": 0.1291,
+      "gen_ms": 352.9,
+      "step_s": 1.6
+    },
+    {
+      "step": 55,
+      "stage": 2,
+      "exact_rate": 0.0342,
+      "active_groups": 6,
+      "n_seqs": 45,
+      "kl": 0.165,
+      "gen_ms": 355.1,
+      "step_s": 1.71
+    },
+    {
+      "step": 56,
+      "stage": 2,
+      "exact_rate": 0.0098,
+      "active_groups": 6,
+      "n_seqs": 40,
+      "kl": 0.1568,
+      "gen_ms": 345.6,
+      "step_s": 1.74
+    },
+    {
+      "step": 57,
+      "stage": 2,
+      "exact_rate": 0.0132,
+      "active_groups": 5,
+      "n_seqs": 32,
+      "kl": 0.1714,
+      "gen_ms": 352.1,
+      "step_s": 1.53
+    },
+    {
+      "step": 58,
+      "stage": 2,
+      "exact_rate": 0.0137,
+      "active_groups": 7,
+      "n_seqs": 53,
+      "kl": 0.1656,
+      "gen_ms": 348.5,
+      "step_s": 1.76
+    },
+    {
+      "step": 59,
+      "stage": 2,
+      "exact_rate": 0.0059,
+      "active_groups": 6,
+      "n_seqs": 36,
+      "kl": 0.1916,
+      "gen_ms": 354.8,
+      "step_s": 1.68
+    },
+    {
+      "step": 60,
+      "stage": 2,
+      "exact_rate": 0.0205,
+      "active_groups": 6,
+      "n_seqs": 42,
+      "kl": 0.2211,
+      "gen_ms": 345.0,
+      "step_s": 1.64
+    },
+    {
+      "step": 61,
+      "stage": 2,
+      "exact_rate": 0.0078,
+      "active_groups": 5,
+      "n_seqs": 35,
+      "kl": 0.1574,
+      "gen_ms": 350.6,
+      "step_s": 1.63
+    },
+    {
+      "step": 62,
+      "stage": 2,
+      "exact_rate": 0.0181,
+      "active_groups": 8,
+      "n_seqs": 57,
+      "kl": 0.1527,
+      "gen_ms": 344.3,
+      "step_s": 1.73
+    },
+    {
+      "step": 63,
+      "stage": 2,
+      "exact_rate": 0.0112,
+      "active_groups": 8,
+      "n_seqs": 53,
+      "kl": 0.1919,
+      "gen_ms": 346.4,
+      "step_s": 1.62
+    },
+    {
+      "step": 64,
+      "stage": 2,
+      "exact_rate": 0.0088,
+      "active_groups": 6,
+      "n_seqs": 40,
+      "kl": 0.1377,
+      "gen_ms": 351.1,
+      "step_s": 1.62
+    },
+    {
+      "step": 65,
+      "stage": 2,
+      "exact_rate": 0.02,
+      "active_groups": 7,
+      "n_seqs": 49,
+      "kl": 0.1924,
+      "gen_ms": 352.0,
+      "step_s": 1.62
+    },
+    {
+      "step": 66,
+      "stage": 2,
+      "exact_rate": 0.0225,
+      "active_groups": 7,
+      "n_seqs": 52,
+      "kl": 0.1493,
+      "gen_ms": 347.4,
+      "step_s": 1.62
+    },
+    {
+      "step": 67,
+      "stage": 2,
+      "exact_rate": 0.0161,
+      "active_groups": 5,
+      "n_seqs": 37,
+      "kl": 0.1433,
+      "gen_ms": 339.5,
+      "step_s": 1.62
+    },
+    {
+      "step": 68,
+      "stage": 2,
+      "exact_rate": 0.0103,
+      "active_groups": 8,
+      "n_seqs": 49,
+      "kl": 0.1473,
+      "gen_ms": 331.5,
+      "step_s": 1.61
+    },
+    {
+      "step": 69,
+      "stage": 2,
+      "exact_rate": 0.0215,
+      "active_groups": 11,
+      "n_seqs": 78,
+      "kl": 0.1247,
+      "gen_ms": 340.2,
+      "step_s": 1.83
+    },
+    {
+      "step": 70,
+      "stage": 2,
+      "exact_rate": 0.0195,
+      "active_groups": 8,
+      "n_seqs": 51,
+      "kl": 0.1459,
+      "gen_ms": 340.9,
+      "step_s": 1.61
+    },
+    {
+      "step": 71,
+      "stage": 2,
+      "exact_rate": 0.0054,
+      "active_groups": 7,
+      "n_seqs": 39,
+      "kl": 0.1905,
+      "gen_ms": 345.5,
+      "step_s": 1.62
+    },
+    {
+      "step": 72,
+      "stage": 2,
+      "exact_rate": 0.0322,
+      "active_groups": 8,
+      "n_seqs": 61,
+      "kl": 0.1321,
+      "gen_ms": 285.4,
+      "step_s": 1.55
+    },
+    {
+      "step": 73,
+      "stage": 2,
+      "exact_rate": 0.0083,
+      "active_groups": 6,
+      "n_seqs": 38,
+      "kl": 0.1897,
+      "gen_ms": 330.7,
+      "step_s": 1.6
+    },
+    {
+      "step": 74,
+      "stage": 2,
+      "exact_rate": 0.0132,
+      "active_groups": 9,
+      "n_seqs": 58,
+      "kl": 0.163,
+      "gen_ms": 348.4,
+      "step_s": 1.62
+    },
+    {
+      "step": 75,
+      "stage": 2,
+      "exact_rate": 0.0029,
+      "active_groups": 5,
+      "n_seqs": 26,
+      "kl": 0.158,
+      "gen_ms": 335.6,
+      "step_s": 1.41
+    },
+    {
+      "step": 76,
+      "stage": 2,
+      "exact_rate": 0.0352,
+      "active_groups": 11,
+      "n_seqs": 71,
+      "kl": 0.1587,
+      "gen_ms": 289.3,
+      "step_s": 1.75
+    },
+    {
+      "step": 77,
+      "stage": 2,
+      "exact_rate": 0.0137,
+      "active_groups": 8,
+      "n_seqs": 56,
+      "kl": 0.1455,
+      "gen_ms": 344.5,
+      "step_s": 1.61
+    },
+    {
+      "step": 78,
+      "stage": 2,
+      "exact_rate": 0.0098,
+      "active_groups": 4,
+      "n_seqs": 28,
+      "kl": 0.2047,
+      "gen_ms": 285.6,
+      "step_s": 1.36
+    },
+    {
+      "step": 79,
+      "stage": 2,
+      "exact_rate": 0.0151,
+      "active_groups": 6,
+      "n_seqs": 44,
+      "kl": 0.1994,
+      "gen_ms": 335.0,
+      "step_s": 1.61
+    },
+    {
+      "step": 80,
+      "stage": 2,
+      "exact_rate": 0.0205,
+      "active_groups": 11,
+      "n_seqs": 75,
+      "kl": 0.2128,
+      "gen_ms": 286.7,
+      "step_s": 1.88
+    },
+    {
+      "step": 81,
+      "stage": 3,
+      "exact_rate": 0.0029,
+      "active_groups": 3,
+      "n_seqs": 18,
+      "kl": 0.3798,
+      "gen_ms": 294.0,
+      "step_s": 1.61
+    },
+    {
+      "step": 82,
+      "stage": 3,
+      "exact_rate": 0.0024,
+      "active_groups": 3,
+      "n_seqs": 17,
+      "kl": 0.284,
+      "gen_ms": 307.9,
+      "step_s": 1.38
+    },
+    {
+      "step": 83,
+      "stage": 3,
+      "exact_rate": 0.0039,
+      "active_groups": 3,
+      "n_seqs": 20,
+      "kl": 0.2927,
+      "gen_ms": 298.6,
+      "step_s": 1.38
+    },
+    {
+      "step": 84,
+      "stage": 3,
+      "exact_rate": 0.0059,
+      "active_groups": 6,
+      "n_seqs": 36,
+      "kl": 0.2896,
+      "gen_ms": 352.7,
+      "step_s": 1.62
+    },
+    {
+      "step": 85,
+      "stage": 3,
+      "exact_rate": 0.0034,
+      "active_groups": 2,
+      "n_seqs": 15,
+      "kl": 0.3433,
+      "gen_ms": 347.2,
+      "step_s": 1.43
+    },
+    {
+      "step": 86,
+      "stage": 3,
+      "exact_rate": 0.0103,
+      "active_groups": 7,
+      "n_seqs": 47,
+      "kl": 0.3386,
+      "gen_ms": 344.2,
+      "step_s": 1.62
+    },
+    {
+      "step": 87,
+      "stage": 3,
+      "exact_rate": 0.0054,
+      "active_groups": 4,
+      "n_seqs": 27,
+      "kl": 0.4309,
+      "gen_ms": 291.5,
+      "step_s": 1.38
+    },
+    {
+      "step": 88,
+      "stage": 3,
+      "exact_rate": 0.0137,
+      "active_groups": 5,
+      "n_seqs": 37,
+      "kl": 0.4036,
+      "gen_ms": 287.0,
+      "step_s": 1.55
+    },
+    {
+      "step": 89,
+      "stage": 3,
+      "exact_rate": 0.0,
+      "active_groups": 0,
+      "n_seqs": 0,
+      "kl": 0.0,
+      "gen_ms": 300.2,
+      "step_s": 0.53
+    },
+    {
+      "step": 90,
+      "stage": 3,
+      "exact_rate": 0.0127,
+      "active_groups": 8,
+      "n_seqs": 53,
+      "kl": 0.4199,
+      "gen_ms": 292.1,
+      "step_s": 1.58
+    },
+    {
+      "step": 91,
+      "stage": 3,
+      "exact_rate": 0.0205,
+      "active_groups": 5,
+      "n_seqs": 35,
+      "kl": 0.3452,
+      "gen_ms": 306.0,
+      "step_s": 1.58
+    },
+    {
+      "step": 92,
+      "stage": 3,
+      "exact_rate": 0.0107,
+      "active_groups": 5,
+      "n_seqs": 35,
+      "kl": 0.4406,
+      "gen_ms": 302.0,
+      "step_s": 1.57
+    },
+    {
+      "step": 93,
+      "stage": 3,
+      "exact_rate": 0.0078,
+      "active_groups": 5,
+      "n_seqs": 33,
+      "kl": 0.4573,
+      "gen_ms": 301.8,
+      "step_s": 1.56
+    },
+    {
+      "step": 94,
+      "stage": 3,
+      "exact_rate": 0.021,
+      "active_groups": 8,
+      "n_seqs": 50,
+      "kl": 0.4265,
+      "gen_ms": 351.2,
+      "step_s": 1.64
+    },
+    {
+      "step": 95,
+      "stage": 3,
+      "exact_rate": 0.0083,
+      "active_groups": 4,
+      "n_seqs": 30,
+      "kl": 0.467,
+      "gen_ms": 344.0,
+      "step_s": 1.42
+    },
+    {
+      "step": 96,
+      "stage": 3,
+      "exact_rate": 0.0039,
+      "active_groups": 3,
+      "n_seqs": 20,
+      "kl": 0.5247,
+      "gen_ms": 289.2,
+      "step_s": 1.36
+    },
+    {
+      "step": 97,
+      "stage": 3,
+      "exact_rate": 0.0117,
+      "active_groups": 4,
+      "n_seqs": 30,
+      "kl": 0.5073,
+      "gen_ms": 343.5,
+      "step_s": 1.41
+    },
+    {
+      "step": 98,
+      "stage": 3,
+      "exact_rate": 0.0156,
+      "active_groups": 7,
+      "n_seqs": 51,
+      "kl": 0.4995,
+      "gen_ms": 288.3,
+      "step_s": 1.55
+    },
+    {
+      "step": 99,
+      "stage": 3,
+      "exact_rate": 0.0044,
+      "active_groups": 3,
+      "n_seqs": 21,
+      "kl": 0.4497,
+      "gen_ms": 344.9,
+      "step_s": 1.4
+    },
+    {
+      "step": 100,
+      "stage": 3,
+      "exact_rate": 0.0049,
+      "active_groups": 3,
+      "n_seqs": 20,
+      "kl": 0.4826,
+      "gen_ms": 292.5,
+      "step_s": 1.35
+    },
+    {
+      "step": 101,
+      "stage": 3,
+      "exact_rate": 0.0142,
+      "active_groups": 5,
+      "n_seqs": 30,
+      "kl": 0.553,
+      "gen_ms": 347.8,
+      "step_s": 1.43
+    },
+    {
+      "step": 102,
+      "stage": 3,
+      "exact_rate": 0.0044,
+      "active_groups": 3,
+      "n_seqs": 18,
+      "kl": 0.5044,
+      "gen_ms": 346.0,
+      "step_s": 1.43
+    },
+    {
+      "step": 103,
+      "stage": 3,
+      "exact_rate": 0.0029,
+      "active_groups": 3,
+      "n_seqs": 18,
+      "kl": 0.4858,
+      "gen_ms": 298.0,
+      "step_s": 1.38
+    },
+    {
+      "step": 104,
+      "stage": 3,
+      "exact_rate": 0.0059,
+      "active_groups": 3,
+      "n_seqs": 18,
+      "kl": 0.5279,
+      "gen_ms": 302.5,
+      "step_s": 1.47
+    },
+    {
+      "step": 105,
+      "stage": 3,
+      "exact_rate": 0.0083,
+      "active_groups": 5,
+      "n_seqs": 32,
+      "kl": 0.4288,
+      "gen_ms": 342.2,
+      "step_s": 1.58
+    },
+    {
+      "step": 106,
+      "stage": 3,
+      "exact_rate": 0.021,
+      "active_groups": 5,
+      "n_seqs": 33,
+      "kl": 0.4974,
+      "gen_ms": 298.3,
+      "step_s": 1.71
+    },
+    {
+      "step": 107,
+      "stage": 3,
+      "exact_rate": 0.0034,
+      "active_groups": 4,
+      "n_seqs": 23,
+      "kl": 0.4695,
+      "gen_ms": 348.6,
+      "step_s": 1.63
+    },
+    {
+      "step": 108,
+      "stage": 3,
+      "exact_rate": 0.0098,
+      "active_groups": 4,
+      "n_seqs": 30,
+      "kl": 0.5258,
+      "gen_ms": 346.2,
+      "step_s": 1.52
+    },
+    {
+      "step": 109,
+      "stage": 3,
+      "exact_rate": 0.0093,
+      "active_groups": 4,
+      "n_seqs": 29,
+      "kl": 0.4597,
+      "gen_ms": 293.7,
+      "step_s": 1.51
+    },
+    {
+      "step": 110,
+      "stage": 3,
+      "exact_rate": 0.0137,
+      "active_groups": 7,
+      "n_seqs": 50,
+      "kl": 0.5192,
+      "gen_ms": 297.8,
+      "step_s": 1.73
+    },
+    {
+      "step": 111,
+      "stage": 3,
+      "exact_rate": 0.0063,
+      "active_groups": 3,
+      "n_seqs": 21,
+      "kl": 0.5214,
+      "gen_ms": 348.3,
+      "step_s": 1.6
+    },
+    {
+      "step": 112,
+      "stage": 3,
+      "exact_rate": 0.0088,
+      "active_groups": 4,
+      "n_seqs": 32,
+      "kl": 0.524,
+      "gen_ms": 294.3,
+      "step_s": 1.36
+    },
+    {
+      "step": 113,
+      "stage": 3,
+      "exact_rate": 0.022,
+      "active_groups": 2,
+      "n_seqs": 15,
+      "kl": 0.6245,
+      "gen_ms": 295.1,
+      "step_s": 1.36
+    },
+    {
+      "step": 114,
+      "stage": 3,
+      "exact_rate": 0.0044,
+      "active_groups": 2,
+      "n_seqs": 15,
+      "kl": 0.4856,
+      "gen_ms": 307.7,
+      "step_s": 1.38
+    },
+    {
+      "step": 115,
+      "stage": 3,
+      "exact_rate": 0.0132,
+      "active_groups": 4,
+      "n_seqs": 29,
+      "kl": 0.4686,
+      "gen_ms": 349.6,
+      "step_s": 1.41
+    },
+    {
+      "step": 116,
+      "stage": 3,
+      "exact_rate": 0.0103,
+      "active_groups": 5,
+      "n_seqs": 36,
+      "kl": 0.5665,
+      "gen_ms": 296.8,
+      "step_s": 1.58
+    },
+    {
+      "step": 117,
+      "stage": 3,
+      "exact_rate": 0.0117,
+      "active_groups": 4,
+      "n_seqs": 30,
+      "kl": 0.5035,
+      "gen_ms": 350.2,
+      "step_s": 1.42
+    },
+    {
+      "step": 118,
+      "stage": 3,
+      "exact_rate": 0.019,
+      "active_groups": 7,
+      "n_seqs": 50,
+      "kl": 0.4727,
+      "gen_ms": 298.7,
+      "step_s": 1.58
+    },
+    {
+      "step": 119,
+      "stage": 3,
+      "exact_rate": 0.0063,
+      "active_groups": 2,
+      "n_seqs": 16,
+      "kl": 0.5408,
+      "gen_ms": 298.6,
+      "step_s": 1.38
+    },
+    {
+      "step": 120,
+      "stage": 3,
+      "exact_rate": 0.0,
+      "active_groups": 0,
+      "n_seqs": 0,
+      "kl": 0.0,
+      "gen_ms": 298.9,
+      "step_s": 0.53
+    }
+  ]
+}

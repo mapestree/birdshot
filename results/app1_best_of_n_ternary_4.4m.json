@@ -1,0 +1,380 @@
+{
+  "arm": "ternary",
+  "core": "var/exported/stage2a_sft_ternary/core.bin",
+  "cartridge": "var/exported/stage2a_sft_ternary/engram_default.bin",
+  "n_gpus": 1,
+  "loops": 2,
+  "max_new_tokens": 128,
+  "temperature": 0.8,
+  "teacher_30b_baseline": {
+    "model": "30b-dense-baseline",
+    "passed": 159,
+    "total": 160,
+    "acc": 0.9938,
+    "mean_ms": 935.5,
+    "median_ms": 758.1,
+    "by_family": {
+      "arith": {
+        "n": 40,
+        "passed": 40,
+        "pass_at_1": 1.0,
+        "truncated_count": 0,
+        "latency_ms_mean": 509.4,
+        "latency_ms_median": 467.9,
+        "latency_ms_p90": 722.6,
+        "completion_tokens_mean": 67.4,
+        "effective_tok_s_mean": 141.5
+      },
+      "python": {
+        "n": 40,
+        "passed": 40,
+        "pass_at_1": 1.0,
+        "truncated_count": 0,
+        "latency_ms_mean": 1142.7,
+        "latency_ms_median": 883.8,
+        "latency_ms_p90": 1691.0,
+        "completion_tokens_mean": 160.3,
+        "effective_tok_s_mean": 149.2
+      },
+      "regex": {
+        "n": 40,
+        "passed": 39,
+        "pass_at_1": 0.975,
+        "truncated_count": 0,
+        "latency_ms_mean": 1288.5,
+        "latency_ms_median": 835.1,
+        "latency_ms_p90": 2181.4,
+        "completion_tokens_mean": 167.9,
+        "effective_tok_s_mean": 144.4
+      },
+      "sql": {
+        "n": 40,
+        "passed": 40,
+        "pass_at_1": 1.0,
+        "truncated_count": 0,
+        "latency_ms_mean": 801.2,
+        "latency_ms_median": 757.4,
+        "latency_ms_p90": 1093.5,
+        "completion_tokens_mean": 108.2,
+        "effective_tok_s_mean": 138.9
+      }
+    }
+  },
+  "pareto": [
+    {
+      "K": 1,
+      "temperature": 0.0,
+      "passed": 1,
+      "total": 160,
+      "pass_at_k": 0.0063,
+      "by_family": {
+        "arith": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 51.32,
+      "mean_verify_ms": 1.24,
+      "mean_total_ms": 52.55,
+      "mean_unique_responses": 1.0,
+      "gen_tok_per_s": 2163.8,
+      "sweep_wall_s": 8.43
+    },
+    {
+      "K": 8,
+      "temperature": 0.8,
+      "passed": 1,
+      "total": 160,
+      "pass_at_k": 0.0063,
+      "by_family": {
+        "arith": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 55.99,
+      "mean_verify_ms": 2.08,
+      "mean_total_ms": 58.07,
+      "mean_unique_responses": 8.0,
+      "gen_tok_per_s": 15080.2,
+      "sweep_wall_s": 9.35
+    },
+    {
+      "K": 32,
+      "temperature": 0.8,
+      "passed": 1,
+      "total": 160,
+      "pass_at_k": 0.0063,
+      "by_family": {
+        "arith": {
+          "passed": 1,
+          "total": 40,
+          "acc": 0.025
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 57.13,
+      "mean_verify_ms": 4.44,
+      "mean_total_ms": 61.57,
+      "mean_unique_responses": 32.0,
+      "gen_tok_per_s": 59319.3,
+      "sweep_wall_s": 10.0
+    },
+    {
+      "K": 128,
+      "temperature": 0.8,
+      "passed": 5,
+      "total": 160,
+      "pass_at_k": 0.0312,
+      "by_family": {
+        "arith": {
+          "passed": 5,
+          "total": 40,
+          "acc": 0.125
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 57.59,
+      "mean_verify_ms": 13.62,
+      "mean_total_ms": 71.21,
+      "mean_unique_responses": 127.9,
+      "gen_tok_per_s": 234628.0,
+      "sweep_wall_s": 12.11
+    },
+    {
+      "K": 256,
+      "temperature": 0.8,
+      "passed": 8,
+      "total": 160,
+      "pass_at_k": 0.05,
+      "by_family": {
+        "arith": {
+          "passed": 8,
+          "total": 40,
+          "acc": 0.2
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 1089.96,
+      "mean_verify_ms": 24.15,
+      "mean_total_ms": 1114.11,
+      "mean_unique_responses": 255.8,
+      "gen_tok_per_s": 24861.6,
+      "sweep_wall_s": 179.45
+    },
+    {
+      "K": 512,
+      "temperature": 0.8,
+      "passed": 9,
+      "total": 160,
+      "pass_at_k": 0.0563,
+      "by_family": {
+        "arith": {
+          "passed": 9,
+          "total": 40,
+          "acc": 0.225
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 1098.54,
+      "mean_verify_ms": 42.06,
+      "mean_total_ms": 1140.59,
+      "mean_unique_responses": 511.4,
+      "gen_tok_per_s": 49355.7,
+      "sweep_wall_s": 184.85
+    },
+    {
+      "K": 1024,
+      "temperature": 0.8,
+      "passed": 11,
+      "total": 160,
+      "pass_at_k": 0.0688,
+      "by_family": {
+        "arith": {
+          "passed": 11,
+          "total": 40,
+          "acc": 0.275
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 1179.07,
+      "mean_verify_ms": 58.95,
+      "mean_total_ms": 1238.02,
+      "mean_unique_responses": 1021.8,
+      "gen_tok_per_s": 91938.4,
+      "sweep_wall_s": 202.9
+    },
+    {
+      "K": 2048,
+      "temperature": 0.8,
+      "passed": 14,
+      "total": 160,
+      "pass_at_k": 0.0875,
+      "by_family": {
+        "arith": {
+          "passed": 14,
+          "total": 40,
+          "acc": 0.35
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 1402.08,
+      "mean_verify_ms": 82.99,
+      "mean_total_ms": 1485.08,
+      "mean_unique_responses": 2041.4,
+      "gen_tok_per_s": 154567.3,
+      "sweep_wall_s": 247.32
+    },
+    {
+      "K": 4096,
+      "temperature": 0.8,
+      "passed": 11,
+      "total": 160,
+      "pass_at_k": 0.0688,
+      "by_family": {
+        "arith": {
+          "passed": 11,
+          "total": 40,
+          "acc": 0.275
+        },
+        "python": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "regex": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        },
+        "sql": {
+          "passed": 0,
+          "total": 40,
+          "acc": 0.0
+        }
+      },
+      "mean_gpu_ms": 1618.27,
+      "mean_verify_ms": 127.42,
+      "mean_total_ms": 1745.69,
+      "mean_unique_responses": 4076.3,
+      "gen_tok_per_s": 267890.0,
+      "sweep_wall_s": 299.14
+    }
+  ]
+}

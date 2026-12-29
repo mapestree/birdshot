@@ -1,0 +1,31 @@
+# Python & uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# CUDA / C++ build outputs
+*.so
+*.o
+*.a
+csrc/build/
+
+# Large training artifacts, datasets, and run outputs
+checkpoints/
+data/shards/
+data/sft/
+data/raw/
+data/federalist/
+var/
+*.bin
+*.pt
+*.safetensors
+*.zim
+*.jsonl
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

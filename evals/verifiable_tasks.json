@@ -1,0 +1,2030 @@
+{
+  "total": 160,
+  "families": {
+    "arith": 40,
+    "regex": 40,
+    "sql": 40,
+    "python": 40
+  },
+  "tasks": [
+    {
+      "id": "arith_00",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 3622 + 2798. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "3622 + 2798",
+        "answer": 6420
+      }
+    },
+    {
+      "id": "arith_01",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 8050 + 5909. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "8050 + 5909",
+        "answer": 13959
+      }
+    },
+    {
+      "id": "arith_02",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 9533 + 7647. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "9533 + 7647",
+        "answer": 17180
+      }
+    },
+    {
+      "id": "arith_03",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 2272 + 4328. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "2272 + 4328",
+        "answer": 6600
+      }
+    },
+    {
+      "id": "arith_04",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 2606 + 7199. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "2606 + 7199",
+        "answer": 9805
+      }
+    },
+    {
+      "id": "arith_05",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 1730 + 8575. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "1730 + 8575",
+        "answer": 10305
+      }
+    },
+    {
+      "id": "arith_06",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 7720 + 8242. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "7720 + 8242",
+        "answer": 15962
+      }
+    },
+    {
+      "id": "arith_07",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 1153 + 7866. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "1153 + 7866",
+        "answer": 9019
+      }
+    },
+    {
+      "id": "arith_08",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 2709 + 2259. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "2709 + 2259",
+        "answer": 4968
+      }
+    },
+    {
+      "id": "arith_09",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 3786 + 2422. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "3786 + 2422",
+        "answer": 6208
+      }
+    },
+    {
+      "id": "arith_10",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 9276 - 8979. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "9276 - 8979",
+        "answer": 297
+      }
+    },
+    {
+      "id": "arith_11",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 6488 - 3971. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "6488 - 3971",
+        "answer": 2517
+      }
+    },
+    {
+      "id": "arith_12",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 6362 - 9647. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "6362 - 9647",
+        "answer": -3285
+      }
+    },
+    {
+      "id": "arith_13",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 6371 - 9620. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "6371 - 9620",
+        "answer": -3249
+      }
+    },
+    {
+      "id": "arith_14",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 9894 - 9643. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "9894 - 9643",
+        "answer": 251
+      }
+    },
+    {
+      "id": "arith_15",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 9897 - 3186. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "9897 - 3186",
+        "answer": 6711
+      }
+    },
+    {
+      "id": "arith_16",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 6836 - 2880. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "6836 - 2880",
+        "answer": 3956
+      }
+    },
+    {
+      "id": "arith_17",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 3819 - 3509. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "3819 - 3509",
+        "answer": 310
+      }
+    },
+    {
+      "id": "arith_18",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 2611 - 5655. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "2611 - 5655",
+        "answer": -3044
+      }
+    },
+    {
+      "id": "arith_19",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 3803 - 1185. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "3803 - 1185",
+        "answer": 2618
+      }
+    },
+    {
+      "id": "arith_20",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 132 * 12. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "132 * 12",
+        "answer": 1584
+      }
+    },
+    {
+      "id": "arith_21",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 671 * 40. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "671 * 40",
+        "answer": 26840
+      }
+    },
+    {
+      "id": "arith_22",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 267 * 45. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "267 * 45",
+        "answer": 12015
+      }
+    },
+    {
+      "id": "arith_23",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 365 * 97. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "365 * 97",
+        "answer": 35405
+      }
+    },
+    {
+      "id": "arith_24",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 163 * 67. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "163 * 67",
+        "answer": 10921
+      }
+    },
+    {
+      "id": "arith_25",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 806 * 242. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "806 * 242",
+        "answer": 195052
+      }
+    },
+    {
+      "id": "arith_26",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 765 * 404. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "765 * 404",
+        "answer": 309060
+      }
+    },
+    {
+      "id": "arith_27",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 878 * 209. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "878 * 209",
+        "answer": 183502
+      }
+    },
+    {
+      "id": "arith_28",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 943 * 402. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "943 * 402",
+        "answer": 379086
+      }
+    },
+    {
+      "id": "arith_29",
+      "family": "arith",
+      "prompt": "Compute the exact integer value of 251 * 359. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "251 * 359",
+        "answer": 90109
+      }
+    },
+    {
+      "id": "arith_30",
+      "family": "arith",
+      "prompt": "Compute the exact remainder when 8941 is divided by 17 (i.e., 8941 mod 17). Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "8941 % 17",
+        "answer": 16
+      }
+    },
+    {
+      "id": "arith_31",
+      "family": "arith",
+      "prompt": "Compute the exact remainder when 3367 is divided by 74 (i.e., 3367 mod 74). Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "3367 % 74",
+        "answer": 37
+      }
+    },
+    {
+      "id": "arith_32",
+      "family": "arith",
+      "prompt": "Compute the exact remainder when 9505 is divided by 84 (i.e., 9505 mod 84). Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "9505 % 84",
+        "answer": 13
+      }
+    },
+    {
+      "id": "arith_33",
+      "family": "arith",
+      "prompt": "Compute the exact remainder when 5693 is divided by 45 (i.e., 5693 mod 45). Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "5693 % 45",
+        "answer": 23
+      }
+    },
+    {
+      "id": "arith_34",
+      "family": "arith",
+      "prompt": "Compute the exact remainder when 8226 is divided by 49 (i.e., 8226 mod 49). Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "8226 % 49",
+        "answer": 43
+      }
+    },
+    {
+      "id": "arith_35",
+      "family": "arith",
+      "prompt": "Solve for the integer x: 7x - 11 = 87. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "7x - 11 = 87",
+        "answer": 14
+      }
+    },
+    {
+      "id": "arith_36",
+      "family": "arith",
+      "prompt": "Solve for the integer x: 5x - 64 = 106. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "5x - 64 = 106",
+        "answer": 34
+      }
+    },
+    {
+      "id": "arith_37",
+      "family": "arith",
+      "prompt": "Solve for the integer x: 13x + 66 = 651. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "13x + 66 = 651",
+        "answer": 45
+      }
+    },
+    {
+      "id": "arith_38",
+      "family": "arith",
+      "prompt": "Solve for the integer x: 3x - 88 = 53. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "3x - 88 = 53",
+        "answer": 47
+      }
+    },
+    {
+      "id": "arith_39",
+      "family": "arith",
+      "prompt": "Solve for the integer x: 9x + 66 = 552. Put only the final integer inside <answer>...</answer>.",
+      "spec": {
+        "expr": "9x + 66 = 552",
+        "answer": 54
+      }
+    },
+    {
+      "id": "regex_00",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch an integer consisting of 1 to 4 ASCII digits (no sign).\nExamples that MUST match: ['0', '7']\nExamples that MUST NOT match: ['', '-5']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match an integer consisting of 1 to 4 ASCII digits (no sign).",
+        "positive": [
+          "0",
+          "7",
+          "42",
+          "999",
+          "1234"
+        ],
+        "negative": [
+          "",
+          "-5",
+          "12345",
+          "12a",
+          " 42"
+        ]
+      }
+    },
+    {
+      "id": "regex_01",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a signed or unsigned integer (optional leading + or -, followed by one or more ASCII digits).\nExamples that MUST match: ['0', '42']\nExamples that MUST NOT match: ['', '+']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a signed or unsigned integer (optional leading + or -, followed by one or more ASCII digits).",
+        "positive": [
+          "0",
+          "42",
+          "-17",
+          "+99",
+          "100000"
+        ],
+        "negative": [
+          "",
+          "+",
+          "-",
+          "--5",
+          "3.14",
+          "12a"
+        ]
+      }
+    },
+    {
+      "id": "regex_02",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a 6-digit hexadecimal color code starting with '#' (case-insensitive).\nExamples that MUST match: ['#000000', '#FFFFFF']\nExamples that MUST NOT match: ['#fff', '000000']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a 6-digit hexadecimal color code starting with '#' (case-insensitive).",
+        "positive": [
+          "#000000",
+          "#FFFFFF",
+          "#a1b2c3",
+          "#DeAdBe"
+        ],
+        "negative": [
+          "#fff",
+          "000000",
+          "#12345g",
+          "#1234567",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "regex_03",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a 3-digit or 6-digit hexadecimal color code starting with '#' (case-insensitive).\nExamples that MUST match: ['#fff', '#ABC']\nExamples that MUST NOT match: ['#12', '#1234']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a 3-digit or 6-digit hexadecimal color code starting with '#' (case-insensitive).",
+        "positive": [
+          "#fff",
+          "#ABC",
+          "#00ff88",
+          "#123456"
+        ],
+        "negative": [
+          "#12",
+          "#1234",
+          "#12345",
+          "#ggg",
+          "ffffff"
+        ]
+      }
+    },
+    {
+      "id": "regex_04",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a lowercase snake_case identifier starting with a lowercase letter, containing lowercase letters, digits, or single underscores (no leading/trailing/consecutive underscores).\nExamples that MUST match: ['a', 'foo_bar']\nExamples that MUST NOT match: ['', '_foo']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a lowercase snake_case identifier starting with a lowercase letter, containing lowercase letters, digits, or single underscores (no leading/trailing/consecutive underscores).",
+        "positive": [
+          "a",
+          "foo_bar",
+          "user_id_2",
+          "x1_y2_z3"
+        ],
+        "negative": [
+          "",
+          "_foo",
+          "foo_",
+          "foo__bar",
+          "Foo_bar",
+          "2abc"
+        ]
+      }
+    },
+    {
+      "id": "regex_05",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a date in YYYY-MM-DD format where YYYY is 4 digits, MM is 01-12, and DD is 01-31.\nExamples that MUST match: ['2026-12-26', '1999-01-01']\nExamples that MUST NOT match: ['2026-00-10', '2026-13-01']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a date in YYYY-MM-DD format where YYYY is 4 digits, MM is 01-12, and DD is 01-31.",
+        "positive": [
+          "2026-12-26",
+          "1999-01-01",
+          "2000-02-29",
+          "2024-11-30"
+        ],
+        "negative": [
+          "2026-00-10",
+          "2026-13-01",
+          "2026-05-00",
+          "2026-05-32",
+          "26-12-26",
+          "2026/12/26"
+        ]
+      }
+    },
+    {
+      "id": "regex_06",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a 24-hour time in HH:MM format (00:00 to 23:59).\nExamples that MUST match: ['00:00', '09:05']\nExamples that MUST NOT match: ['24:00', '12:60']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a 24-hour time in HH:MM format (00:00 to 23:59).",
+        "positive": [
+          "00:00",
+          "09:05",
+          "12:30",
+          "23:59"
+        ],
+        "negative": [
+          "24:00",
+          "12:60",
+          "9:05",
+          "25:10",
+          "12:5"
+        ]
+      }
+    },
+    {
+      "id": "regex_07",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a US phone number in the exact format XXX-XXX-XXXX where X is an ASCII digit.\nExamples that MUST match: ['555-123-4567', '000-000-0000']\nExamples that MUST NOT match: ['5551234567', '(555) 123-4567']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a US phone number in the exact format XXX-XXX-XXXX where X is an ASCII digit.",
+        "positive": [
+          "555-123-4567",
+          "000-000-0000",
+          "800-555-0199"
+        ],
+        "negative": [
+          "5551234567",
+          "(555) 123-4567",
+          "55-123-4567",
+          "555-123-456a"
+        ]
+      }
+    },
+    {
+      "id": "regex_08",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a binary string of length at least 1 containing only '0' and '1' that ends with '0' (even binary integer).\nExamples that MUST match: ['0', '10']\nExamples that MUST NOT match: ['', '1']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a binary string of length at least 1 containing only '0' and '1' that ends with '0' (even binary integer).",
+        "positive": [
+          "0",
+          "10",
+          "110",
+          "101010"
+        ],
+        "negative": [
+          "",
+          "1",
+          "101",
+          "20",
+          "0101"
+        ]
+      }
+    },
+    {
+      "id": "regex_09",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a binary string of length at least 1 containing only '0' and '1' with NO consecutive '11'.\nExamples that MUST match: ['0', '1']\nExamples that MUST NOT match: ['', '11']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a binary string of length at least 1 containing only '0' and '1' with NO consecutive '11'.",
+        "positive": [
+          "0",
+          "1",
+          "10",
+          "01010",
+          "100101"
+        ],
+        "negative": [
+          "",
+          "11",
+          "0110",
+          "111",
+          "10110",
+          "2"
+        ]
+      }
+    },
+    {
+      "id": "regex_10",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch an email-like address: 1+ word/dot/plus/hyphen chars, '@', 1+ lowercase letters/digits/hyphens, '.', then 2 to 4 lowercase letters.\nExamples that MUST match: ['alice@example.com', 'bob.smith+tag@sub-domain.org']\nExamples that MUST NOT match: ['@example.com', 'alice@.com']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match an email-like address: 1+ word/dot/plus/hyphen chars, '@', 1+ lowercase letters/digits/hyphens, '.', then 2 to 4 lowercase letters.",
+        "positive": [
+          "alice@example.com",
+          "bob.smith+tag@sub-domain.org",
+          "u_1@a.io"
+        ],
+        "negative": [
+          "@example.com",
+          "alice@.com",
+          "alice@example.c",
+          "alice@example.toolong",
+          "alice@EXAMPLE.COM",
+          "alice example@a.com"
+        ]
+      }
+    },
+    {
+      "id": "regex_11",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a semantic version string MAJOR.MINOR.PATCH where each component is a non-negative integer without leading zeros (except '0' itself).\nExamples that MUST match: ['0.0.0', '1.0.2']\nExamples that MUST NOT match: ['01.0.0', '1.02.0']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a semantic version string MAJOR.MINOR.PATCH where each component is a non-negative integer without leading zeros (except '0' itself).",
+        "positive": [
+          "0.0.0",
+          "1.0.2",
+          "12.34.567",
+          "0.10.0"
+        ],
+        "negative": [
+          "01.0.0",
+          "1.02.0",
+          "1.2",
+          "1.2.3.4",
+          "v1.2.3",
+          "1.2.3-beta"
+        ]
+      }
+    },
+    {
+      "id": "regex_12",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a single valid IPv4 octet (an integer from 0 to 255 with no leading zeros except '0').\nExamples that MUST match: ['0', '5']\nExamples that MUST NOT match: ['256', '999']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a single valid IPv4 octet (an integer from 0 to 255 with no leading zeros except '0').",
+        "positive": [
+          "0",
+          "5",
+          "99",
+          "192",
+          "255"
+        ],
+        "negative": [
+          "256",
+          "999",
+          "01",
+          "00",
+          "-1",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "regex_13",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a MAC address of 6 colon-separated pairs of uppercase hex digits (e.g., AA:BB:CC:11:22:33).\nExamples that MUST match: ['00:1A:2B:3C:4D:5E', 'FF:FF:FF:FF:FF:FF']\nExamples that MUST NOT match: ['00:1a:2b:3c:4d:5e', '00-1A-2B-3C-4D-5E']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a MAC address of 6 colon-separated pairs of uppercase hex digits (e.g., AA:BB:CC:11:22:33).",
+        "positive": [
+          "00:1A:2B:3C:4D:5E",
+          "FF:FF:FF:FF:FF:FF",
+          "12:34:56:78:90:AB"
+        ],
+        "negative": [
+          "00:1a:2b:3c:4d:5e",
+          "00-1A-2B-3C-4D-5E",
+          "00:1A:2B:3C:4D",
+          "00:1A:2B:3C:4D:5E:6F",
+          "GG:1A:2B:3C:4D:5E"
+        ]
+      }
+    },
+    {
+      "id": "regex_14",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a string of lowercase ASCII letters that starts and ends with a vowel (a, e, i, o, u), length >= 2.\nExamples that MUST match: ['aa', 'apple']\nExamples that MUST NOT match: ['a', 'e']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a string of lowercase ASCII letters that starts and ends with a vowel (a, e, i, o, u), length >= 2.",
+        "positive": [
+          "aa",
+          "apple",
+          "orange",
+          "igloo",
+          "echo"
+        ],
+        "negative": [
+          "a",
+          "e",
+          "cat",
+          "area51",
+          "Apple",
+          "banana"
+        ]
+      }
+    },
+    {
+      "id": "regex_15",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a string containing only ASCII letters (upper or lower) with length between 3 and 8 inclusive.\nExamples that MUST match: ['abc', 'Hello']\nExamples that MUST NOT match: ['ab', 'abcdefghi']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a string containing only ASCII letters (upper or lower) with length between 3 and 8 inclusive.",
+        "positive": [
+          "abc",
+          "Hello",
+          "abcdefgh",
+          "XYZ"
+        ],
+        "negative": [
+          "ab",
+          "abcdefghi",
+          "abc1",
+          "a b c",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "regex_16",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a US ZIP code: either 5 digits (XXXXX) or 5 digits followed by a hyphen and 4 digits (XXXXX-XXXX).\nExamples that MUST match: ['12345', '00501']\nExamples that MUST NOT match: ['1234', '123456']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a US ZIP code: either 5 digits (XXXXX) or 5 digits followed by a hyphen and 4 digits (XXXXX-XXXX).",
+        "positive": [
+          "12345",
+          "00501",
+          "90210-1234",
+          "10001-0000"
+        ],
+        "negative": [
+          "1234",
+          "123456",
+          "12345-",
+          "12345-123",
+          "12345-12345",
+          "abcde"
+        ]
+      }
+    },
+    {
+      "id": "regex_17",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a Python-style single-quoted string literal with NO embedded single quotes or newlines.\nExamples that MUST match: [\"''\", \"'hello'\"]\nExamples that MUST NOT match: ['hello', \"'unclosed\"]\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a Python-style single-quoted string literal with NO embedded single quotes or newlines.",
+        "positive": [
+          "''",
+          "'hello'",
+          "'a b 123!'"
+        ],
+        "negative": [
+          "hello",
+          "'unclosed",
+          "'a'b'",
+          "'line1\nline2'",
+          "\"double\""
+        ]
+      }
+    },
+    {
+      "id": "regex_18",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a positive decimal number with a required decimal point and at least one digit on both sides (no sign).\nExamples that MUST match: ['0.0', '3.14']\nExamples that MUST NOT match: ['3', '.5']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a positive decimal number with a required decimal point and at least one digit on both sides (no sign).",
+        "positive": [
+          "0.0",
+          "3.14",
+          "100.25",
+          "0.001"
+        ],
+        "negative": [
+          "3",
+          ".5",
+          "5.",
+          "-3.14",
+          "+3.14",
+          "1.2.3"
+        ]
+      }
+    },
+    {
+      "id": "regex_19",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a dollar amount starting with '$' followed by 1+ digits (no commas) and optional '.CC' (exactly 2 cent digits).\nExamples that MUST match: ['$0', '$42']\nExamples that MUST NOT match: ['42', '$']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a dollar amount starting with '$' followed by 1+ digits (no commas) and optional '.CC' (exactly 2 cent digits).",
+        "positive": [
+          "$0",
+          "$42",
+          "$100.00",
+          "$9.95"
+        ],
+        "negative": [
+          "42",
+          "$",
+          "$9.5",
+          "$9.999",
+          "$-5",
+          "$1,000"
+        ]
+      }
+    },
+    {
+      "id": "regex_20",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch an uppercase ticker symbol of 1 to 5 uppercase ASCII letters, optionally followed by '.' and 1 uppercase letter.\nExamples that MUST match: ['A', 'AAPL']\nExamples that MUST NOT match: ['aapl', 'TOOLONG']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match an uppercase ticker symbol of 1 to 5 uppercase ASCII letters, optionally followed by '.' and 1 uppercase letter.",
+        "positive": [
+          "A",
+          "AAPL",
+          "GOOGL",
+          "BRK.B",
+          "BF.A"
+        ],
+        "negative": [
+          "aapl",
+          "TOOLONG",
+          "BRK.",
+          "BRK.BB",
+          "AA1",
+          ".A"
+        ]
+      }
+    },
+    {
+      "id": "regex_21",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch an HTTP or HTTPS URL starting with 'http://' or 'https://' followed by a domain of lowercase letters/digits/dots/hyphens and optional path with no spaces.\nExamples that MUST match: ['http://example.com', 'https://sub.domain.org/path/to/file']\nExamples that MUST NOT match: ['ftp://example.com', 'example.com']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match an HTTP or HTTPS URL starting with 'http://' or 'https://' followed by a domain of lowercase letters/digits/dots/hyphens and optional path with no spaces.",
+        "positive": [
+          "http://example.com",
+          "https://sub.domain.org/path/to/file",
+          "https://a-b.io/123"
+        ],
+        "negative": [
+          "ftp://example.com",
+          "example.com",
+          "http://",
+          "https://bad host.com",
+          "HTTP://example.com"
+        ]
+      }
+    },
+    {
+      "id": "regex_22",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a string of balanced-length 'a's followed by 'b's: one or more 'a's followed by two or more 'b's.\nExamples that MUST match: ['abb', 'aaabbb']\nExamples that MUST NOT match: ['ab', 'bb']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a string of balanced-length 'a's followed by 'b's: one or more 'a's followed by two or more 'b's.",
+        "positive": [
+          "abb",
+          "aaabbb",
+          "abbbb"
+        ],
+        "negative": [
+          "ab",
+          "bb",
+          "aaa",
+          "aba",
+          "bbaa"
+        ]
+      }
+    },
+    {
+      "id": "regex_23",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a string consisting exclusively of repeated 'ab' pairs (at least one pair: ab, abab, ababab, ...).\nExamples that MUST match: ['ab', 'abab']\nExamples that MUST NOT match: ['', 'a']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a string consisting exclusively of repeated 'ab' pairs (at least one pair: ab, abab, ababab, ...).",
+        "positive": [
+          "ab",
+          "abab",
+          "ababab"
+        ],
+        "negative": [
+          "",
+          "a",
+          "aba",
+          "ba",
+          "aabb",
+          "abc"
+        ]
+      }
+    },
+    {
+      "id": "regex_24",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a Git commit short SHA: 7 to 40 lowercase hexadecimal characters.\nExamples that MUST match: ['3fbd963', '0123456789abcdef']\nExamples that MUST NOT match: ['3fbd96', '3FBD963']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a Git commit short SHA: 7 to 40 lowercase hexadecimal characters.",
+        "positive": [
+          "3fbd963",
+          "0123456789abcdef",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        "negative": [
+          "3fbd96",
+          "3FBD963",
+          "3fbd96g",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "regex_25",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a CSV row of exactly 3 non-empty fields containing only letters/digits, separated by commas (no spaces).\nExamples that MUST match: ['a,b,c', 'foo,123,bar9']\nExamples that MUST NOT match: ['a,b', 'a,b,c,d']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a CSV row of exactly 3 non-empty fields containing only letters/digits, separated by commas (no spaces).",
+        "positive": [
+          "a,b,c",
+          "foo,123,bar9",
+          "1,2,3"
+        ],
+        "negative": [
+          "a,b",
+          "a,b,c,d",
+          "a,,c",
+          "a, b, c",
+          ",a,b"
+        ]
+      }
+    },
+    {
+      "id": "regex_26",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a hashtag starting with '#' followed by 1 to 20 letters, digits, or underscores, starting with a letter.\nExamples that MUST match: ['#python', '#AI_2026']\nExamples that MUST NOT match: ['#', '#123']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a hashtag starting with '#' followed by 1 to 20 letters, digits, or underscores, starting with a letter.",
+        "positive": [
+          "#python",
+          "#AI_2026",
+          "#a",
+          "#HelloWorld123"
+        ],
+        "negative": [
+          "#",
+          "#123",
+          "#_abc",
+          "python",
+          "#a b",
+          "#aaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    },
+    {
+      "id": "regex_27",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a license plate with 3 uppercase ASCII letters, a hyphen, and 3 ASCII digits (e.g., ABC-123).\nExamples that MUST match: ['ABC-123', 'XYZ-000']\nExamples that MUST NOT match: ['abc-123', 'AB-123']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a license plate with 3 uppercase ASCII letters, a hyphen, and 3 ASCII digits (e.g., ABC-123).",
+        "positive": [
+          "ABC-123",
+          "XYZ-000",
+          "QWE-987"
+        ],
+        "negative": [
+          "abc-123",
+          "AB-123",
+          "ABCD-123",
+          "ABC123",
+          "ABC-12"
+        ]
+      }
+    },
+    {
+      "id": "regex_28",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch an integer divisible by 5 (unsigned, no leading zeros except '0' itself).\nExamples that MUST match: ['0', '5']\nExamples that MUST NOT match: ['', '1']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match an integer divisible by 5 (unsigned, no leading zeros except '0' itself).",
+        "positive": [
+          "0",
+          "5",
+          "10",
+          "125",
+          "9080"
+        ],
+        "negative": [
+          "",
+          "1",
+          "12",
+          "05",
+          "00",
+          "-5"
+        ]
+      }
+    },
+    {
+      "id": "regex_29",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a string of ASCII digits whose length is even (2, 4, 6, ...; non-empty).\nExamples that MUST match: ['00', '12']\nExamples that MUST NOT match: ['', '1']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a string of ASCII digits whose length is even (2, 4, 6, ...; non-empty).",
+        "positive": [
+          "00",
+          "12",
+          "1234",
+          "987654"
+        ],
+        "negative": [
+          "",
+          "1",
+          "123",
+          "12345",
+          "12a4"
+        ]
+      }
+    },
+    {
+      "id": "regex_30",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch an HTML opening tag like <div> or <h1 class=\"x\"> simplified: '<' + 1..10 lowercase letters + '>'.\nExamples that MUST match: ['<a>', '<div>']\nExamples that MUST NOT match: ['<>', '<DIV>']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match an HTML opening tag like <div> or <h1 class=\"x\"> simplified: '<' + 1..10 lowercase letters + '>'.",
+        "positive": [
+          "<a>",
+          "<div>",
+          "<section>",
+          "<blockquote>"
+        ],
+        "negative": [
+          "<>",
+          "<DIV>",
+          "</div>",
+          "<div >",
+          "<123>",
+          "<abcdefghijk>"
+        ]
+      }
+    },
+    {
+      "id": "regex_31",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a filename ending in '.py', '.cu', or '.md' where the stem has 1+ letters, digits, underscores, or hyphens.\nExamples that MUST match: ['train.py', 'kernel_v4.cu']\nExamples that MUST NOT match: ['.py', 'train.pyc']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a filename ending in '.py', '.cu', or '.md' where the stem has 1+ letters, digits, underscores, or hyphens.",
+        "positive": [
+          "train.py",
+          "kernel_v4.cu",
+          "PROJECT.md",
+          "a-1.py"
+        ],
+        "negative": [
+          ".py",
+          "train.pyc",
+          "train.txt",
+          "a/b.py",
+          "train py.py"
+        ]
+      }
+    },
+    {
+      "id": "regex_32",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a string with ONLY lowercase consonants (a-z excluding a,e,i,o,u), length >= 1.\nExamples that MUST match: ['b', 'rhythm']\nExamples that MUST NOT match: ['', 'a']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a string with ONLY lowercase consonants (a-z excluding a,e,i,o,u), length >= 1.",
+        "positive": [
+          "b",
+          "rhythm",
+          "xyz",
+          "bcdfg"
+        ],
+        "negative": [
+          "",
+          "a",
+          "cat",
+          "BCD",
+          "b1c"
+        ]
+      }
+    },
+    {
+      "id": "regex_33",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a Roman numeral between 1 and 9 inclusive (I, II, III, IV, V, VI, VII, VIII, IX).\nExamples that MUST match: ['I', 'II']\nExamples that MUST NOT match: ['', 'X']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a Roman numeral between 1 and 9 inclusive (I, II, III, IV, V, VI, VII, VIII, IX).",
+        "positive": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX"
+        ],
+        "negative": [
+          "",
+          "X",
+          "IIII",
+          "VV",
+          "i",
+          "IIV",
+          "XI"
+        ]
+      }
+    },
+    {
+      "id": "regex_34",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a Markdown ATX heading line: 1 to 6 '#' characters, a single space, then 1+ non-newline characters.\nExamples that MUST match: ['# Title', '### Section 2']\nExamples that MUST NOT match: ['#NoSpace', '####### Seven']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a Markdown ATX heading line: 1 to 6 '#' characters, a single space, then 1+ non-newline characters.",
+        "positive": [
+          "# Title",
+          "### Section 2",
+          "###### Deep"
+        ],
+        "negative": [
+          "#NoSpace",
+          "####### Seven",
+          "# ",
+          "##",
+          "Title"
+        ]
+      }
+    },
+    {
+      "id": "regex_35",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch an IPv6-style 4-hex-digit group repeated twice with a colon: XXXX:XXXX (lowercase or uppercase hex).\nExamples that MUST match: ['0000:ffff', '2001:0db8']\nExamples that MUST NOT match: ['2001:db8', '2001:0db8:0000']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match an IPv6-style 4-hex-digit group repeated twice with a colon: XXXX:XXXX (lowercase or uppercase hex).",
+        "positive": [
+          "0000:ffff",
+          "2001:0db8",
+          "ABCD:1234"
+        ],
+        "negative": [
+          "2001:db8",
+          "2001:0db8:0000",
+          "2001-0db8",
+          "gggg:1234"
+        ]
+      }
+    },
+    {
+      "id": "regex_36",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a string of lowercase letters that contains the substring 'cat' somewhere inside it.\nExamples that MUST match: ['cat', 'scatter']\nExamples that MUST NOT match: ['ca', 'at']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a string of lowercase letters that contains the substring 'cat' somewhere inside it.",
+        "positive": [
+          "cat",
+          "scatter",
+          "concatenate",
+          "bobcat"
+        ],
+        "negative": [
+          "ca",
+          "at",
+          "c_a_t",
+          "CAT",
+          "dog",
+          "123cat"
+        ]
+      }
+    },
+    {
+      "id": "regex_37",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a string of lowercase letters that does NOT contain the letter 'e'.\nExamples that MUST match: ['a', 'dog']\nExamples that MUST NOT match: ['', 'e']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a string of lowercase letters that does NOT contain the letter 'e'.",
+        "positive": [
+          "a",
+          "dog",
+          "rhythm",
+          "python",
+          "box"
+        ],
+        "negative": [
+          "",
+          "e",
+          "cat_e",
+          "tree",
+          "hello",
+          "Dog"
+        ]
+      }
+    },
+    {
+      "id": "regex_38",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a key=value pair where key is 1+ lowercase letters/underscores and value is 1+ digits.\nExamples that MUST match: ['x=1', 'batch_size=64']\nExamples that MUST NOT match: ['x=', '=1']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a key=value pair where key is 1+ lowercase letters/underscores and value is 1+ digits.",
+        "positive": [
+          "x=1",
+          "batch_size=64",
+          "lr_step=1000"
+        ],
+        "negative": [
+          "x=",
+          "=1",
+          "X=1",
+          "x=abc",
+          "x = 1",
+          "1=2"
+        ]
+      }
+    },
+    {
+      "id": "regex_39",
+      "family": "regex",
+      "prompt": "Write a Python regular expression for re.fullmatch that satisfies:\nMatch a bracketed list of 1 or more unsigned integers separated by ', ' (e.g., [1], [1, 2, 30]).\nExamples that MUST match: ['[0]', '[1, 2]']\nExamples that MUST NOT match: ['[]', '[1,2]']\nPut ONLY the raw regex pattern inside <regex>...</regex> (no quotes or slashes).",
+      "spec": {
+        "description": "Match a bracketed list of 1 or more unsigned integers separated by ', ' (e.g., [1], [1, 2, 30]).",
+        "positive": [
+          "[0]",
+          "[1, 2]",
+          "[10, 20, 300]"
+        ],
+        "negative": [
+          "[]",
+          "[1,2]",
+          "[1, ]",
+          "[, 1]",
+          "[a]",
+          "1, 2"
+        ]
+      }
+    },
+    {
+      "id": "sql_00",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the names of all customers in city 'NYC', sorted alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT name FROM customers WHERE city = 'NYC' ORDER BY name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_01",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the total number of orders with status 'paid'.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT COUNT(*) FROM orders WHERE status = 'paid';",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_02",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the sum of amount for all 'paid' orders in 2026.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid' AND order_year = 2026;",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_03",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (tier, COUNT(*)) for each customer tier, ordered by tier alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT tier, COUNT(*) FROM customers GROUP BY tier ORDER BY tier ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_04",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn customer names who have at least one 'refunded' order, sorted alphabetically (distinct).\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT DISTINCT c.name FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.status = 'refunded' ORDER BY c.name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_05",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (customer name, total paid amount) for customers with total paid amount > 150, ordered by total descending then customer name ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT c.name, SUM(o.amount) AS tot FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.status = 'paid' GROUP BY c.id HAVING tot > 150 ORDER BY tot DESC, c.name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_06",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn names of customers who have ZERO orders in the orders table, sorted alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT c.name FROM customers c LEFT JOIN orders o ON c.id = o.customer_id WHERE o.id IS NULL ORDER BY c.name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_07",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (order_year, COUNT(*)) for all 'paid' orders grouped by order_year, ordered by order_year ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT order_year, COUNT(*) FROM orders WHERE status = 'paid' GROUP BY order_year ORDER BY order_year ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_08",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the single highest order amount across all orders.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT MAX(amount) FROM orders;",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_09",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, tier TEXT);\nCREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, amount REAL, status TEXT, order_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (city, SUM(o.amount)) for 'paid' orders by customer city, ordered by city ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "store",
+        "ref_sql": "SELECT c.city, SUM(o.amount) FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.status = 'paid' GROUP BY c.city ORDER BY c.city ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_10",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the names of all 'CS' major students with gpa >= 3.0, ordered by gpa descending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT name FROM students WHERE major = 'CS' AND gpa >= 3.0 ORDER BY gpa DESC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_11",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (major, COUNT(*)) for each major, ordered by major ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT major, COUNT(*) FROM students GROUP BY major ORDER BY major ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_12",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the average score across all enrollments in course 'LinearAlg'.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT AVG(score) FROM enrollments WHERE course = 'LinearAlg';",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_13",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (course, MAX(score)) for each course, ordered by course alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT course, MAX(score) FROM enrollments GROUP BY course ORDER BY course ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_14",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn names of students who scored >= 90 in any course (distinct), ordered alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT DISTINCT s.name FROM students s JOIN enrollments e ON s.id = e.student_id WHERE e.score >= 90 ORDER BY s.name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_15",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (student name, AVG(score)) for each student, ordered by AVG(score) descending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT s.name, AVG(e.score) AS avg_s FROM students s JOIN enrollments e ON s.id = e.student_id GROUP BY s.id ORDER BY avg_s DESC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_16",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the name of the student with the highest GPA.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT name FROM students ORDER BY gpa DESC LIMIT 1;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_17",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn distinct courses taken by 'CS' major students, ordered alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT DISTINCT e.course FROM enrollments e JOIN students s ON s.id = e.student_id WHERE s.major = 'CS' ORDER BY e.course ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_18",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (major, MAX(gpa)) for majors having at least 2 students, ordered by major ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT major, MAX(gpa) FROM students GROUP BY major HAVING COUNT(*) >= 2 ORDER BY major ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_19",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT, major TEXT, gpa REAL);\nCREATE TABLE enrollments (student_id INTEGER, course TEXT, score INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn count of enrollments with score strictly below 80.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "school",
+        "ref_sql": "SELECT COUNT(*) FROM enrollments WHERE score < 80;",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_20",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn names of employees hired in 2022 or later, ordered alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT name FROM employees WHERE hire_year >= 2022 ORDER BY name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_21",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (department name, COUNT(employees)) including departments with 0 employees, ordered by department name ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT d.name, COUNT(e.id) FROM departments d LEFT JOIN employees e ON d.id = e.dept_id GROUP BY d.id ORDER BY d.name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_22",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (department name, SUM(salary)) for departments that have at least one employee, ordered by SUM(salary) descending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT d.name, SUM(e.salary) AS tot FROM departments d JOIN employees e ON d.id = e.dept_id GROUP BY d.id ORDER BY tot DESC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_23",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn names of departments with NO employees.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT d.name FROM departments d LEFT JOIN employees e ON d.id = e.dept_id WHERE e.id IS NULL;",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_24",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the name and salary of the highest-paid employee.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 1;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_25",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn names of employees earning strictly more than the company-wide average salary, ordered by salary descending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT name FROM employees WHERE salary > (SELECT AVG(salary) FROM employees) ORDER BY salary DESC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_26",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (department name, AVG(salary)) for departments whose average salary exceeds 160000, ordered by department name ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT d.name, AVG(e.salary) AS avg_sal FROM departments d JOIN employees e ON d.id = e.dept_id GROUP BY d.id HAVING avg_sal > 160000 ORDER BY d.name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_27",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the total payroll (SUM of salary) for the 'Engineering' department.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT SUM(e.salary) FROM employees e JOIN departments d ON d.id = e.dept_id WHERE d.name = 'Engineering';",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_28",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn names of employees in 'Research' or 'Sales', ordered by hire_year ascending then name ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT e.name FROM employees e JOIN departments d ON d.id = e.dept_id WHERE d.name IN ('Research', 'Sales') ORDER BY e.hire_year ASC, e.name ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_29",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT, budget INTEGER);\nCREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept_id INTEGER, salary INTEGER, hire_year INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the difference between the maximum and minimum employee salary.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "hr",
+        "ref_sql": "SELECT MAX(salary) - MIN(salary) FROM employees;",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_30",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn titles of all 'scifi' books published before 1980, ordered by year ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT title FROM books WHERE genre = 'scifi' AND year < 1980 ORDER BY year ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_31",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn titles of books that currently have an unreturned loan (returned = 0), ordered alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT DISTINCT b.title FROM books b JOIN loans l ON b.id = l.book_id WHERE l.returned = 0 ORDER BY b.title ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_32",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (borrower, COUNT(*)) for each borrower, ordered by COUNT(*) descending then borrower ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT borrower, COUNT(*) AS cnt FROM loans GROUP BY borrower ORDER BY cnt DESC, borrower ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_33",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn titles of books that have NEVER been loaned, ordered alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT b.title FROM books b LEFT JOIN loans l ON b.id = l.book_id WHERE l.id IS NULL ORDER BY b.title ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_34",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the average days_out for returned loans (returned = 1).\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT AVG(days_out) FROM loans WHERE returned = 1;",
+        "ordered": false
+      }
+    },
+    {
+      "id": "sql_35",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (genre, COUNT(*)) of books per genre, ordered by genre ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT genre, COUNT(*) FROM books GROUP BY genre ORDER BY genre ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_36",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn distinct borrowers who have borrowed at least one 'scifi' book, ordered alphabetically.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT DISTINCT l.borrower FROM loans l JOIN books b ON b.id = l.book_id WHERE b.genre = 'scifi' ORDER BY l.borrower ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_37",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn (book title, COUNT(loans)) for books loaned at least twice, ordered by title ascending.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT b.title, COUNT(l.id) AS cnt FROM books b JOIN loans l ON b.id = l.book_id GROUP BY b.id HAVING cnt >= 2 ORDER BY b.title ASC;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_38",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn the borrower and book title of the single loan with the largest days_out.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT l.borrower, b.title FROM loans l JOIN books b ON b.id = l.book_id ORDER BY l.days_out DESC LIMIT 1;",
+        "ordered": true
+      }
+    },
+    {
+      "id": "sql_39",
+      "family": "sql",
+      "prompt": "Given this SQLite schema:\nCREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT, author TEXT, year INTEGER, genre TEXT);\nCREATE TABLE loans (id INTEGER PRIMARY KEY, book_id INTEGER, borrower TEXT, days_out INTEGER, returned INTEGER);\n\nWrite a single SQLite SELECT query to answer:\nReturn total number of loans made by 'Zoe' that have been returned.\nPut ONLY the SQL query inside <sql>...</sql>.",
+      "spec": {
+        "schema": "library",
+        "ref_sql": "SELECT COUNT(*) FROM loans WHERE borrower = 'Zoe' AND returned = 1;",
+        "ordered": false
+      }
+    },
+    {
+      "id": "python_00",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef is_palindrome(s: str) -> bool:\n    '''Return True if s reads the same forwards and backwards, ignoring case and non-alphanumeric chars.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "is_palindrome",
+        "signature": "def is_palindrome(s: str) -> bool:\n    '''Return True if s reads the same forwards and backwards, ignoring case and non-alphanumeric chars.'''",
+        "tests": "assert is_palindrome('A man, a plan, a canal: Panama') is True\nassert is_palindrome('race a car') is False\nassert is_palindrome('') is True\nassert is_palindrome('0P') is False"
+      }
+    },
+    {
+      "id": "python_01",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef run_length_encode(s: str) -> str:\n    '''Encode consecutive identical chars as char+count (e.g. 'aaabbc' -> 'a3b2c1', '' -> '').'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "run_length_encode",
+        "signature": "def run_length_encode(s: str) -> str:\n    '''Encode consecutive identical chars as char+count (e.g. 'aaabbc' -> 'a3b2c1', '' -> '').'''",
+        "tests": "assert run_length_encode('') == ''\nassert run_length_encode('a') == 'a1'\nassert run_length_encode('aaabbc') == 'a3b2c1'\nassert run_length_encode('abba') == 'a1b2a1'"
+      }
+    },
+    {
+      "id": "python_02",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef is_balanced(s: str) -> bool:\n    '''Return True if brackets (), [], {} in s are properly balanced (ignore other chars).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "is_balanced",
+        "signature": "def is_balanced(s: str) -> bool:\n    '''Return True if brackets (), [], {} in s are properly balanced (ignore other chars).'''",
+        "tests": "assert is_balanced('([{}])') is True\nassert is_balanced('([)]') is False\nassert is_balanced('a(b[c]d)e') is True\nassert is_balanced('(((') is False\nassert is_balanced('') is True"
+      }
+    },
+    {
+      "id": "python_03",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef second_largest(nums: list[int]) -> int | None:\n    '''Return the second largest distinct integer in nums, or None if fewer than 2 distinct values exist.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "second_largest",
+        "signature": "def second_largest(nums: list[int]) -> int | None:\n    '''Return the second largest distinct integer in nums, or None if fewer than 2 distinct values exist.'''",
+        "tests": "assert second_largest([3, 1, 4, 4, 2]) == 3\nassert second_largest([5, 5, 5]) is None\nassert second_largest([]) is None\nassert second_largest([-10, -2, -5]) == -5"
+      }
+    },
+    {
+      "id": "python_04",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef flatten(nested: list) -> list:\n    '''Recursively flatten an arbitrarily nested list of elements.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "flatten",
+        "signature": "def flatten(nested: list) -> list:\n    '''Recursively flatten an arbitrarily nested list of elements.'''",
+        "tests": "assert flatten([1, [2, [3, 4], 5], []]) == [1, 2, 3, 4, 5]\nassert flatten([]) == []\nassert flatten([[[7]]]) == [7]"
+      }
+    },
+    {
+      "id": "python_05",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef merge_intervals(intervals: list[list[int]]) -> list[list[int]]:\n    '''Merge all overlapping closed intervals [start, end] and return sorted by start.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "merge_intervals",
+        "signature": "def merge_intervals(intervals: list[list[int]]) -> list[list[int]]:\n    '''Merge all overlapping closed intervals [start, end] and return sorted by start.'''",
+        "tests": "assert merge_intervals([[1,3],[2,6],[8,10],[15,18]]) == [[1,6],[8,10],[15,18]]\nassert merge_intervals([[1,4],[4,5]]) == [[1,5]]\nassert merge_intervals([]) == []\nassert merge_intervals([[5,6],[1,2],[2,5]]) == [[1,6]]"
+      }
+    },
+    {
+      "id": "python_06",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef roman_to_int(s: str) -> int:\n    '''Convert a valid uppercase Roman numeral (1..3999) to an integer.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "roman_to_int",
+        "signature": "def roman_to_int(s: str) -> int:\n    '''Convert a valid uppercase Roman numeral (1..3999) to an integer.'''",
+        "tests": "assert roman_to_int('III') == 3\nassert roman_to_int('IV') == 4\nassert roman_to_int('LVIII') == 58\nassert roman_to_int('MCMXCIV') == 1994"
+      }
+    },
+    {
+      "id": "python_07",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef int_to_roman(n: int) -> str:\n    '''Convert an integer (1..3999) to a standard uppercase Roman numeral.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "int_to_roman",
+        "signature": "def int_to_roman(n: int) -> str:\n    '''Convert an integer (1..3999) to a standard uppercase Roman numeral.'''",
+        "tests": "assert int_to_roman(4) == 'IV'\nassert int_to_roman(58) == 'LVIII'\nassert int_to_roman(1994) == 'MCMXCIV'\nassert int_to_roman(9) == 'IX'"
+      }
+    },
+    {
+      "id": "python_08",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef two_sum_indices(nums: list[int], target: int) -> tuple[int, int] | None:\n    '''Return (i, j) with i < j such that nums[i] + nums[j] == target, or None.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "two_sum_indices",
+        "signature": "def two_sum_indices(nums: list[int], target: int) -> tuple[int, int] | None:\n    '''Return (i, j) with i < j such that nums[i] + nums[j] == target, or None.'''",
+        "tests": "assert two_sum_indices([2, 7, 11, 15], 9) == (0, 1)\nassert two_sum_indices([3, 2, 4], 6) == (1, 2)\nassert two_sum_indices([3, 3], 6) == (0, 1)\nassert two_sum_indices([1, 2, 3], 10) is None"
+      }
+    },
+    {
+      "id": "python_09",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef gcd_list(nums: list[int]) -> int:\n    '''Return the greatest common divisor of a non-empty list of positive integers.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "gcd_list",
+        "signature": "def gcd_list(nums: list[int]) -> int:\n    '''Return the greatest common divisor of a non-empty list of positive integers.'''",
+        "tests": "assert gcd_list([12, 18, 24]) == 6\nassert gcd_list([7, 13]) == 1\nassert gcd_list([42]) == 42\nassert gcd_list([100, 75, 50]) == 25"
+      }
+    },
+    {
+      "id": "python_10",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef is_prime(n: int) -> bool:\n    '''Return True if integer n is prime, False otherwise.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "is_prime",
+        "signature": "def is_prime(n: int) -> bool:\n    '''Return True if integer n is prime, False otherwise.'''",
+        "tests": "assert is_prime(-7) is False\nassert is_prime(0) is False\nassert is_prime(1) is False\nassert is_prime(2) is True\nassert is_prime(97) is True\nassert is_prime(99) is False"
+      }
+    },
+    {
+      "id": "python_11",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef prime_factors(n: int) -> list[int]:\n    '''Return the prime factorization of n >= 2 in non-decreasing order.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "prime_factors",
+        "signature": "def prime_factors(n: int) -> list[int]:\n    '''Return the prime factorization of n >= 2 in non-decreasing order.'''",
+        "tests": "assert prime_factors(2) == [2]\nassert prime_factors(12) == [2, 2, 3]\nassert prime_factors(84) == [2, 2, 3, 7]\nassert prime_factors(97) == [97]"
+      }
+    },
+    {
+      "id": "python_12",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef fib(n: int) -> int:\n    '''Return the n-th Fibonacci number where fib(0)=0, fib(1)=1 (fast for n up to 50).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "fib",
+        "signature": "def fib(n: int) -> int:\n    '''Return the n-th Fibonacci number where fib(0)=0, fib(1)=1 (fast for n up to 50).'''",
+        "tests": "assert fib(0) == 0\nassert fib(1) == 1\nassert fib(10) == 55\nassert fib(30) == 832040"
+      }
+    },
+    {
+      "id": "python_13",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef count_vowels(s: str) -> int:\n    '''Count ASCII vowels (a,e,i,o,u, case-insensitive) in s.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "count_vowels",
+        "signature": "def count_vowels(s: str) -> int:\n    '''Count ASCII vowels (a,e,i,o,u, case-insensitive) in s.'''",
+        "tests": "assert count_vowels('Hello World') == 3\nassert count_vowels('AEIOUaeiou') == 10\nassert count_vowels('rhythm') == 0"
+      }
+    },
+    {
+      "id": "python_14",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef reverse_words(s: str) -> str:\n    '''Reverse the order of whitespace-separated words, normalizing multiple spaces to a single space.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "reverse_words",
+        "signature": "def reverse_words(s: str) -> str:\n    '''Reverse the order of whitespace-separated words, normalizing multiple spaces to a single space.'''",
+        "tests": "assert reverse_words('  hello   world  ') == 'world hello'\nassert reverse_words('a b c') == 'c b a'\nassert reverse_words('') == ''"
+      }
+    },
+    {
+      "id": "python_15",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef is_anagram(a: str, b: str) -> bool:\n    '''Return True if a and b are anagrams ignoring spaces and case.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "is_anagram",
+        "signature": "def is_anagram(a: str, b: str) -> bool:\n    '''Return True if a and b are anagrams ignoring spaces and case.'''",
+        "tests": "assert is_anagram('Listen', 'Silent') is True\nassert is_anagram('Astronomer', 'Moon starer') is True\nassert is_anagram('hello', 'world') is False"
+      }
+    },
+    {
+      "id": "python_16",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef dedup_preserve_order(items: list) -> list:\n    '''Remove duplicates from items while preserving first-seen order.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "dedup_preserve_order",
+        "signature": "def dedup_preserve_order(items: list) -> list:\n    '''Remove duplicates from items while preserving first-seen order.'''",
+        "tests": "assert dedup_preserve_order([3, 1, 2, 1, 3, 4]) == [3, 1, 2, 4]\nassert dedup_preserve_order([]) == []\nassert dedup_preserve_order(['a', 'b', 'a']) == ['a', 'b']"
+      }
+    },
+    {
+      "id": "python_17",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef rotate_right(nums: list[int], k: int) -> list[int]:\n    '''Return a new list rotated right by k positions (handle k >= len(nums) and empty list).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "rotate_right",
+        "signature": "def rotate_right(nums: list[int], k: int) -> list[int]:\n    '''Return a new list rotated right by k positions (handle k >= len(nums) and empty list).'''",
+        "tests": "assert rotate_right([1, 2, 3, 4, 5], 2) == [4, 5, 1, 2, 3]\nassert rotate_right([1, 2, 3], 7) == [3, 1, 2]\nassert rotate_right([], 3) == []"
+      }
+    },
+    {
+      "id": "python_18",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef chunk_list(items: list, size: int) -> list[list]:\n    '''Split items into consecutive chunks of length `size` (last chunk may be shorter).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "chunk_list",
+        "signature": "def chunk_list(items: list, size: int) -> list[list]:\n    '''Split items into consecutive chunks of length `size` (last chunk may be shorter).'''",
+        "tests": "assert chunk_list([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]\nassert chunk_list([], 3) == []\nassert chunk_list([1, 2], 5) == [[1, 2]]"
+      }
+    },
+    {
+      "id": "python_19",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef transpose(matrix: list[list[int]]) -> list[list[int]]:\n    '''Return the transpose of a rectangular 2D matrix (empty list -> []).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "transpose",
+        "signature": "def transpose(matrix: list[list[int]]) -> list[list[int]]:\n    '''Return the transpose of a rectangular 2D matrix (empty list -> []).'''",
+        "tests": "assert transpose([[1, 2, 3], [4, 5, 6]]) == [[1, 4], [2, 5], [3, 6]]\nassert transpose([[1]]) == [[1]]\nassert transpose([]) == []"
+      }
+    },
+    {
+      "id": "python_20",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef max_subarray_sum(nums: list[int]) -> int:\n    '''Return the maximum sum of any non-empty contiguous subarray (Kadane's algorithm).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "max_subarray_sum",
+        "signature": "def max_subarray_sum(nums: list[int]) -> int:\n    '''Return the maximum sum of any non-empty contiguous subarray (Kadane's algorithm).'''",
+        "tests": "assert max_subarray_sum([-2,1,-3,4,-1,2,1,-5,4]) == 6\nassert max_subarray_sum([-5,-2,-8]) == -2\nassert max_subarray_sum([1, 2, 3]) == 6"
+      }
+    },
+    {
+      "id": "python_21",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef longest_common_prefix(strs: list[str]) -> str:\n    '''Return the longest common prefix string among strs ('' if empty).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "longest_common_prefix",
+        "signature": "def longest_common_prefix(strs: list[str]) -> str:\n    '''Return the longest common prefix string among strs ('' if empty).'''",
+        "tests": "assert longest_common_prefix(['flower', 'flow', 'flight']) == 'fl'\nassert longest_common_prefix(['dog', 'racecar']) == ''\nassert longest_common_prefix([]) == ''"
+      }
+    },
+    {
+      "id": "python_22",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef caesar_shift(s: str, k: int) -> str:\n    '''Shift ASCII letters in s forward by k (mod 26), preserving case and leaving non-letters unchanged.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "caesar_shift",
+        "signature": "def caesar_shift(s: str, k: int) -> str:\n    '''Shift ASCII letters in s forward by k (mod 26), preserving case and leaving non-letters unchanged.'''",
+        "tests": "assert caesar_shift('Abc-Z!', 2) == 'Cde-B!'\nassert caesar_shift('xyz', 3) == 'abc'\nassert caesar_shift('Hello', -1) == 'Gdkkn'"
+      }
+    },
+    {
+      "id": "python_23",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef word_freq(text: str) -> dict[str, int]:\n    '''Return dict mapping lowercase alphabetic words (re.findall(r\"[a-z]+\", text.lower())) to counts.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "word_freq",
+        "signature": "def word_freq(text: str) -> dict[str, int]:\n    '''Return dict mapping lowercase alphabetic words (re.findall(r\"[a-z]+\", text.lower())) to counts.'''",
+        "tests": "assert word_freq('The cat, and the DOG!') == {'the': 2, 'cat': 1, 'and': 1, 'dog': 1}\nassert word_freq('123 !!!') == {}"
+      }
+    },
+    {
+      "id": "python_24",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef binary_search(nums: list[int], target: int) -> int:\n    '''Return index of target in sorted ascending list nums, or -1 if absent.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "binary_search",
+        "signature": "def binary_search(nums: list[int], target: int) -> int:\n    '''Return index of target in sorted ascending list nums, or -1 if absent.'''",
+        "tests": "assert binary_search([1, 3, 5, 7, 9], 7) == 3\nassert binary_search([1, 3, 5, 7, 9], 2) == -1\nassert binary_search([], 1) == -1"
+      }
+    },
+    {
+      "id": "python_25",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef is_power_of_two(n: int) -> bool:\n    '''Return True if integer n is a power of two (1, 2, 4, 8, ...).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "is_power_of_two",
+        "signature": "def is_power_of_two(n: int) -> bool:\n    '''Return True if integer n is a power of two (1, 2, 4, 8, ...).'''",
+        "tests": "assert is_power_of_two(1) is True\nassert is_power_of_two(16) is True\nassert is_power_of_two(0) is False\nassert is_power_of_two(-4) is False\nassert is_power_of_two(18) is False"
+      }
+    },
+    {
+      "id": "python_26",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef digital_root(n: int) -> int:\n    '''Repeatedly sum decimal digits of non-negative integer n until a single digit remains.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "digital_root",
+        "signature": "def digital_root(n: int) -> int:\n    '''Repeatedly sum decimal digits of non-negative integer n until a single digit remains.'''",
+        "tests": "assert digital_root(0) == 0\nassert digital_root(38) == 2\nassert digital_root(9999) == 9\nassert digital_root(12345) == 6"
+      }
+    },
+    {
+      "id": "python_27",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef camel_to_snake(s: str) -> str:\n    '''Convert CamelCase or camelCase identifier to snake_case (e.g. 'parseHTMLDoc' -> 'parse_html_doc', 'myVarName' -> 'my_var_name').'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "camel_to_snake",
+        "signature": "def camel_to_snake(s: str) -> str:\n    '''Convert CamelCase or camelCase identifier to snake_case (e.g. 'parseHTMLDoc' -> 'parse_html_doc', 'myVarName' -> 'my_var_name').'''",
+        "tests": "assert camel_to_snake('myVarName') == 'my_var_name'\nassert camel_to_snake('SimpleTest') == 'simple_test'\nassert camel_to_snake('already_snake') == 'already_snake'"
+      }
+    },
+    {
+      "id": "python_28",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef snake_to_camel(s: str) -> str:\n    '''Convert snake_case to lowerCamelCase (e.g. 'my_var_name' -> 'myVarName').'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "snake_to_camel",
+        "signature": "def snake_to_camel(s: str) -> str:\n    '''Convert snake_case to lowerCamelCase (e.g. 'my_var_name' -> 'myVarName').'''",
+        "tests": "assert snake_to_camel('my_var_name') == 'myVarName'\nassert snake_to_camel('hello') == 'hello'\nassert snake_to_camel('a_b_c') == 'aBC'"
+      }
+    },
+    {
+      "id": "python_29",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef count_bits(n: int) -> int:\n    '''Return the number of 1-bits in the binary representation of non-negative integer n.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "count_bits",
+        "signature": "def count_bits(n: int) -> int:\n    '''Return the number of 1-bits in the binary representation of non-negative integer n.'''",
+        "tests": "assert count_bits(0) == 0\nassert count_bits(7) == 3\nassert count_bits(1024) == 1\nassert count_bits(255) == 8"
+      }
+    },
+    {
+      "id": "python_30",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef missing_number(nums: list[int]) -> int:\n    '''Given n distinct ints taken from 0..n, return the single missing integer.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "missing_number",
+        "signature": "def missing_number(nums: list[int]) -> int:\n    '''Given n distinct ints taken from 0..n, return the single missing integer.'''",
+        "tests": "assert missing_number([3, 0, 1]) == 2\nassert missing_number([0, 1]) == 2\nassert missing_number([1, 2, 3]) == 0"
+      }
+    },
+    {
+      "id": "python_31",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef move_zeros(nums: list[int]) -> list[int]:\n    '''Return a new list with all 0s moved to the end while keeping the relative order of non-zero elements.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "move_zeros",
+        "signature": "def move_zeros(nums: list[int]) -> list[int]:\n    '''Return a new list with all 0s moved to the end while keeping the relative order of non-zero elements.'''",
+        "tests": "assert move_zeros([0, 1, 0, 3, 12]) == [1, 3, 12, 0, 0]\nassert move_zeros([0, 0]) == [0, 0]\nassert move_zeros([1, 2]) == [1, 2]"
+      }
+    },
+    {
+      "id": "python_32",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef product_except_self(nums: list[int]) -> list[int]:\n    '''Return list where out[i] is the product of all elements of nums except nums[i] (handle zeros!).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "product_except_self",
+        "signature": "def product_except_self(nums: list[int]) -> list[int]:\n    '''Return list where out[i] is the product of all elements of nums except nums[i] (handle zeros!).'''",
+        "tests": "assert product_except_self([1, 2, 3, 4]) == [24, 12, 8, 6]\nassert product_except_self([-1, 1, 0, -3, 3]) == [0, 0, 9, 0, 0]\nassert product_except_self([0, 0, 2]) == [0, 0, 0]"
+      }
+    },
+    {
+      "id": "python_33",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef is_subsequence(s: str, t: str) -> bool:\n    '''Return True if s is a subsequence of t.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "is_subsequence",
+        "signature": "def is_subsequence(s: str, t: str) -> bool:\n    '''Return True if s is a subsequence of t.'''",
+        "tests": "assert is_subsequence('ace', 'abcde') is True\nassert is_subsequence('aec', 'abcde') is False\nassert is_subsequence('', 'abc') is True"
+      }
+    },
+    {
+      "id": "python_34",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef majority_element(nums: list[int]) -> int | None:\n    '''Return the element appearing strictly more than len(nums) // 2 times, or None.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "majority_element",
+        "signature": "def majority_element(nums: list[int]) -> int | None:\n    '''Return the element appearing strictly more than len(nums) // 2 times, or None.'''",
+        "tests": "assert majority_element([2, 2, 1, 1, 1, 2, 2]) == 2\nassert majority_element([1, 2, 3]) is None\nassert majority_element([1, 1, 2, 2]) is None"
+      }
+    },
+    {
+      "id": "python_35",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef group_anagrams(words: list[str]) -> list[list[str]]:\n    '''Group anagrams together; sort each group alphabetically and sort groups by their first element.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "group_anagrams",
+        "signature": "def group_anagrams(words: list[str]) -> list[list[str]]:\n    '''Group anagrams together; sort each group alphabetically and sort groups by their first element.'''",
+        "tests": "assert group_anagrams(['eat','tea','tan','ate','nat','bat']) == [['ate','eat','tea'], ['bat'], ['nat','tan']]\nassert group_anagrams([]) == []"
+      }
+    },
+    {
+      "id": "python_36",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef valid_ipv4(s: str) -> bool:\n    '''Return True if s is a valid dotted-quad IPv4 address (4 octets 0..255, no leading zeros except 0).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "valid_ipv4",
+        "signature": "def valid_ipv4(s: str) -> bool:\n    '''Return True if s is a valid dotted-quad IPv4 address (4 octets 0..255, no leading zeros except 0).'''",
+        "tests": "assert valid_ipv4('192.168.1.1') is True\nassert valid_ipv4('0.0.0.0') is True\nassert valid_ipv4('256.1.1.1') is False\nassert valid_ipv4('01.2.3.4') is False\nassert valid_ipv4('1.2.3') is False"
+      }
+    },
+    {
+      "id": "python_37",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef eval_rpn(tokens: list[str]) -> int:\n    '''Evaluate Reverse Polish Notation with +, -, *, / (division truncates toward zero).'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "eval_rpn",
+        "signature": "def eval_rpn(tokens: list[str]) -> int:\n    '''Evaluate Reverse Polish Notation with +, -, *, / (division truncates toward zero).'''",
+        "tests": "assert eval_rpn(['2', '1', '+', '3', '*']) == 9\nassert eval_rpn(['4', '13', '5', '/', '+']) == 6\nassert eval_rpn(['10', '6', '9', '3', '+', '-11', '*', '/', '*', '17', '+', '5', '+']) == 22"
+      }
+    },
+    {
+      "id": "python_38",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef spiral_order(matrix: list[list[int]]) -> list[int]:\n    '''Return all elements of a 2D matrix in clockwise spiral order.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "spiral_order",
+        "signature": "def spiral_order(matrix: list[list[int]]) -> list[int]:\n    '''Return all elements of a 2D matrix in clockwise spiral order.'''",
+        "tests": "assert spiral_order([[1,2,3],[4,5,6],[7,8,9]]) == [1,2,3,6,9,8,7,4,5]\nassert spiral_order([[1,2,3,4],[5,6,7,8]]) == [1,2,3,4,8,7,6,5]\nassert spiral_order([]) == []"
+      }
+    },
+    {
+      "id": "python_39",
+      "family": "python",
+      "prompt": "Implement the following Python function:\n```python\ndef longest_unique_substr(s: str) -> int:\n    '''Return the length of the longest substring of s without repeating characters.'''\n```\nPut ONLY the complete Python function definition (and any stdlib imports it needs) inside <python>...</python>.",
+      "spec": {
+        "fn_name": "longest_unique_substr",
+        "signature": "def longest_unique_substr(s: str) -> int:\n    '''Return the length of the longest substring of s without repeating characters.'''",
+        "tests": "assert longest_unique_substr('abcabcbb') == 3\nassert longest_unique_substr('bbbbb') == 1\nassert longest_unique_substr('pwwkew') == 3\nassert longest_unique_substr('') == 0"
+      }
+    }
+  ]
+}

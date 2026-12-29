@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "ckpt": "checkpoints/stage1c_no_engram/best.pt",
+    "step": 8800,
+    "tokens_seen": 4613734400,
+    "best_val_nll": 3.70369,
+    "label": "birdshot_4m_ternary_no_engram",
+    "quant_mode": "ternary",
+    "use_engram": false,
+    "params": {
+      "core_params": 4290697,
+      "engram_proj_params": 0,
+      "active_total": 4290697,
+      "engram_table_params": 0
+    }
+  },
+  "fineweb_val": {
+    "val_path": "data/shards/fineweb_edu/val.bin",
+    "ctx_len": 1024,
+    "tokens_evaluated": 1999872,
+    "runs": {
+      "engram_off_R1": {
+        "nll": 3.72279,
+        "ppl": 41.38,
+        "elapsed_s": 2.61
+      },
+      "engram_off_R2": {
+        "nll": 3.71841,
+        "ppl": 41.199,
+        "elapsed_s": 3.41
+      },
+      "engram_off_R3": {
+        "nll": 3.7192,
+        "ppl": 41.231,
+        "elapsed_s": 4.5
+      }
+    }
+  },
+  "kiwix_val": {
+    "val_path": "data/shards/kiwix_wiki/val.bin",
+    "ctx_len": 1024,
+    "tokens_evaluated": 999424,
+    "runs": {
+      "engram_off_R2": {
+        "nll": 2.997,
+        "ppl": 20.025,
+        "elapsed_s": 1.76
+      }
+    }
+  },
+  "mc_engram_on": {
+    "sciq": {
+      "n": 1000,
+      "acc": 0.261,
+      "acc_norm": 0.264,
+      "elapsed_s": 5.33
+    },
+    "arc_easy": {
+      "n": 2376,
+      "acc": 0.3144,
+      "acc_norm": 0.3173,
+      "elapsed_s": 9.56
+    },
+    "arc_challenge": {
+      "n": 1172,
+      "acc": 0.1724,
+      "acc_norm": 0.2142,
+      "elapsed_s": 5.05
+    },
+    "piqa": {
+      "n": 1838,
+      "acc": 0.5321,
+      "acc_norm": 0.5071,
+      "elapsed_s": 4.17
+    }
+  },
+  "paraphrase_nll_on": {
+    "mode": "nll",
+    "engram_on": false,
+    "loops": 2,
+    "mean_bpb_by_phrasing": [
+      2.5568,
+      2.3654,
+      2.3254,
+      2.3918
+    ],
+    "mean_bpb_overall": 2.4099,
+    "paraphrase_gap_p123_minus_p0": -0.1959
+  }
+}

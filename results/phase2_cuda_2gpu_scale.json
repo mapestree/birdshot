@@ -1,0 +1,26 @@
+{
+  "ternary": {
+    "10880": {
+      "batch": 10880,
+      "median_wall_ms": 250.48,
+      "tok_per_s": 3474995.5
+    },
+    "21760": {
+      "batch": 21760,
+      "median_wall_ms": 516.88,
+      "tok_per_s": 3367898.3
+    }
+  },
+  "nvfp4": {
+    "10880": {
+      "batch": 10880,
+      "median_wall_ms": 256.7,
+      "tok_per_s": 3390712.5
+    },
+    "21760": {
+      "batch": 21760,
+      "median_wall_ms": 525.45,
+      "tok_per_s": 3312981.1
+    }
+  }
+}
